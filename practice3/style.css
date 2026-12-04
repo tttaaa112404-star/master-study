@@ -2156,14 +2156,15 @@ button {
 
     .info-modal__body {
         padding: 14px 10px;
-        font-size: 0.84375rem;
+        font-size: 0.78125rem;
         line-height: 1.75;
-        letter-spacing: -0.01em;
+        letter-spacing: -0.02em;
     }
 
     .info-modal__lead {
         margin-bottom: 12px;
         text-align: left;
+        text-wrap: balance;
     }
 
     .info-modal__section,
@@ -2174,14 +2175,16 @@ button {
 
     .info-modal__section p,
     .info-modal__card p {
-        font-size: 0.84375rem;
+        font-size: 0.78125rem;
         line-height: 1.75;
+        letter-spacing: -0.02em;
         text-align: left;
+        text-wrap: balance;
     }
 
     .info-modal__card-title,
     .info-modal__section h3 {
-        font-size: 0.9375rem;
+        font-size: 0.9rem;
     }
 
     .info-modal__table th,
@@ -2189,7 +2192,8 @@ button {
         display: block;
         width: 100%;
         padding: 8px 10px;
-        font-size: 0.84375rem;
+        font-size: 0.78125rem;
+        letter-spacing: -0.02em;
         overflow-wrap: anywhere;
     }
 

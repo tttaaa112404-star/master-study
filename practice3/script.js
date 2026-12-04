@@ -251,7 +251,7 @@ function initInfoModal() {
             title: '会社概要',
             html: `
                 <span class="info-modal__badge">模擬ページ</span>
-                <p class="info-modal__lead">各地の個性豊かなクラフトビールを、もっと身近に楽しめる定期便を運営しています。</p>
+                <p class="info-modal__lead">各地の個性豊かなクラフトビールを、<br class="br-sp">もっと身近に楽しめる定期便を運営しています。</p>
                 <table class="info-modal__table">
                     <tr><th>会社名</th><td>株式会社クラフトビアボックス（架空）</td></tr>
                     <tr><th>設立</th><td>2022年4月</td></tr>
@@ -267,21 +267,21 @@ function initInfoModal() {
             title: '採用情報',
             html: `
                 <span class="info-modal__badge">模擬ページ</span>
-                <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集し、柔軟な働き方にも対応しています。</p>
+                <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集し、<br class="br-sp">柔軟な働き方にも対応しています。</p>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / 星見本社・リモート可</p>
                     <h3 class="info-modal__card-title">ビールテイスター</h3>
-                    <p>各地の醸造所開拓や毎月のビール選定、テイスティングノートの執筆まで担当します。</p>
+                    <p>各地の醸造所開拓や毎月のビール選定、<br class="br-sp">テイスティングノートの執筆まで担当します。</p>
                 </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / フルリモート</p>
                     <h3 class="info-modal__card-title">フロントエンドエンジニア</h3>
-                    <p>定期便マイページや味覚診断UIの設計・開発を通じ、使い心地の改善に取り組みます。</p>
+                    <p>定期便マイページや味覚診断UIの設計・開発を通じ、<br class="br-sp">使い心地の改善に取り組みます。</p>
                 </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / 星見本社・ハイブリッド</p>
                     <h3 class="info-modal__card-title">カスタマーサクセス</h3>
-                    <p>会員様からのお問い合わせ対応や、毎月の配送体験をより良くする改善を推進します。</p>
+                    <p>会員様からのお問い合わせ対応や、<br class="br-sp">毎月の配送体験をより良くする改善を推進します。</p>
                 </div>
                 <div class="info-modal__actions">
                     <button type="button" class="info-modal__submit" id="mock-apply-btn">カジュアル面談を申し込む（模擬）</button>
@@ -294,7 +294,7 @@ function initInfoModal() {
             title: 'お問い合わせ',
             html: `
                 <span class="info-modal__badge">模擬フォーム</span>
-                <p class="info-modal__lead">配送やプランに関するご質問などは、以下のフォームよりお気軽にお問い合わせください。</p>
+                <p class="info-modal__lead">配送やプランに関するご質問などは、<br class="br-sp">以下のフォームよりお気軽にお問い合わせください。</p>
                 <form class="info-modal__form" id="mock-contact-form">
                     <div class="info-modal__field">
                         <label for="contact-name">お名前</label>
@@ -318,7 +318,7 @@ function initInfoModal() {
             title: 'ブログ',
             html: `
                 <span class="info-modal__badge">模擬記事一覧</span>
-                <p class="info-modal__lead">ビアスタイルの解説や醸造所訪問記など、ビールがもっと楽しくなる記事をお届けします。</p>
+                <p class="info-modal__lead">ビアスタイルの解説や醸造所訪問記など、<br class="br-sp">ビールがもっと楽しくなる記事をお届けします。</p>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.04.05 / FEATURE</p>
                     <h3 class="info-modal__card-title">Hazy IPAが愛される理由</h3>
@@ -327,7 +327,7 @@ function initInfoModal() {
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.03.22 / PAIRING</p>
                     <h3 class="info-modal__card-title">ビールとチーズのペアリング</h3>
-                    <p>ヴァイツェンやアンバーエールなど、スタイル別に相性の良い定番チーズをご紹介します。</p>
+                    <p>ヴァイツェンやアンバーエールなど、<br class="br-sp">スタイル別に相性の良い定番チーズをご紹介します。</p>
                 </article>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.03.10 / GUIDE</p>
@@ -341,18 +341,18 @@ function initInfoModal() {
             title: '利用規約',
             html: `
                 <span class="info-modal__badge">模擬規約</span>
-                <p class="info-modal__lead">当定期便サービスを安心してご利用いただくための、基本的なルールをまとめています。</p>
+                <p class="info-modal__lead">当定期便サービスを安心してご利用いただくための、<br class="br-sp">基本的なルールをまとめています。</p>
                 <div class="info-modal__section">
                     <h3>第1条（適用）</h3>
                     <p>本規約は、当クラフトビアボックスが提供する定期便サービスの利用条件を定めます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第2条（年齢確認）</h3>
-                    <p>本サービスは酒類を取り扱うため、20歳未満の方のお申し込みやご利用はできません。</p>
+                    <p>本サービスは酒類を取り扱うため、<br class="br-sp">20歳未満の方のお申し込みやご利用はできません。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第3条（料金および支払い）</h3>
-                    <p>選択されたプランの月額料金を、当社指定の決済方法にて毎月お支払いいただきます。</p>
+                    <p>選択されたプランの月額料金を、<br class="br-sp">当社指定の決済方法にて毎月お支払いいただきます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第4条（解約・変更）</h3>
@@ -365,7 +365,7 @@ function initInfoModal() {
             title: 'プライバシーポリシー',
             html: `
                 <span class="info-modal__badge">模擬ポリシー</span>
-                <p class="info-modal__lead">お客様からお預かりする個人情報の取り扱い方針と、管理体制についてご案内します。</p>
+                <p class="info-modal__lead">お客様からお預かりする個人情報の取り扱い方針と、<br class="br-sp">管理体制についてご案内します。</p>
                 <div class="info-modal__section">
                     <h3>1. 個人情報の収集</h3>
                     <p>商品の配送や年齢確認のため、氏名・住所・生年月日・メール等を適正に取得します。</p>
@@ -376,7 +376,7 @@ function initInfoModal() {
                 </div>
                 <div class="info-modal__section">
                     <h3>3. 第三者提供</h3>
-                    <p>法令に基づく場合や配送の委託先を除き、ご本人の同意なく第三者へ提供いたしません。</p>
+                    <p>法令に基づく場合や配送の委託先を除き、<br class="br-sp">ご本人の同意なく第三者へ提供いたしません。</p>
                 </div>
             `,
         },
@@ -406,7 +406,7 @@ function initInfoModal() {
                 <p class="info-modal__lead">定期便の解約手続きや締切日、解約後の再開に関する取り扱いについてご案内します。</p>
                 <div class="info-modal__section">
                     <h3>解約手続きと締切</h3>
-                    <p>マイページの「定期便管理」から手続きでき、次回配送7日前まで当月停止できます。</p>
+                    <p>マイページの「定期便管理」から手続きでき、<br class="br-sp">次回配送7日前まで当月停止できます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>違約金・最低利用期間</h3>
