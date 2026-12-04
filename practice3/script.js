@@ -73,7 +73,7 @@ function initPlanSelect() {
             statusBox.classList.add('is-selected');
             clearBtn.hidden = false;
         } else {
-            statusText.textContent = 'お好みのプランを1つ選択してください。';
+            statusText.textContent = 'お好みのプランを1つ選んでください。';
             statusBox.classList.remove('is-selected');
             clearBtn.hidden = true;
         }
@@ -253,12 +253,12 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬ページ</span>
                 <p class="info-modal__lead">世界の個性豊かなクラフトビールを、もっと身近に楽しむための定期便サービスを運営しています。</p>
                 <table class="info-modal__table">
-                    <tr><th>会社名</th><td>株式会社クラフトビアボックス（CRAFT BEER BOX Inc.）</td></tr>
+                    <tr><th>会社名</th><td>株式会社クラフトビアボックス（架空）</td></tr>
                     <tr><th>設立</th><td>2022年4月</td></tr>
-                    <tr><th>代表取締役</th><td>山田 太郎</td></tr>
-                    <tr><th>所在地</th><td>〒150-0001 東京都渋谷区神宮前1-2-3 ビアビル4F</td></tr>
-                    <tr><th>事業内容</th><td>クラフトビールの輸入・定期配送サービスの企画運営</td></tr>
-                    <tr><th>酒類販売業免許</th><td>渋谷酒第0000号（通信販売酒類小売業免許）</td></tr>
+                    <tr><th>代表取締役</th><td>星野 健太</td></tr>
+                    <tr><th>所在地</th><td>〒100-0000 蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
+                    <tr><th>事業内容</th><td>クラフトビールの選定・定期配送サービスの企画運営</td></tr>
+                    <tr><th>酒類販売業免許</th><td>星見酒第0000号（架空の通信販売酒類小売業免許）</td></tr>
                 </table>
             `,
         },
@@ -269,9 +269,9 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬ページ</span>
                 <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集しています。フルリモート・フレックス勤務に対応しています。</p>
                 <div class="info-modal__card">
-                    <p class="info-modal__card-meta">正社員 / 東京・リモート可</p>
-                    <h3 class="info-modal__card-title">ビールキュレーター</h3>
-                    <p>国内外のブルワリー開拓、毎月のラインナップ選定、テイスティングノートの執筆を担当します。</p>
+                    <p class="info-modal__card-meta">正社員 / 星見本社・リモート可</p>
+                    <h3 class="info-modal__card-title">ビールテイスター</h3>
+                    <p>各地の醸造所開拓、毎月のラインナップ選定、テイスティングノートの執筆を担当します。</p>
                 </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / フルリモート</p>
@@ -279,7 +279,7 @@ function initInfoModal() {
                     <p>定期便マイページや味覚診断UIの設計・開発を担当します。</p>
                 </div>
                 <div class="info-modal__card">
-                    <p class="info-modal__card-meta">正社員 / 東京・ハイブリッド</p>
+                    <p class="info-modal__card-meta">正社員 / 星見本社・ハイブリッド</p>
                     <h3 class="info-modal__card-title">カスタマーサクセス</h3>
                     <p>会員様からのお問い合わせ対応や、配送体験の改善プロジェクトを推進します。</p>
                 </div>
@@ -384,13 +384,13 @@ function initInfoModal() {
             html: `
                 <span class="info-modal__badge">模擬表記</span>
                 <table class="info-modal__table">
-                    <tr><th>販売業者</th><td>株式会社クラフトビアボックス</td></tr>
-                    <tr><th>運営統括責任者</th><td>山田 太郎</td></tr>
-                    <tr><th>所在地</th><td>〒150-0001 東京都渋谷区神宮前1-2-3 ビアビル4F</td></tr>
+                    <tr><th>販売業者</th><td>株式会社クラフトビアボックス（架空）</td></tr>
+                    <tr><th>運営統括責任者</th><td>星野 健太</td></tr>
+                    <tr><th>所在地</th><td>〒100-0000 蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
                     <tr><th>連絡先</th><td>support@craftbeerbox.example.com（平日 10:00〜18:00）</td></tr>
                     <tr><th>販売価格</th><td>各プランページに税込価格を表示（送料無料）</td></tr>
-                    <tr><th>支払方法</th><td>クレジットカード、デビットカード、PayPay</td></tr>
-                    <tr><th>引渡時期</th><td>毎月15日前後にヤマト運輸クール便にて発送</td></tr>
+                    <tr><th>支払方法</th><td>各種クレジットカード、デビットカード、オンライン決済</td></tr>
+                    <tr><th>引渡時期</th><td>毎月15日前後に専用クール便にて発送</td></tr>
                     <tr><th>返品・交換</th><td>破損・不良品は到着後7日以内にご連絡いただければ交換いたします。</td></tr>
                 </table>
             `,
@@ -402,7 +402,7 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬ポリシー</span>
                 <div class="info-modal__section">
                     <h3>解約手続きと締切</h3>
-                    <p>マイページの「サブスクリプション管理」からいつでも解約できます。次回配送日の7日前までにお手続きください。</p>
+                    <p>マイページの「定期便管理」からいつでも解約できます。次回配送の7日前までにお手続きください。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>違約金・最低利用期間</h3>
