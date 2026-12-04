@@ -40,6 +40,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -51,11 +52,16 @@ body {
   line-break: strict;
   word-break: auto-phrase;
   overflow-wrap: break-word;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
 }
 
 .ib {
   display: inline-block;
+}
+
+.br-sp {
+  display: none;
 }
 
 button {
@@ -285,6 +291,11 @@ ol {
   letter-spacing: 0.05em;
   margin-bottom: 28px;
   text-wrap: balance;
+}
+
+.hero__title-line {
+  display: inline-block;
+  white-space: nowrap;
 }
 
 .hero__description {
@@ -1415,8 +1426,10 @@ ol {
   }
 
   .hero {
-    height: 62vh;
-    min-height: 440px;
+    height: auto;
+    min-height: 500px;
+    max-height: none;
+    padding: 64px 0;
   }
 
   .hero__title {
@@ -1497,32 +1510,70 @@ ol {
    ============================================================ */
 @media (max-width: 480px) {
   :root {
-    --section-padding: 72px 0;
+    --section-padding: 64px 0;
+  }
+
+  .br-sp {
+    display: inline;
+  }
+
+  .header__inner {
+    height: 64px;
+    padding: 0 18px;
+  }
+
+  .header__logo-text {
+    font-size: 0.9375rem;
+    white-space: nowrap;
+  }
+
+  .hero__content,
+  .about__inner,
+  .services__inner,
+  .schedule__inner,
+  .doctors__inner,
+  .access__inner,
+  .contact__inner,
+  .footer__inner {
+    padding: 0 18px;
   }
 
   .hero {
-    height: 58vh;
-    min-height: 400px;
+    height: auto;
+    min-height: 460px;
+    max-height: none;
+    margin-top: 64px;
+    padding: 52px 0;
   }
 
   .hero__title {
-    font-size: 1.6rem;
-    line-height: 1.65;
+    font-size: clamp(1.25rem, 5.5vw, 1.55rem);
+    line-height: 1.6;
+    letter-spacing: 0.03em;
+    margin-bottom: 20px;
   }
 
   .hero__lead {
-    font-size: 0.875rem;
+    font-size: 0.8125rem;
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+    margin-bottom: 14px;
   }
 
   .hero__description {
-    font-size: 0.8125rem;
-    margin-bottom: 36px;
+    font-size: 0.78rem;
+    line-height: 1.9;
+    margin-bottom: 32px;
+  }
+
+  .hero__br--pc {
+    display: inline;
   }
 
   .hero__actions {
     flex-direction: column;
     align-items: center;
-    gap: 14px;
+    gap: 12px;
   }
 
   .hero__btn {
@@ -1530,6 +1581,7 @@ ol {
     max-width: 280px;
     text-align: center;
     padding: 13px 24px;
+    font-size: 0.875rem;
   }
 
   .about__title,
@@ -1537,99 +1589,199 @@ ol {
   .schedule__title,
   .doctors__title,
   .access__title {
-    font-size: 1.5rem;
+    font-size: 1.45rem;
+  }
+
+  .about__title {
+    font-size: clamp(1.2rem, 5.2vw, 1.45rem);
+    white-space: nowrap;
+    margin-bottom: 20px;
+  }
+
+  .about__philosophy {
+    font-size: 0.9375rem;
+    line-height: 1.9;
+  }
+
+  .about__description {
+    font-size: 0.84rem;
+    line-height: 1.9;
+    margin-bottom: 28px;
+  }
+
+  .about__feature {
+    align-items: flex-start;
+    gap: 10px;
+    font-size: 0.8125rem;
+    line-height: 1.75;
   }
 
   .services__subtitle,
   .schedule__subtitle,
   .doctors__subtitle {
-    margin-bottom: 44px;
+    font-size: 0.78rem;
+    line-height: 1.85;
+    margin-bottom: 36px;
   }
 
   .services__grid {
     grid-template-columns: 1fr;
-    gap: 18px;
-  }
-
-  .schedule__table {
-    font-size: 0.8125rem;
-  }
-
-  .schedule__th {
-    padding: 12px 6px;
-    font-size: 0.75rem;
-  }
-
-  .schedule__td {
-    padding: 14px 6px;
-  }
-
-  .schedule__td--time {
-    padding-left: 12px;
-    font-size: 0.75rem;
-  }
-
-  .schedule__th--time {
-    min-width: 92px;
-    padding-left: 12px;
-  }
-
-  .schedule__mark {
-    width: 26px;
-    height: 26px;
-    font-size: 0.8125rem;
-  }
-
-  .schedule__legend {
     gap: 16px;
   }
 
+  .services__card {
+    padding: 28px 20px;
+  }
+
+  .schedule__table {
+    table-layout: fixed;
+    font-size: 0.75rem;
+  }
+
+  .schedule__th {
+    padding: 10px 2px;
+    font-size: 0.72rem;
+  }
+
+  .schedule__td {
+    padding: 12px 2px;
+  }
+
+  .schedule__td--time {
+    padding-left: 8px;
+    font-size: 0.6875rem;
+  }
+
+  .schedule__th--time {
+    width: 84px;
+    min-width: 84px;
+    padding-left: 8px;
+  }
+
+  .schedule__mark {
+    width: 22px;
+    height: 22px;
+    font-size: 0.75rem;
+  }
+
+  .schedule__legend {
+    gap: 10px 14px;
+  }
+
+  .schedule__legend-item {
+    font-size: 0.75rem;
+    white-space: nowrap;
+  }
+
+  .schedule__note {
+    font-size: 0.72rem;
+    line-height: 1.85;
+  }
+
   .about__image {
-    height: 240px;
+    height: 220px;
   }
 
   .doctors__photo-wrap {
     width: 100%;
-    height: 220px;
+    height: 210px;
   }
 
   .doctors__card {
-    padding: 32px 22px;
+    padding: 28px 20px;
+  }
+
+  .doctors__bio {
+    font-size: 0.84rem;
+    line-height: 1.9;
+  }
+
+  .access__title {
+    margin-bottom: 36px;
   }
 
   .access__list-item {
-    grid-template-columns: 84px 1fr;
-    gap: 12px;
-    padding: 18px 0;
+    grid-template-columns: 1fr;
+    gap: 4px;
+    padding: 14px 0;
+  }
+
+  .access__list-value {
+    font-size: 0.8125rem;
+    line-height: 1.8;
+  }
+
+  .mock-map__tabs {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .mock-map__tab {
+    padding: 10px 4px;
+    font-size: 0.6875rem;
+    line-height: 1.35;
+  }
+
+  .mock-map__guide {
+    padding: 14px 16px 16px;
   }
 
   .contact {
-    padding: 84px 0;
-  }
-
-  .contact__actions {
-    flex-direction: column;
-    align-items: center;
-    gap: 16px;
-  }
-
-  .contact__btn {
-    min-width: auto;
-    width: 100%;
-    max-width: 320px;
-    justify-content: center;
+    padding: 72px 0;
   }
 
   .contact__title {
     font-size: 1.375rem;
   }
 
+  .contact__description {
+    font-size: 0.78rem;
+    line-height: 1.9;
+    margin-bottom: 32px;
+  }
+
+  .contact__actions {
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .contact__btn {
+    min-width: auto;
+    width: 100%;
+    max-width: 320px;
+    padding: 16px 24px;
+    justify-content: center;
+  }
+
+  .contact__hours {
+    font-size: 0.75rem;
+    line-height: 1.8;
+  }
+
   .footer {
-    padding: 60px 0 32px;
+    padding: 52px 0 32px;
+  }
+
+  .footer__address {
+    font-size: 0.75rem;
+    line-height: 1.8;
   }
 
   .footer__nav-list {
-    gap: 18px;
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    gap: 12px 22px;
+    justify-content: center;
+  }
+
+  .footer__copyright {
+    font-size: 0.7rem;
+    white-space: nowrap;
+  }
+
+  .footer__note {
+    font-size: 0.65rem;
+    line-height: 1.75;
   }
 
   .reservation-form__row {
@@ -1637,10 +1789,16 @@ ol {
   }
 
   .modal__dialog {
-    padding: 28px 20px;
+    padding: 26px 18px;
   }
 
-  .mock-map__tabs {
-    grid-template-columns: 1fr;
+  .modal__lead,
+  .reservation-complete__lead {
+    font-size: 0.75rem;
+    line-height: 1.8;
+  }
+
+  .reservation-complete__row {
+    grid-template-columns: 88px 1fr;
   }
 }
