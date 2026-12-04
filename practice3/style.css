@@ -1591,15 +1591,30 @@ button {
 }
 
 /* ============================================
-   MEDIA QUERIES — Tablet (768px)
+   MEDIA QUERIES — Tablet & Mobile (768px)
    ============================================ */
 @media (max-width: 768px) {
     :root {
-        --section-padding: 72px 0;
+        --section-padding: 64px 0;
+    }
+
+    .container {
+        width: 100%;
+        max-width: 100%;
+        padding-inline: 20px;
     }
 
     .section-title {
         font-size: 1.75rem;
+    }
+
+    .hero__inner>*,
+    .plans__grid>*,
+    .beers__grid>*,
+    .trust__grid>*,
+    .footer__top>*,
+    .footer__links>* {
+        min-width: 0;
     }
 
     /* Header */
@@ -1647,17 +1662,17 @@ button {
     .hero__inner {
         grid-template-columns: 1fr;
         min-height: auto;
-        padding: 36px 0 56px;
-        gap: 32px;
+        padding: 32px 0 48px;
+        gap: 28px;
     }
 
     .hero__content {
-        padding: 16px 0 0;
+        padding: 12px 0 0;
         text-align: center;
     }
 
     .hero__title {
-        font-size: 2.25rem;
+        font-size: 2.125rem;
     }
 
     .hero__actions {
@@ -1670,13 +1685,15 @@ button {
 
     .hero__visual {
         width: 100%;
+        padding-right: 0;
     }
 
     .hero__image {
-        max-width: 520px;
+        width: 100%;
+        max-width: 100%;
         aspect-ratio: 16 / 10;
         max-height: 360px;
-        box-shadow: 6px 6px 0 var(--color-bright-yellow);
+        box-shadow: 0 6px 0 var(--color-bright-yellow);
     }
 
     /* How It Works */
@@ -1687,12 +1704,14 @@ button {
     }
 
     .step {
+        width: 100%;
         max-width: 100%;
+        padding: 0;
     }
 
     .step__connector {
         width: 3px;
-        min-height: 40px;
+        min-height: 36px;
         margin-top: 0;
     }
 
@@ -1709,9 +1728,19 @@ button {
     /* Plans */
     .plans__grid {
         grid-template-columns: 1fr;
-        max-width: 420px;
-        margin-left: auto;
-        margin-right: auto;
+        width: 100%;
+        max-width: 100%;
+        gap: 24px;
+    }
+
+    .plan-card:hover,
+    .plan-card--recommended:hover {
+        transform: none;
+        box-shadow: none;
+    }
+
+    .plan-card.is-selected {
+        box-shadow: 0 0 0 3px var(--color-hop-green), 0 6px 0 var(--color-bright-yellow);
     }
 
     .plan-card--recommended {
@@ -1719,32 +1748,60 @@ button {
         order: -1;
     }
 
-    .plan-card--recommended:hover {
-        transform: translateY(-4px);
+    .plans__status {
+        width: 100%;
+        max-width: 100%;
     }
 
     /* Beers */
     .beers__grid {
         grid-template-columns: repeat(2, 1fr);
+        width: 100%;
+        max-width: 100%;
         gap: 16px;
+    }
+
+    .beer-card:hover {
+        transform: none;
+        box-shadow: none;
     }
 
     /* Trust */
     .trust__grid {
         grid-template-columns: 1fr;
-        gap: 20px;
-        max-width: 360px;
-        margin-left: auto;
-        margin-right: auto;
+        width: 100%;
+        max-width: 100%;
+        gap: 16px;
+    }
+
+    .trust__satisfaction {
+        width: 100%;
+        max-width: 100%;
     }
 
     /* FAQ */
+    .faq__list {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .faq__item:hover {
+        box-shadow: none;
+    }
+
     .faq__question {
         font-size: 0.9375rem;
-        padding: 16px 48px 16px 20px;
+        padding: 16px 44px 16px 16px;
     }
 
     /* Cancel Policy */
+    .cancel-policy__intro,
+    .cancel-policy__steps,
+    .cancel-policy__note {
+        width: 100%;
+        max-width: 100%;
+    }
+
     .cancel-policy__step-number {
         width: 40px;
         height: 40px;
@@ -1759,11 +1816,11 @@ button {
     /* Footer */
     .footer__top {
         grid-template-columns: 1fr;
-        gap: 32px;
+        gap: 28px;
     }
 
     .footer__links {
-        grid-template-columns: repeat(3, 1fr);
+        grid-template-columns: 1fr;
         gap: 24px;
     }
 
@@ -1782,7 +1839,9 @@ button {
     }
 
     .container {
-        width: 94%;
+        width: 100%;
+        max-width: 100%;
+        padding-inline: 16px;
     }
 
     section[id] {
@@ -1854,34 +1913,15 @@ button {
         gap: 12px;
     }
 
-    .hero__inner>*,
-    .plans__grid>*,
-    .beers__grid>*,
-    .trust__grid>*,
-    .footer__top>*,
-    .footer__links>* {
-        min-width: 0;
-    }
-
-    .hero__visual {
-        padding-right: 4px;
-    }
-
     .hero__image {
-        width: 100%;
-        max-width: 100%;
         aspect-ratio: 4 / 3;
         max-height: 260px;
-        box-shadow: 4px 4px 0 var(--color-bright-yellow);
+        box-shadow: 0 5px 0 var(--color-bright-yellow);
     }
 
     /* Steps */
     .how-it-works__steps {
         margin-top: 32px;
-    }
-
-    .step {
-        padding: 0 8px;
     }
 
     .step__number {
@@ -1901,7 +1941,6 @@ button {
 
     /* Plans */
     .plans__grid {
-        max-width: 100%;
         gap: 24px;
         margin-top: 24px;
     }
@@ -1911,7 +1950,7 @@ button {
     }
 
     .plan-card.is-selected {
-        box-shadow: 0 0 0 3px var(--color-hop-green), 4px 4px 0 var(--color-bright-yellow);
+        box-shadow: 0 0 0 3px var(--color-hop-green), 0 5px 0 var(--color-bright-yellow);
     }
 
     .plan-card__badge {
@@ -1946,7 +1985,6 @@ button {
     /* Beers */
     .beers__grid {
         grid-template-columns: 1fr;
-        max-width: 100%;
         gap: 16px;
     }
 
@@ -1960,7 +1998,6 @@ button {
 
     /* Trust */
     .trust__grid {
-        max-width: 100%;
         gap: 14px;
         margin-top: 32px;
         margin-bottom: 36px;
@@ -2069,12 +2106,16 @@ button {
     }
 
     .footer__links {
-        grid-template-columns: 1fr;
         gap: 20px;
     }
 
     .footer__list {
         gap: 8px;
+    }
+
+    .footer__link--btn {
+        display: block;
+        width: 100%;
     }
 
     .footer__bottom {
@@ -2088,38 +2129,47 @@ button {
 
     /* Info Modal */
     .info-modal {
-        padding: 10px;
+        padding: 6px;
     }
 
     .info-modal__dialog {
-        box-shadow: 4px 4px 0 var(--color-bright-yellow);
+        max-width: 100%;
+        max-height: 90dvh;
+        border-width: 3px;
+        box-shadow: 0 5px 0 var(--color-bright-yellow);
     }
 
     .info-modal__header {
-        padding: 16px 16px 12px;
+        padding: 14px 12px 10px;
     }
 
     .info-modal__title {
-        font-size: 1.1875rem;
+        font-size: 1.125rem;
     }
 
     .info-modal__body {
-        padding: 16px 14px;
+        padding: 14px 10px;
         font-size: 0.84375rem;
         line-height: 1.75;
         letter-spacing: -0.01em;
     }
 
+    .info-modal__lead {
+        margin-bottom: 12px;
+        text-align: justify;
+    }
+
     .info-modal__section,
     .info-modal__card {
-        padding: 14px 12px;
-        margin-bottom: 12px;
+        padding: 12px 10px;
+        margin-bottom: 10px;
     }
 
     .info-modal__section p,
     .info-modal__card p {
         font-size: 0.84375rem;
         line-height: 1.75;
+        text-align: justify;
     }
 
     .info-modal__card-title,
@@ -2131,9 +2181,15 @@ button {
     .info-modal__table td {
         display: block;
         width: 100%;
-        padding: 10px 12px;
+        padding: 8px 10px;
         font-size: 0.84375rem;
         overflow-wrap: anywhere;
+    }
+
+    .info-modal__field input,
+    .info-modal__field textarea {
+        width: 100%;
+        padding: 10px;
     }
 
     .info-modal__submit {
