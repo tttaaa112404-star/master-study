@@ -322,17 +322,17 @@ function initInfoModal() {
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.04.05 / FEATURE</p>
                     <h3 class="info-modal__card-title">Hazy IPAが愛される理由</h3>
-                    <p>柑橘やトロピカルな香りと、まろやかな口当たりが魅力の人気スタイルを解説します。</p>
+                    <p>柑橘やトロピカルな香りが広がる、<br class="br-sp">まろやかな人気スタイルの魅力を解説します。</p>
                 </article>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.03.22 / PAIRING</p>
                     <h3 class="info-modal__card-title">ビールとチーズのペアリング</h3>
-                    <p>ヴァイツェンやアンバーエールなど、<br class="br-sp">スタイル別に相性の良い定番チーズをご紹介します。</p>
+                    <p>ヴァイツェンやアンバーエールなど、<br class="br-sp">スタイル別に合う定番チーズをご紹介します。</p>
                 </article>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.03.10 / GUIDE</p>
                     <h3 class="info-modal__card-title">ビアグラスの選び方入門</h3>
-                    <p>パイントやチューリップ型など、香りの広がりが変わるグラス選びの基本をまとめました。</p>
+                    <p>パイントやチューリップ型など、<br class="br-sp">香りの広がりが変わるグラス選びを解説します。</p>
                 </article>
             `,
         },
@@ -341,22 +341,22 @@ function initInfoModal() {
             title: '利用規約',
             html: `
                 <span class="info-modal__badge">模擬規約</span>
-                <p class="info-modal__lead">当定期便サービスを安心してご利用いただくための、<br class="br-sp">基本的なルールをまとめています。</p>
+                <p class="info-modal__lead">当定期便サービスを安心してご利用いただく、<br class="br-sp">基本的なルールをまとめています。</p>
                 <div class="info-modal__section">
                     <h3>第1条（適用）</h3>
-                    <p>本規約は、当クラフトビアボックスが提供する定期便サービスの利用条件を定めます。</p>
+                    <p>本規約は、当クラフトビアボックスが提供する<br class="br-sp">定期便サービスの利用条件を定めます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第2条（年齢確認）</h3>
-                    <p>本サービスは酒類を取り扱うため、<br class="br-sp">20歳未満の方のお申し込みやご利用はできません。</p>
+                    <p>本サービスは酒類を取り扱うため、<br class="br-sp">20歳未満の方のお申し込みはできません。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第3条（料金および支払い）</h3>
-                    <p>選択されたプランの月額料金を、<br class="br-sp">当社指定の決済方法にて毎月お支払いいただきます。</p>
+                    <p>選択されたプランの月額料金を、<br class="br-sp">指定の決済方法で毎月お支払いいただきます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第4条（解約・変更）</h3>
-                    <p>プランの変更や解約は、次回配送の7日前までにマイページからお手続きいただけます。</p>
+                    <p>プランの変更や解約のお手続きは、<br class="br-sp">次回配送の7日前までマイページで行えます。</p>
                 </div>
             `,
         },
@@ -365,14 +365,14 @@ function initInfoModal() {
             title: 'プライバシーポリシー',
             html: `
                 <span class="info-modal__badge">模擬ポリシー</span>
-                <p class="info-modal__lead">お客様からお預かりする個人情報の取り扱い方針と、<br class="br-sp">管理体制についてご案内します。</p>
+                <p class="info-modal__lead">お預かりする個人情報の取り扱い方針と、<br class="br-sp">管理体制についてご案内します。</p>
                 <div class="info-modal__section">
                     <h3>1. 個人情報の収集</h3>
-                    <p>商品の配送や年齢確認のため、氏名・住所・生年月日・メール等を適正に取得します。</p>
+                    <p>商品の配送や年齢確認のため、<br class="br-sp">氏名・住所・生年月日等を適正に取得します。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>2. 利用目的</h3>
-                    <p>取得した情報は、商品発送・決済処理・お問い合わせ対応とサービス改善に利用します。</p>
+                    <p>取得した情報は、商品発送や決済処理、<br class="br-sp">お問い合わせ対応とサービス改善に利用します。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>3. 第三者提供</h3>
@@ -385,14 +385,14 @@ function initInfoModal() {
             title: '特定商取引法に基づく表記',
             html: `
                 <span class="info-modal__badge">模擬表記</span>
-                <p class="info-modal__lead">特定商取引法に基づき、販売業者や配送・返品に関する基本情報をご案内しています。</p>
+                <p class="info-modal__lead">特定商取引法に基づき、販売業者や<br class="br-sp">配送・返品の基本情報をご案内しています。</p>
                 <table class="info-modal__table">
                     <tr><th>販売業者</th><td>株式会社クラフトビアボックス（架空）</td></tr>
                     <tr><th>運営責任者</th><td>星野 健太</td></tr>
                     <tr><th>所在地</th><td>〒100-0000<br>蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
                     <tr><th>連絡先</th><td>support@craftbeerbox.example.com<br>（平日 10:00〜18:00）</td></tr>
                     <tr><th>販売価格</th><td>各プランに税込価格を表示（送料無料）</td></tr>
-                    <tr><th>支払方法</th><td>各種クレジットカード・デビットカード・オンライン決済</td></tr>
+                    <tr><th>支払方法</th><td>各種クレジットカード・オンライン決済</td></tr>
                     <tr><th>引渡時期</th><td>毎月15日前後に専用クール便にて発送</td></tr>
                     <tr><th>返品・交換</th><td>破損・不良品は到着後7日以内に交換対応</td></tr>
                 </table>
@@ -403,18 +403,18 @@ function initInfoModal() {
             title: '解約ポリシー',
             html: `
                 <span class="info-modal__badge">模擬ポリシー</span>
-                <p class="info-modal__lead">定期便の解約手続きや締切日、解約後の再開に関する取り扱いについてご案内します。</p>
+                <p class="info-modal__lead">定期便の解約手続きや締切日、<br class="br-sp">解約後の再開に関する取り扱いをご案内します。</p>
                 <div class="info-modal__section">
                     <h3>解約手続きと締切</h3>
                     <p>マイページの「定期便管理」から手続きでき、<br class="br-sp">次回配送7日前まで当月停止できます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>違約金・最低利用期間</h3>
-                    <p>最低利用期間の縛りや解約に伴う違約金などは一切なく、安心してお試しいただけます。</p>
+                    <p>最低利用期間の縛りや違約金は一切なく、<br class="br-sp">初めてでも安心してお試しいただけます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>解約後の配送と再開</h3>
-                    <p>お支払い済み分は通常通り届き、アカウントも保持されるためいつでも再開いただけます。</p>
+                    <p>お支払い済み分は通常通り届き、<br class="br-sp">アカウント保持でいつでも再開いただけます。</p>
                 </div>
             `,
         },
