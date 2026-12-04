@@ -275,7 +275,8 @@ button {
     align-items: center;
     min-height: min(calc(100vh - 72px), 760px);
     gap: 56px;
-    padding: 48px 0;
+    padding-top: 48px;
+    padding-bottom: 48px;
 }
 
 .hero__content {
@@ -1565,7 +1566,8 @@ button {
     .hero__inner {
         gap: 36px;
         min-height: auto;
-        padding: 48px 0;
+        padding-top: 48px;
+        padding-bottom: 48px;
     }
 
     .plans__grid {
@@ -1662,7 +1664,8 @@ button {
     .hero__inner {
         grid-template-columns: 1fr;
         min-height: auto;
-        padding: 32px 0 48px;
+        padding-top: 32px;
+        padding-bottom: 48px;
         gap: 28px;
     }
 
@@ -1876,7 +1879,8 @@ button {
     }
 
     .hero__inner {
-        padding: 20px 0 40px;
+        padding-top: 20px;
+        padding-bottom: 40px;
         gap: 24px;
     }
 
@@ -2156,7 +2160,7 @@ button {
 
     .info-modal__lead {
         margin-bottom: 12px;
-        text-align: justify;
+        text-align: left;
     }
 
     .info-modal__section,
@@ -2169,7 +2173,7 @@ button {
     .info-modal__card p {
         font-size: 0.84375rem;
         line-height: 1.75;
-        text-align: justify;
+        text-align: left;
     }
 
     .info-modal__card-title,
