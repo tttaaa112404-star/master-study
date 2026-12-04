@@ -73,7 +73,7 @@ section,
 footer {
     width: 100%;
     max-width: 100%;
-    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 .br-sp {
@@ -1622,6 +1622,7 @@ button {
     /* Header */
     .header__menu-btn {
         display: flex;
+        margin-right: -8px;
     }
 
     .header__nav {
@@ -1714,6 +1715,7 @@ button {
 
     .step__connector {
         width: 3px;
+        height: 36px;
         min-height: 36px;
         margin-top: 0;
     }
@@ -1940,6 +1942,7 @@ button {
     }
 
     .step__connector {
+        height: 28px;
         min-height: 28px;
     }
 
