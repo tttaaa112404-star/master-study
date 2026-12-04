@@ -1,0 +1,551 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>こもれびの丘クリニック | 地域の暮らしに寄り添うかかりつけ医</title>
+  <meta name="description" content="こもれびの丘クリニック。総合内科・小児科・皮膚科・呼吸器アレルギー科。毎日の小さな気がかりに静かに寄り添い、穏やかな空間と丁寧な診療で地域の皆さまをお迎えします。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <!-- ========== Header ========== -->
+  <header class="header">
+    <div class="header__inner">
+      <a href="#" class="header__logo">
+        <span class="header__logo-icon">✚</span>
+        <span class="header__logo-text">こもれびの丘クリニック<br><span class="header__logo-sub">Komorebi no Oka
+            Clinic</span></span>
+      </a>
+      <nav class="header__nav" aria-label="メインナビゲーション">
+        <ul class="header__nav-list">
+          <li class="header__nav-item"><a href="#about" class="header__nav-link">理念・特徴</a></li>
+          <li class="header__nav-item"><a href="#services" class="header__nav-link">診療案内</a></li>
+          <li class="header__nav-item"><a href="#schedule" class="header__nav-link">診療時間</a></li>
+          <li class="header__nav-item"><a href="#doctors" class="header__nav-link">担当医紹介</a></li>
+          <li class="header__nav-item"><a href="#access" class="header__nav-link">アクセス</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="header__cta" data-open-reservation>Web予約・ご相談</button>
+      <button type="button" class="header__hamburger" aria-label="メニューを開く" aria-expanded="false"
+        aria-controls="mobile-nav">
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+        <span class="header__hamburger-line"></span>
+      </button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" aria-label="モバイルナビゲーション" hidden>
+      <ul class="mobile-nav__list">
+        <li><a href="#about" class="mobile-nav__link">理念・特徴</a></li>
+        <li><a href="#services" class="mobile-nav__link">診療案内</a></li>
+        <li><a href="#schedule" class="mobile-nav__link">診療時間</a></li>
+        <li><a href="#doctors" class="mobile-nav__link">担当医紹介</a></li>
+        <li><a href="#access" class="mobile-nav__link">アクセス</a></li>
+        <li><button type="button" class="mobile-nav__cta" data-open-reservation>オンライン予約（模擬）</button></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== Hero ========== -->
+  <section class="hero">
+    <div class="hero__overlay"></div>
+    <img src="https://images.unsplash.com/photo-1519494140681-8b17d830a3e9?w=1600&q=80&auto=format&fit=crop"
+      alt="自然光が差し込む清潔で落ち着いた待合ラウンジ" class="hero__image">
+    <div class="hero__content">
+      <p class="hero__lead">Calm Care, Close to Your Daily Life</p>
+      <h1 class="hero__title">
+        <span class="ib">毎日の小さな気がかりに、</span><br>
+        <span class="ib">静かに寄り添う</span><span class="ib">かかりつけ医</span>
+      </h1>
+      <p class="hero__description">
+        <span class="hero__line-single">こもれびの丘クリニックは、総合内科・小児科・皮膚科・呼吸器アレルギー科を診療しています。</span><br class="hero__br--pc">
+        <span class="hero__line-single">「まずは話だけ聞いてほしい」そんな日常の違和感から、ご家族の健康管理まで幅広くサポートします。</span>
+      </p>
+      <div class="hero__actions">
+        <button type="button" class="hero__btn hero__btn--primary" data-open-reservation>オンライン予約</button>
+        <a href="#access" class="hero__btn hero__btn--secondary">アクセス・ルート案内</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== About ========== -->
+  <section id="about" class="about">
+    <div class="about__inner">
+      <div class="about__text">
+        <p class="about__label">Philosophy</p>
+        <h2 class="about__title"><span class="ib">地域の暮らしに、</span><span class="ib">穏やかな安心を</span></h2>
+        <p class="about__philosophy">
+          いつもと少し違う体調の変化や、お子さまの急な発熱は、ご本人にもご家族にも大きな不安をもたらします。当院では、まずゆっくりとお話をうかがう時間を大切にしています。
+        </p>
+        <p class="about__description">
+          専門用語をできるだけかみ砕き、現在の状態やご自宅でできるケア、これからの見通しをわかりやすくご説明します。段差のないバリアフリー設計と落ち着いた待合空間で、どなたも安心して通院いただけます。
+        </p>
+        <ul class="about__features">
+          <li class="about__feature">
+            <span class="about__feature-icon">🌿</span>
+            <span class="about__feature-text"><span class="ib">自然光がめぐる、</span><span class="ib">ベビーカーでも通いやすい</span><span
+                class="ib">バリアフリー空間</span></span>
+          </li>
+          <li class="about__feature">
+            <span class="about__feature-icon">💬</span>
+            <span class="about__feature-text"><span class="ib">専門用語をかみ砕き、</span><span class="ib">納得できるまで</span><span
+                class="ib">丁寧にご説明</span></span>
+          </li>
+          <li class="about__feature">
+            <span class="about__feature-icon">🤍</span>
+            <span class="about__feature-text"><span class="ib">お子さまからご高齢の方まで、</span><span class="ib">ご家族まるごと</span><span
+                class="ib">相談可能</span></span>
+          </li>
+        </ul>
+      </div>
+      <div class="about__image-wrap">
+        <img src="https://images.unsplash.com/photo-1666214280352-db292c05fd80?w=1000&q=80&auto=format&fit=crop"
+          alt="明るく整えられたこもれびの丘クリニックの診察エリア" class="about__image">
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Services ========== -->
+  <section id="services" class="services">
+    <div class="services__inner">
+      <p class="services__label">Departments</p>
+      <h2 class="services__title">診療案内</h2>
+      <p class="services__subtitle">
+        <span class="ib">季節の変わり目の不調から、</span><span class="ib">長く付き合う持病のケアまで、</span><span
+          class="ib">暮らしに寄り添う医療を</span><span class="ib">お届けします。</span>
+      </p>
+      <div class="services__grid">
+        <article class="services__card">
+          <div class="services__card-icon">🩺</div>
+          <h3 class="services__card-title">総合内科</h3>
+          <p class="services__card-text">
+            発熱やのどの痛み、お腹の不調、だるさなどの急な症状から、高血圧・脂質異常症・糖尿病といった生活習慣病の継続管理まで対応します。各種健診や予防接種もお任せください。</p>
+        </article>
+        <article class="services__card">
+          <div class="services__card-icon">👶</div>
+          <h3 class="services__card-title">小児科</h3>
+          <p class="services__card-text">
+            乳幼児期から学童期までの急な発熱・咳・発疹のほか、定期予防接種や乳幼児健診を行っています。お子さまの緊張を和らげながら、保護者さまの疑問にも一つずつお答えします。</p>
+        </article>
+        <article class="services__card">
+          <div class="services__card-icon">🧴</div>
+          <h3 class="services__card-title">皮膚科</h3>
+          <p class="services__card-text">
+            湿疹やかぶれ、乾燥によるかゆみ、ニキビ、じんましん、水虫などの一般皮膚トラブルを診療します。生活スタイルに合わせて無理なく続けられる外用薬の使い方や保湿ケアをご提案します。</p>
+        </article>
+        <article class="services__card">
+          <div class="services__card-icon">🌸</div>
+          <h3 class="services__card-title"><span class="ib">呼吸器・</span><span class="ib">アレルギー科</span></h3>
+          <p class="services__card-text">
+            長引く咳やぜんそく、季節性の花粉症、通年性の鼻炎、目のかゆみなどを丁寧に診察します。原因の検査から季節前の予防対策まで、日々の過ごしやすさを目指してサポートします。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Schedule ========== -->
+  <section id="schedule" class="schedule">
+    <div class="schedule__inner">
+      <p class="schedule__label">Hours</p>
+      <h2 class="schedule__title">診療時間</h2>
+      <p class="schedule__subtitle">
+        <span class="ib">受診の際は、マイナンバーカードまたは</span><span class="ib">資格確認書・健康保険証をご持参ください</span><span
+          class="ib">（お薬手帳があればあわせてご提示ください）。</span>
+      </p>
+      <div class="schedule__table-wrap">
+        <table class="schedule__table">
+          <thead>
+            <tr>
+              <th class="schedule__th schedule__th--time">診療時間</th>
+              <th class="schedule__th">月</th>
+              <th class="schedule__th">火</th>
+              <th class="schedule__th">水</th>
+              <th class="schedule__th">木</th>
+              <th class="schedule__th">金</th>
+              <th class="schedule__th">土</th>
+              <th class="schedule__th schedule__th--sun">日</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="schedule__row">
+              <td class="schedule__td schedule__td--time">9:30〜13:00</td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--closed">×</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--closed">×</span></td>
+            </tr>
+            <tr class="schedule__row">
+              <td class="schedule__td schedule__td--time">15:00〜18:30</td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--closed">×</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--open">○</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--half">△</span></td>
+              <td class="schedule__td"><span class="schedule__mark schedule__mark--closed">×</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="schedule__legend">
+        <span class="schedule__legend-item">
+          <span class="schedule__mark schedule__mark--open">○</span> 通常診療
+        </span>
+        <span class="schedule__legend-item">
+          <span class="schedule__mark schedule__mark--half">△</span> <span class="ib">土曜午後 14:30〜17:00</span><span
+            class="ib">（予約優先）</span>
+        </span>
+        <span class="schedule__legend-item">
+          <span class="schedule__mark schedule__mark--closed">×</span> 休診
+        </span>
+      </div>
+      <p class="schedule__note">
+        <span class="ib">※ 水曜・日曜・祝日は休診です。</span><span class="ib">受付は診療終了の15分前までとなります。</span><span
+          class="ib">急な体調変化がある場合は事前にお電話ください。</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== Doctors ========== -->
+  <section id="doctors" class="doctors">
+    <div class="doctors__inner">
+      <p class="doctors__label">Doctors</p>
+      <h2 class="doctors__title">担当医紹介</h2>
+      <p class="doctors__subtitle">
+        <span class="ib">お話をゆっくりうかがい、</span><span class="ib">一人ひとりの生活リズムに合わせた</span><span
+          class="ib">無理のない治療をご提案します。</span>
+      </p>
+      <div class="doctors__grid">
+        <article class="doctors__card">
+          <div class="doctors__photo-wrap">
+            <img src="https://images.unsplash.com/photo-1666886573553-453e9cdbd967?w=800&q=80&auto=format&fit=crop"
+              alt="院長 水野 悠真 医師のポートレート" class="doctors__photo">
+          </div>
+          <div class="doctors__info">
+            <span class="doctors__role">院長</span>
+            <h3 class="doctors__name">水野 悠真<span class="doctors__name-en">Yuma Mizuno</span></h3>
+            <p class="doctors__specialty">総合内科・呼吸器・アレルギー科</p>
+            <p class="doctors__bio">
+              地域の基幹病院で内科・呼吸器診療に携わった経験を活かし、身近で相談しやすいクリニックを目指して開院しました。「何科にかかればよいかわからない」という段階でも、どうぞ気兼ねなくお声がけください。
+            </p>
+            <ul class="doctors__qualifications">
+              <li>日本内科学会 総合内科専門医</li>
+              <li>日本呼吸器学会 呼吸器専門医</li>
+            </ul>
+          </div>
+        </article>
+        <article class="doctors__card">
+          <div class="doctors__photo-wrap">
+            <img src="https://images.unsplash.com/photo-1659353888906-adb3e0041693?w=800&q=80&auto=format&fit=crop"
+              alt="副院長 白石 沙織 医師のポートレート" class="doctors__photo">
+          </div>
+          <div class="doctors__info">
+            <span class="doctors__role">副院長</span>
+            <h3 class="doctors__name">白石 沙織<span class="doctors__name-en">Saori Shiraishi</span></h3>
+            <p class="doctors__specialty">小児科・皮膚科</p>
+            <p class="doctors__bio">
+              お子さまの健やかな毎日と、年齢を問わず悩みやすいお肌のトラブルに寄り添った診療を行っています。ご家庭でのケア方法までわかりやすくお伝えし、安心して笑顔でお帰りいただける診察を心がけています。
+            </p>
+            <ul class="doctors__qualifications">
+              <li>日本小児科学会 小児科専門医</li>
+              <li>日本皮膚科学会 皮膚科専門医</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Access ========== -->
+  <section id="access" class="access">
+    <div class="access__inner">
+      <p class="access__label">Access</p>
+      <h2 class="access__title">アクセス</h2>
+      <div class="access__content">
+        <div class="access__info">
+          <dl class="access__list">
+            <div class="access__list-item">
+              <dt class="access__list-label">医院名</dt>
+              <dd class="access__list-value">こもれびの丘クリニック</dd>
+            </div>
+            <div class="access__list-item">
+              <dt class="access__list-label">所在地</dt>
+              <dd class="access__list-value">
+                〒158-0099<br>
+                <span class="ib">東京都世田谷区緑ヶ丘2-14-8</span> <span class="ib">こもれびテラス1F</span>
+                <div class="access__address-actions">
+                  <button type="button" class="access__mini-btn" id="copy-address-btn">住所をコピー</button>
+                  <span class="access__copy-status" id="copy-address-status" role="status" aria-live="polite"></span>
+                </div>
+              </dd>
+            </div>
+            <div class="access__list-item">
+              <dt class="access__list-label">電話番号</dt>
+              <dd class="access__list-value"><a href="tel:03-5555-0192" class="access__tel">03-5555-0192</a></dd>
+            </div>
+            <div class="access__list-item">
+              <dt class="access__list-label">診療科目</dt>
+              <dd class="access__list-value"><span class="ib">総合内科・小児科・</span><span class="ib">皮膚科・呼吸器・アレルギー科</span>
+              </dd>
+            </div>
+            <div class="access__list-item">
+              <dt class="access__list-label">最寄り駅</dt>
+              <dd class="access__list-value">
+                <span class="ib">東急こもれび線「緑ヶ丘駅」</span><span class="ib">南口より徒歩4分</span><br>
+                <span class="ib">「あおば公園駅」北口より徒歩8分</span><span class="ib">（駐輪場・提携駐車場あり）</span>
+              </dd>
+            </div>
+          </dl>
+        </div>
+        <div class="access__map">
+          <div class="mock-map" aria-label="模擬アクセスマップ">
+            <div class="mock-map__tabs" role="tablist" aria-label="アクセスルート切り替え">
+              <button type="button" class="mock-map__tab is-active" role="tab" aria-selected="true"
+                data-route="midorigaoka">緑ヶ丘駅（徒歩4分）</button>
+              <button type="button" class="mock-map__tab" role="tab" aria-selected="false"
+                data-route="aoba">あおば公園駅（徒歩8分）</button>
+              <button type="button" class="mock-map__tab" role="tab" aria-selected="false"
+                data-route="car">お車・駐輪場</button>
+            </div>
+            <div class="mock-map__canvas" id="mock-map-canvas">
+              <svg viewBox="0 0 420 230" class="mock-map__svg" role="img" aria-label="こもれびの丘クリニック周辺ルート図">
+                <!-- Background blocks -->
+                <rect x="0" y="0" width="420" height="230" fill="#EDF5F3" />
+                <rect x="20" y="18" width="90" height="58" rx="8" fill="#E1ECE9" />
+                <rect x="140" y="18" width="120" height="58" rx="8" fill="#E1ECE9" />
+                <rect x="290" y="18" width="110" height="58" rx="8" fill="#DDECE6" />
+                <rect x="20" y="112" width="100" height="86" rx="8" fill="#E1ECE9" />
+                <rect x="150" y="112" width="115" height="86" rx="8" fill="#E1ECE9" />
+                <rect x="295" y="112" width="105" height="86" rx="8" fill="#E1ECE9" />
+
+                <!-- Roads -->
+                <path d="M 0 94 L 420 94" stroke="#FFFFFF" stroke-width="14" />
+                <path d="M 132 0 L 132 230" stroke="#FFFFFF" stroke-width="12" />
+                <path d="M 278 0 L 278 230" stroke="#FFFFFF" stroke-width="12" />
+
+                <!-- Road label -->
+                <text x="205" y="98" text-anchor="middle" font-size="9" fill="#7B918D" font-weight="500">こもれび通り</text>
+
+                <!-- Routes -->
+                <path id="route-path-midorigaoka" class="mock-map__route is-active" d="M 65 94 L 278 94 L 278 52"
+                  fill="none" stroke="#2E6F65" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round" />
+                <path id="route-path-aoba" class="mock-map__route" d="M 355 182 L 278 182 L 278 52" fill="none"
+                  stroke="#2E6F65" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round" />
+                <path id="route-path-car" class="mock-map__route" d="M 132 215 L 132 94 L 278 94 L 278 52" fill="none"
+                  stroke="#C9963B" stroke-width="4" stroke-dasharray="6 4" stroke-linecap="round" />
+
+                <!-- Stations & Landmarks -->
+                <g class="mock-map__marker">
+                  <rect x="26" y="79" width="78" height="28" rx="6" fill="#FFFFFF" stroke="#2E6F65"
+                    stroke-width="1.5" />
+                  <text x="65" y="96" text-anchor="middle" font-size="10" fill="#2E6F65" font-weight="700">緑ヶ丘駅</text>
+                </g>
+
+                <g class="mock-map__marker">
+                  <rect x="308" y="168" width="90" height="28" rx="6" fill="#FFFFFF" stroke="#5B6B68"
+                    stroke-width="1.5" />
+                  <text x="353" y="185" text-anchor="middle" font-size="10" fill="#33413F"
+                    font-weight="700">あおば公園駅</text>
+                </g>
+
+                <g class="mock-map__marker">
+                  <rect x="158" y="128" width="96" height="24" rx="5" fill="#FDF5E6" stroke="#C9963B"
+                    stroke-width="1.2" />
+                  <text x="206" y="144" text-anchor="middle" font-size="9.5" fill="#9A6F22" font-weight="700">P
+                    提携駐車場(4台)</text>
+                </g>
+
+                <!-- Clinic Pin -->
+                <g class="mock-map__clinic-pin">
+                  <circle cx="278" cy="48" r="14" fill="#2E6F65" />
+                  <text x="278" y="53" text-anchor="middle" font-size="13" fill="#FFFFFF" font-weight="700">✚</text>
+                  <rect x="297" y="34" width="100" height="28" rx="6" fill="#2E6F65" />
+                  <text x="347" y="51" text-anchor="middle" font-size="9.5" fill="#FFFFFF"
+                    font-weight="700">当院（テラス1F）</text>
+                </g>
+              </svg>
+            </div>
+            <div class="mock-map__guide" id="mock-map-guide" aria-live="polite">
+              <p class="mock-map__guide-title">緑ヶ丘駅 南口からの順路（徒歩4分・平坦ルート）</p>
+              <ol class="mock-map__steps">
+                <li>緑ヶ丘駅・南口改札を出て、正面の「こもれび通り」を右へ進みます。</li>
+                <li>約200m直進し、緑ヶ丘郵便局のある交差点を左折します。</li>
+                <li>右手に見える木目調の建物「こもれびテラス」1階が当院です。</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== Contact CTA ========== -->
+  <section id="contact" class="contact">
+    <div class="contact__inner">
+      <h2 class="contact__title">ご予約・お問い合わせ</h2>
+      <p class="contact__description">
+        <span class="ib">初診・再診のご予約や受診前のご相談は、</span><span class="ib">お電話または24時間対応のオンライン予約より承ります。</span><br>
+        <span class="ib">症状について迷われる場合も、</span><span class="ib">どうぞお気軽にお問い合わせください。</span>
+      </p>
+      <div class="contact__actions">
+        <a href="tel:03-5555-0192" class="contact__btn contact__btn--tel">
+          <span class="contact__btn-icon">📞</span>
+          <span class="contact__btn-text">
+            <span class="contact__btn-label">お電話でのご予約・ご相談</span>
+            <span class="contact__btn-number">03-5555-0192</span>
+          </span>
+        </a>
+        <button type="button" class="contact__btn contact__btn--web" data-open-reservation>
+          <span class="contact__btn-icon">📅</span>
+          <span class="contact__btn-text">
+            <span class="contact__btn-label">オンライン予約（模擬フォーム）</span>
+            <span class="contact__btn-number">24時間受付中</span>
+          </span>
+        </button>
+      </div>
+      <p class="contact__hours">
+        <span class="ib">電話受付時間: 9:30〜18:30</span><span class="ib">（水・日・祝日を除く／土曜は17:00まで）</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== Footer ========== -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <span class="footer__logo-icon">✚</span>
+            <span class="footer__logo-text">こもれびの丘クリニック</span>
+          </div>
+          <p class="footer__address"><span class="ib">〒158-0099 東京都世田谷区緑ヶ丘2-14-8</span> <span
+              class="ib">こもれびテラス1F</span></p>
+        </div>
+        <nav class="footer__nav" aria-label="フッターナビゲーション">
+          <ul class="footer__nav-list">
+            <li><a href="#about" class="footer__nav-link">理念・特徴</a></li>
+            <li><a href="#services" class="footer__nav-link">診療案内</a></li>
+            <li><a href="#schedule" class="footer__nav-link">診療時間</a></li>
+            <li><a href="#doctors" class="footer__nav-link">担当医紹介</a></li>
+            <li><a href="#access" class="footer__nav-link">アクセス</a></li>
+            <li><button type="button" class="footer__nav-link footer__nav-btn" data-open-reservation>オンライン予約</button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copyright">&copy; 2026 こもれびの丘クリニック All Rights Reserved.</p>
+        <p class="footer__note">
+          <span class="ib">※ 本ページはデザイン練習用の架空サイトです。</span><span class="ib">記載の施設名・医師名・所在地・連絡先はすべてフィクションです。</span>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== Mock Reservation Modal ========== -->
+  <div class="modal" id="reservation-modal" role="dialog" aria-modal="true" aria-labelledby="reservation-modal-title"
+    hidden>
+    <div class="modal__backdrop" data-close-reservation></div>
+    <div class="modal__dialog">
+      <button type="button" class="modal__close" aria-label="予約ウィンドウを閉じる" data-close-reservation>&times;</button>
+
+      <!-- Step 1: Form -->
+      <div id="reservation-form-view">
+        <p class="modal__label">Online Reservation (Demo)</p>
+        <h2 class="modal__title" id="reservation-modal-title">オンライン診療予約</h2>
+        <p class="modal__lead">
+          <span class="ib">ご希望の科目と日時をお選びください。</span><span class="ib">※ 模擬フォームのため実際の送信は行われません。</span>
+        </p>
+        <form id="reservation-form" class="reservation-form" novalidate>
+          <div class="reservation-form__row">
+            <div class="reservation-form__group">
+              <label for="res-visit-type" class="reservation-form__label">受診区分</label>
+              <select id="res-visit-type" name="visitType" class="reservation-form__control" required>
+                <option value="初診">初診（はじめて受診される方）</option>
+                <option value="再診">再診（受診されたことがある方）</option>
+              </select>
+            </div>
+            <div class="reservation-form__group">
+              <label for="res-department" class="reservation-form__label">診療科目</label>
+              <select id="res-department" name="department" class="reservation-form__control" required>
+                <option value="総合内科">総合内科</option>
+                <option value="小児科">小児科</option>
+                <option value="皮膚科">皮膚科</option>
+                <option value="呼吸器・アレルギー科">呼吸器・アレルギー科</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="reservation-form__row">
+            <div class="reservation-form__group">
+              <label for="res-date" class="reservation-form__label">ご希望日</label>
+              <input type="date" id="res-date" name="date" class="reservation-form__control" required>
+            </div>
+            <div class="reservation-form__group">
+              <label for="res-time" class="reservation-form__label">ご希望時間帯</label>
+              <select id="res-time" name="time" class="reservation-form__control" required>
+                <option value="9:30〜10:30">9:30〜10:30</option>
+                <option value="10:30〜12:00">10:30〜12:00</option>
+                <option value="15:00〜16:30">15:00〜16:30</option>
+                <option value="16:30〜18:00">16:30〜18:00</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="reservation-form__row">
+            <div class="reservation-form__group">
+              <label for="res-name" class="reservation-form__label">お名前 <span
+                  class="reservation-form__req">必須</span></label>
+              <input type="text" id="res-name" name="name" class="reservation-form__control" placeholder="例：山田 花子"
+                required>
+            </div>
+            <div class="reservation-form__group">
+              <label for="res-tel" class="reservation-form__label">お電話番号 <span
+                  class="reservation-form__req">必須</span></label>
+              <input type="tel" id="res-tel" name="tel" class="reservation-form__control" placeholder="例：090-0000-0000"
+                required>
+            </div>
+          </div>
+
+          <div class="reservation-form__group">
+            <label for="res-note" class="reservation-form__label">気になる症状・ご相談内容（任意）</label>
+            <textarea id="res-note" name="note" rows="3" class="reservation-form__control"
+              placeholder="発熱や咳などの症状、受診にあたっての気がかりがあればご記入ください"></textarea>
+          </div>
+
+          <p class="reservation-form__error" id="reservation-error" role="alert" hidden></p>
+
+          <div class="reservation-form__actions">
+            <button type="submit" class="reservation-form__submit">この内容で模擬予約する</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Step 2: Confirmation -->
+      <div id="reservation-complete-view" class="reservation-complete" hidden>
+        <div class="reservation-complete__icon">✓</div>
+        <h3 class="reservation-complete__title">模擬予約を受け付けました</h3>
+        <p class="reservation-complete__lead">
+          <span class="ib">以下の内容で仮予約番号を発行しました。</span><span class="ib">（※デモ画面のため実際の予約登録はされません）</span>
+        </p>
+        <dl class="reservation-complete__summary" id="reservation-summary"></dl>
+        <div class="reservation-complete__actions">
+          <button type="button" class="reservation-form__submit" id="reservation-reset-btn">別の条件で試す</button>
+          <button type="button" class="reservation-complete__close-btn" data-close-reservation>閉じる</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+
+</html>

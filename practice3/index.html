@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CRAFT BEER BOX — 毎月届く、世界のクラフトビール。</title>
+    <meta name="description" content="世界中から厳選したクラフトビールを毎月お届け。ビール好きのための定期便サービス。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;600;700;800;900&family=Sora:wght@300;400;500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ========== HEADER ========== -->
+    <header class="header">
+        <div class="header__inner container">
+            <a href="#" class="header__logo">
+                <span class="header__logo-text">CRAFT BEER BOX</span>
+            </a>
+            <button class="header__menu-btn" aria-label="メニューを開く" aria-expanded="false">
+                <span class="header__menu-bar"></span>
+                <span class="header__menu-bar"></span>
+                <span class="header__menu-bar"></span>
+            </button>
+            <nav class="header__nav" aria-label="メインナビゲーション">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item"><a href="#plans" class="header__nav-link">Plans</a></li>
+                    <li class="header__nav-item"><a href="#how-it-works" class="header__nav-link">How It Works</a></li>
+                    <li class="header__nav-item"><a href="#beers" class="header__nav-link">Beers</a></li>
+                    <li class="header__nav-item"><a href="#faq" class="header__nav-link">FAQ</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO ========== -->
+    <section class="hero">
+        <div class="hero__inner container">
+            <div class="hero__content">
+                <p class="hero__tagline">MONTHLY CRAFT BEER SUBSCRIPTION</p>
+                <h1 class="hero__title">毎月届く、<br>世界のクラフトビール。</h1>
+                <p class="hero__description">
+                    世界中のブルワリーから厳選したクラフトビールを、<br class="hero__br--desktop">
+                    毎月ご自宅までお届けします。
+                </p>
+                <div class="hero__actions">
+                    <a href="#plans" class="hero__cta hero__cta--primary">プランを選ぶ</a>
+                    <a href="#how-it-works" class="hero__cta hero__cta--secondary">仕組みを見る</a>
+                </div>
+            </div>
+            <div class="hero__visual">
+                <img src="https://images.pexels.com/photos/15235096/pexels-photo-15235096.jpeg?auto=compress&cs=tinysrgb&w=1200"
+                    alt="木製テーブルに並んだクラフトビールの飲み比べセット" class="hero__image" loading="eager">
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== HOW IT WORKS ========== -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="how-it-works__inner container">
+            <p class="section-label">HOW IT WORKS</p>
+            <h2 class="section-title">届くまでの3ステップ</h2>
+            <div class="how-it-works__steps">
+                <div class="step">
+                    <div class="step__number">01</div>
+                    <div class="step__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <rect x="8" y="12" width="32" height="24" rx="3" stroke="currentColor" stroke-width="3" />
+                            <path d="M16 22L24 28L32 22" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="step__title">選ぶ</h3>
+                    <p class="step__description">3つのプランから、<br>好みに合わせて選択。</p>
+                </div>
+                <div class="step__connector" aria-hidden="true"></div>
+                <div class="step">
+                    <div class="step__number">02</div>
+                    <div class="step__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <rect x="10" y="8" width="28" height="32" rx="3" stroke="currentColor" stroke-width="3" />
+                            <line x1="16" y1="18" x2="32" y2="18" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                            <line x1="16" y1="24" x2="28" y2="24" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                            <line x1="16" y1="30" x2="24" y2="30" stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" />
+                        </svg>
+                    </div>
+                    <h3 class="step__title">届く</h3>
+                    <p class="step__description">毎月15日前後に、<br>厳選ビールをお届け。</p>
+                </div>
+                <div class="step__connector" aria-hidden="true"></div>
+                <div class="step">
+                    <div class="step__number">03</div>
+                    <div class="step__icon">
+                        <svg width="48" height="48" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                            <path d="M24 8C18 8 12 14 12 22C12 30 24 40 24 40C24 40 36 30 36 22C36 14 30 8 24 8Z"
+                                stroke="currentColor" stroke-width="3" />
+                            <circle cx="24" cy="22" r="4" stroke="currentColor" stroke-width="3" />
+                        </svg>
+                    </div>
+                    <h3 class="step__title">楽しむ</h3>
+                    <p class="step__description">仲間と一緒に、<br>新しいビール体験を。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== PLANS ========== -->
+    <section class="plans" id="plans">
+        <div class="plans__inner container">
+            <p class="section-label">PLANS</p>
+            <h2 class="section-title">あなたにぴったりのプラン</h2>
+            <p class="section-subtitle">全プラン送料無料・いつでも解約可能です。</p>
+            <div class="plans__grid">
+
+                <!-- Starter Plan -->
+                <article class="plan-card" data-plan-name="STARTER" data-plan-summary="3本 / 月・¥2,980（税込）">
+                    <div class="plan-card__header">
+                        <h3 class="plan-card__name">STARTER</h3>
+                        <p class="plan-card__bottles">3本 / 月</p>
+                    </div>
+                    <div class="plan-card__pricing">
+                        <span class="plan-card__price">¥2,980</span>
+                        <span class="plan-card__period">/ 月（税込）</span>
+                    </div>
+                    <p class="plan-card__description">初心者におすすめ。毎月3本の厳選ビールで、新しい味覚に出会えます。</p>
+                    <ul class="plan-card__features">
+                        <li class="plan-card__feature">厳選クラフトビール 3本</li>
+                        <li class="plan-card__feature">テイスティングノート付き</li>
+                        <li class="plan-card__feature">送料無料</li>
+                        <li class="plan-card__feature">いつでも解約OK</li>
+                    </ul>
+                    <button type="button" class="plan-card__cta" aria-pressed="false">このプランを選ぶ</button>
+                </article>
+
+                <!-- Standard Plan (Recommended) -->
+                <article class="plan-card plan-card--recommended" data-plan-name="STANDARD"
+                    data-plan-summary="6本 / 月・¥4,980（税込）">
+                    <div class="plan-card__badge">MOST POPULAR</div>
+                    <div class="plan-card__header">
+                        <h3 class="plan-card__name">STANDARD</h3>
+                        <p class="plan-card__bottles">6本 / 月</p>
+                    </div>
+                    <div class="plan-card__pricing">
+                        <span class="plan-card__price">¥4,980</span>
+                        <span class="plan-card__period">/ 月（税込）</span>
+                    </div>
+                    <p class="plan-card__description">一番人気のプラン。多彩な6本で、週末のビールタイムがもっと楽しく。</p>
+                    <ul class="plan-card__features">
+                        <li class="plan-card__feature">厳選クラフトビール 6本</li>
+                        <li class="plan-card__feature">テイスティングノート付き</li>
+                        <li class="plan-card__feature">限定ビール優先アクセス</li>
+                        <li class="plan-card__feature">送料無料</li>
+                        <li class="plan-card__feature">いつでも解約OK</li>
+                    </ul>
+                    <button type="button" class="plan-card__cta" aria-pressed="false">このプランを選ぶ</button>
+                </article>
+
+                <!-- Premium Plan -->
+                <article class="plan-card" data-plan-name="PREMIUM" data-plan-summary="12本 / 月・¥8,980（税込）">
+                    <div class="plan-card__header">
+                        <h3 class="plan-card__name">PREMIUM</h3>
+                        <p class="plan-card__bottles">12本 / 月</p>
+                    </div>
+                    <div class="plan-card__pricing">
+                        <span class="plan-card__price">¥8,980</span>
+                        <span class="plan-card__period">/ 月（税込）</span>
+                    </div>
+                    <p class="plan-card__description">愛好家のための贅沢プラン。多彩な12本で、毎日が新しい発見の連続。</p>
+                    <ul class="plan-card__features">
+                        <li class="plan-card__feature">厳選クラフトビール 12本</li>
+                        <li class="plan-card__feature">テイスティングノート付き</li>
+                        <li class="plan-card__feature">限定ビール優先アクセス</li>
+                        <li class="plan-card__feature">オリジナルグラス付き</li>
+                        <li class="plan-card__feature">送料無料</li>
+                        <li class="plan-card__feature">いつでも解約OK</li>
+                    </ul>
+                    <button type="button" class="plan-card__cta" aria-pressed="false">このプランを選ぶ</button>
+                </article>
+
+            </div>
+            <div class="plans__status" id="plan-status" aria-live="polite">
+                <p class="plans__status-text">お好みのプランを1つ選択してください。</p>
+                <button type="button" class="plans__clear-btn" id="plan-clear-btn" hidden>選択を解除</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== THIS MONTH'S BEERS ========== -->
+    <section class="beers" id="beers">
+        <div class="beers__inner container">
+            <p class="section-label">THIS MONTH'S SELECTION</p>
+            <h2 class="section-title">今月のラインナップ</h2>
+            <p class="section-subtitle">4月のテーマ：「Spring Hop Explosion — 春のホップ祭り」</p>
+            <div class="beers__grid">
+
+                <article class="beer-card">
+                    <div class="beer-card__image-wrapper">
+                        <img src="https://images.pexels.com/photos/27623973/pexels-photo-27623973.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Cloud Nine Haze IPA" class="beer-card__image" loading="lazy">
+                    </div>
+                    <div class="beer-card__details">
+                        <span class="beer-card__style">Hazy IPA</span>
+                        <h3 class="beer-card__name">Cloud Nine Haze</h3>
+                        <p class="beer-card__brewery">Pacific Drift Brewing — Portland, OR</p>
+                        <div class="beer-card__meta">
+                            <span class="beer-card__abv">ABV 6.7%</span>
+                            <span class="beer-card__ibu">IBU 55</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="beer-card">
+                    <div class="beer-card__image-wrapper">
+                        <img src="https://images.pexels.com/photos/14356408/pexels-photo-14356408.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Sakura Breeze Wheat Ale" class="beer-card__image" loading="lazy">
+                    </div>
+                    <div class="beer-card__details">
+                        <span class="beer-card__style">Wheat Ale</span>
+                        <h3 class="beer-card__name">Sakura Breeze</h3>
+                        <p class="beer-card__brewery">白峰クラフト醸造所 — 長野県</p>
+                        <div class="beer-card__meta">
+                            <span class="beer-card__abv">ABV 5.2%</span>
+                            <span class="beer-card__ibu">IBU 20</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="beer-card">
+                    <div class="beer-card__image-wrapper">
+                        <img src="https://images.pexels.com/photos/17299781/pexels-photo-17299781.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Copper Trail Amber Ale" class="beer-card__image" loading="lazy">
+                    </div>
+                    <div class="beer-card__details">
+                        <span class="beer-card__style">Amber Ale</span>
+                        <h3 class="beer-card__name">Copper Trail</h3>
+                        <p class="beer-card__brewery">Highland Barrel Works — Edinburgh, UK</p>
+                        <div class="beer-card__meta">
+                            <span class="beer-card__abv">ABV 5.8%</span>
+                            <span class="beer-card__ibu">IBU 35</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="beer-card">
+                    <div class="beer-card__image-wrapper">
+                        <img src="https://images.pexels.com/photos/12489338/pexels-photo-12489338.jpeg?auto=compress&cs=tinysrgb&w=800"
+                            alt="Citrus Spark Pale Ale" class="beer-card__image" loading="lazy">
+                    </div>
+                    <div class="beer-card__details">
+                        <span class="beer-card__style">Pale Ale</span>
+                        <h3 class="beer-card__name">Citrus Spark</h3>
+                        <p class="beer-card__brewery">Nordic Hop Lab — Oslo, NO</p>
+                        <div class="beer-card__meta">
+                            <span class="beer-card__abv">ABV 4.9%</span>
+                            <span class="beer-card__ibu">IBU 40</span>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== TRUST / PROGRESS ========== -->
+    <section class="trust">
+        <div class="trust__inner container">
+            <p class="section-label">WHY CRAFT BEER BOX?</p>
+            <h2 class="section-title">選ばれる理由</h2>
+            <div class="trust__grid">
+                <div class="trust__stat">
+                    <span class="trust__number" data-target="10000">0</span>
+                    <span class="trust__plus">+</span>
+                    <p class="trust__label">SUBSCRIBERS</p>
+                    <p class="trust__sublabel">定期購読者数</p>
+                </div>
+                <div class="trust__stat">
+                    <span class="trust__number" data-target="500">0</span>
+                    <span class="trust__plus">+</span>
+                    <p class="trust__label">BREWERIES</p>
+                    <p class="trust__sublabel">提携ブルワリー</p>
+                </div>
+                <div class="trust__stat">
+                    <span class="trust__number" data-target="50">0</span>
+                    <span class="trust__plus">+</span>
+                    <p class="trust__label">COUNTRIES</p>
+                    <p class="trust__sublabel">対象国</p>
+                </div>
+            </div>
+            <div class="trust__satisfaction">
+                <div class="trust__satisfaction-header">
+                    <span class="trust__satisfaction-title">顧客満足度</span>
+                    <span class="trust__satisfaction-value">94.8%</span>
+                </div>
+                <div class="trust__progress-bar">
+                    <div class="trust__progress-fill" data-width="94.8"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== FAQ ========== -->
+    <section class="faq" id="faq">
+        <div class="faq__inner container">
+            <p class="section-label">FAQ</p>
+            <h2 class="section-title">よくあるご質問</h2>
+            <div class="faq__list">
+
+                <details class="faq__item">
+                    <summary class="faq__question">配送日はいつですか？</summary>
+                    <div class="faq__answer">
+                        <p>毎月15日前後にお届けし、3日前にメールでお知らせします。ヤマト運輸のクール便で、日時指定も可能です。</p>
+                    </div>
+                </details>
+
+                <details class="faq__item">
+                    <summary class="faq__question">解約はいつでもできますか？</summary>
+                    <div class="faq__answer">
+                        <p>はい、マイページからいつでも解約できます。次回配送日の7日前までにお手続きください。解約金や違約金は一切かかりません。</p>
+                    </div>
+                </details>
+
+                <details class="faq__item">
+                    <summary class="faq__question">届くビールは選べますか？</summary>
+                    <div class="faq__answer">
+                        <p>キュレーター厳選のビールをお届けしますが、マイページの味覚プロフィールから苦手なスタイルを除外できます。</p>
+                    </div>
+                </details>
+
+                <details class="faq__item">
+                    <summary class="faq__question">プランの変更はできますか？</summary>
+                    <div class="faq__answer">
+                        <p>はい、マイページからいつでも変更できます。アップグレード・ダウングレードともに次回配送分から適用されます。</p>
+                    </div>
+                </details>
+
+                <details class="faq__item">
+                    <summary class="faq__question">支払い方法は何がありますか？</summary>
+                    <div class="faq__answer">
+                        <p>クレジットカード（Visa・Mastercard・AMEX・JCB）、デビットカード、PayPayに対応しています。課金日は毎月の初回登録日です。</p>
+                    </div>
+                </details>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ========== CANCEL POLICY ========== -->
+    <section class="cancel-policy">
+        <div class="cancel-policy__inner container">
+            <p class="section-label">CANCELLATION</p>
+            <h2 class="section-title">解約について</h2>
+            <p class="cancel-policy__intro">CRAFT BEER BOXはいつでも簡単に解約できます。違約金は一切ありません。</p>
+            <div class="cancel-policy__steps">
+                <div class="cancel-policy__step">
+                    <span class="cancel-policy__step-number">1</span>
+                    <div class="cancel-policy__step-content">
+                        <h3 class="cancel-policy__step-title">マイページにログイン</h3>
+                        <p class="cancel-policy__step-text">登録メールアドレスとパスワードでログインします。</p>
+                    </div>
+                </div>
+                <div class="cancel-policy__step">
+                    <span class="cancel-policy__step-number">2</span>
+                    <div class="cancel-policy__step-content">
+                        <h3 class="cancel-policy__step-title">「サブスクリプション管理」を選択</h3>
+                        <p class="cancel-policy__step-text">アカウント設定メニューから「サブスクリプション管理」を開きます。</p>
+                    </div>
+                </div>
+                <div class="cancel-policy__step">
+                    <span class="cancel-policy__step-number">3</span>
+                    <div class="cancel-policy__step-content">
+                        <h3 class="cancel-policy__step-title">「解約する」をクリック</h3>
+                        <p class="cancel-policy__step-text">確認画面で「解約を確定」を押すと完了です。次回配送日の7日前までにお手続きください。</p>
+                    </div>
+                </div>
+            </div>
+            <p class="cancel-policy__note">※ 解約後も、お支払い済みの月の配送は通常通り届きます。再開はいつでも可能です。</p>
+        </div>
+    </section>
+
+    <!-- ========== CTA BANNER ========== -->
+    <section class="cta-banner">
+        <div class="cta-banner__inner container">
+            <h2 class="cta-banner__title">YOUR BEER JOURNEY<br>STARTS HERE.</h2>
+            <p class="cta-banner__text">今すぐ始めて、世界のクラフトビールを楽しもう。</p>
+            <a href="#plans" class="cta-banner__button">プランを選ぶ</a>
+        </div>
+    </section>
+
+    <!-- ========== FOOTER ========== -->
+    <footer class="footer">
+        <div class="footer__inner container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <span class="footer__logo">CRAFT BEER BOX</span>
+                    <p class="footer__tagline">毎月届く、世界のクラフトビール。</p>
+                </div>
+                <div class="footer__links">
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">SERVICE</h4>
+                        <ul class="footer__list">
+                            <li><a href="#plans" class="footer__link">料金プラン</a></li>
+                            <li><a href="#how-it-works" class="footer__link">利用方法</a></li>
+                            <li><a href="#beers" class="footer__link">今月のビール</a></li>
+                            <li><a href="#faq" class="footer__link">よくある質問</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">COMPANY</h4>
+                        <ul class="footer__list">
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="company">会社概要</button></li>
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="careers">採用情報</button></li>
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="contact">お問い合わせ</button></li>
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="blog">ブログ</button></li>
+                        </ul>
+                    </div>
+                    <div class="footer__column">
+                        <h4 class="footer__column-title">LEGAL</h4>
+                        <ul class="footer__list">
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="terms">利用規約</button></li>
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="privacy">プライバシーポリシー</button></li>
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="tokushoho">特定商取引法に基づく表記</button></li>
+                            <li><button type="button" class="footer__link footer__link--btn"
+                                    data-modal="cancel-policy">解約ポリシー</button></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__legal">お酒は20歳になってから。飲酒運転は法律で禁止されています。</p>
+                <p class="footer__copyright">&copy; 2026 CRAFT BEER BOX. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========== INFO MODAL (MOCK PAGES) ========== -->
+    <div class="info-modal" id="info-modal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" hidden>
+        <div class="info-modal__backdrop" data-modal-close></div>
+        <div class="info-modal__dialog">
+            <div class="info-modal__header">
+                <div>
+                    <p class="info-modal__label" id="info-modal-label">INFO</p>
+                    <h2 class="info-modal__title" id="info-modal-title"></h2>
+                </div>
+                <button type="button" class="info-modal__close" aria-label="閉じる" data-modal-close>&times;</button>
+            </div>
+            <div class="info-modal__body" id="info-modal-body"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

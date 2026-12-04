@@ -1,0 +1,486 @@
+/* ============================================
+   CRAFT BEER BOX — Script
+   ============================================ */
+
+document.addEventListener('DOMContentLoaded', () => {
+    initMobileMenu();
+    initPlanSelect();
+    initFaqAccordion();
+    initCounterAnimation();
+    initProgressBar();
+    initSmoothScrollClose();
+    initInfoModal();
+});
+
+/* ---------- Mobile Hamburger Menu ---------- */
+function initMobileMenu() {
+    const menuBtn = document.querySelector('.header__menu-btn');
+    const nav = document.querySelector('.header__nav');
+
+    if (!menuBtn || !nav) return;
+
+    menuBtn.addEventListener('click', () => {
+        const isOpen = nav.classList.toggle('is-open');
+        menuBtn.classList.toggle('is-active');
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+        document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    // Close menu when clicking a nav link
+    nav.querySelectorAll('.header__nav-link').forEach((link) => {
+        link.addEventListener('click', () => {
+            nav.classList.remove('is-open');
+            menuBtn.classList.remove('is-active');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        });
+    });
+
+    // Close menu when clicking outside
+    document.addEventListener('click', (e) => {
+        if (
+            nav.classList.contains('is-open') &&
+            !nav.contains(e.target) &&
+            !menuBtn.contains(e.target)
+        ) {
+            nav.classList.remove('is-open');
+            menuBtn.classList.remove('is-active');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            document.body.style.overflow = '';
+        }
+    });
+}
+
+/* ---------- Plan Card Select Interaction (Single Select & Toggle) ---------- */
+function initPlanSelect() {
+    const planCards = document.querySelectorAll('.plan-card');
+    const statusBox = document.getElementById('plan-status');
+    const statusText = statusBox?.querySelector('.plans__status-text');
+    const clearBtn = document.getElementById('plan-clear-btn');
+
+    if (planCards.length === 0) return;
+
+    const DEFAULT_BTN_TEXT = 'このプランを選ぶ';
+    const SELECTED_BTN_TEXT = '✓ 選択中（解除）';
+
+    const updateStatus = (selectedCard) => {
+        if (!statusBox || !statusText || !clearBtn) return;
+
+        if (selectedCard) {
+            const name = selectedCard.dataset.planName || '';
+            const summary = selectedCard.dataset.planSummary || '';
+            statusText.textContent = `選択中のプラン：${name}（${summary}）`;
+            statusBox.classList.add('is-selected');
+            clearBtn.hidden = false;
+        } else {
+            statusText.textContent = 'お好みのプランを1つ選択してください。';
+            statusBox.classList.remove('is-selected');
+            clearBtn.hidden = true;
+        }
+    };
+
+    const clearAllSelections = () => {
+        planCards.forEach((card) => {
+            card.classList.remove('is-selected');
+            const btn = card.querySelector('.plan-card__cta');
+            if (btn) {
+                btn.textContent = DEFAULT_BTN_TEXT;
+                btn.setAttribute('aria-pressed', 'false');
+            }
+        });
+        updateStatus(null);
+    };
+
+    planCards.forEach((card) => {
+        const ctaBtn = card.querySelector('.plan-card__cta');
+        if (!ctaBtn) return;
+
+        ctaBtn.addEventListener('click', (e) => {
+            e.preventDefault();
+            const wasSelected = card.classList.contains('is-selected');
+
+            clearAllSelections();
+
+            if (!wasSelected) {
+                card.classList.add('is-selected');
+                ctaBtn.textContent = SELECTED_BTN_TEXT;
+                ctaBtn.setAttribute('aria-pressed', 'true');
+                updateStatus(card);
+            }
+        });
+    });
+
+    if (clearBtn) {
+        clearBtn.addEventListener('click', clearAllSelections);
+    }
+}
+
+/* ---------- FAQ Accordion ---------- */
+function initFaqAccordion() {
+    const faqItems = document.querySelectorAll('.faq__item');
+
+    faqItems.forEach((item) => {
+        const summary = item.querySelector('.faq__question');
+        if (!summary) return;
+
+        summary.addEventListener('click', (e) => {
+            e.preventDefault();
+
+            // Close other open items
+            faqItems.forEach((otherItem) => {
+                if (otherItem !== item && otherItem.hasAttribute('open')) {
+                    otherItem.removeAttribute('open');
+                }
+            });
+
+            // Toggle current item
+            if (item.hasAttribute('open')) {
+                item.removeAttribute('open');
+            } else {
+                item.setAttribute('open', '');
+            }
+        });
+    });
+}
+
+/* ---------- Counter Animation on Scroll ---------- */
+function initCounterAnimation() {
+    const counters = document.querySelectorAll('.trust__number[data-target]');
+
+    if (counters.length === 0) return;
+
+    const animateCounter = (el) => {
+        const target = parseInt(el.getAttribute('data-target'), 10);
+        const duration = 2000;
+        const startTime = performance.now();
+
+        const easeOutQuart = (t) => 1 - Math.pow(1 - t, 4);
+
+        const step = (currentTime) => {
+            const elapsed = currentTime - startTime;
+            const progress = Math.min(elapsed / duration, 1);
+            const easedProgress = easeOutQuart(progress);
+            const current = Math.floor(easedProgress * target);
+
+            el.textContent = current.toLocaleString();
+
+            if (progress < 1) {
+                requestAnimationFrame(step);
+            } else {
+                el.textContent = target.toLocaleString();
+            }
+        };
+
+        requestAnimationFrame(step);
+    };
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    animateCounter(entry.target);
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.3 }
+    );
+
+    counters.forEach((counter) => observer.observe(counter));
+}
+
+/* ---------- Progress Bar Animation ---------- */
+function initProgressBar() {
+    const progressFill = document.querySelector('.trust__progress-fill');
+
+    if (!progressFill) return;
+
+    const targetWidth = progressFill.getAttribute('data-width');
+    progressFill.style.setProperty('--progress-width', targetWidth + '%');
+
+    const observer = new IntersectionObserver(
+        (entries) => {
+            entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                    progressFill.classList.add('is-animated');
+                    observer.unobserve(entry.target);
+                }
+            });
+        },
+        { threshold: 0.5 }
+    );
+
+    observer.observe(progressFill);
+}
+
+/* ---------- Close Mobile Menu on Smooth Scroll ---------- */
+function initSmoothScrollClose() {
+    document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', (e) => {
+            const targetId = anchor.getAttribute('href');
+            if (targetId === '#') return;
+
+            const targetEl = document.querySelector(targetId);
+            if (!targetEl) return;
+
+            e.preventDefault();
+
+            const headerHeight = document.querySelector('.header')?.offsetHeight || 72;
+
+            window.scrollTo({
+                top: targetEl.offsetTop - headerHeight,
+                behavior: 'smooth',
+            });
+        });
+    });
+}
+
+/* ---------- Info Modal (Mock Footer Pages) ---------- */
+function initInfoModal() {
+    const modal = document.getElementById('info-modal');
+    const modalLabel = document.getElementById('info-modal-label');
+    const modalTitle = document.getElementById('info-modal-title');
+    const modalBody = document.getElementById('info-modal-body');
+    const triggers = document.querySelectorAll('[data-modal]');
+
+    if (!modal || !modalLabel || !modalTitle || !modalBody || triggers.length === 0) return;
+
+    const MOCK_PAGES = {
+        company: {
+            label: 'COMPANY',
+            title: '会社概要',
+            html: `
+                <span class="info-modal__badge">模擬ページ</span>
+                <p class="info-modal__lead">世界の個性豊かなクラフトビールを、もっと身近に楽しむための定期便サービスを運営しています。</p>
+                <table class="info-modal__table">
+                    <tr><th>会社名</th><td>株式会社クラフトビアボックス（CRAFT BEER BOX Inc.）</td></tr>
+                    <tr><th>設立</th><td>2022年4月</td></tr>
+                    <tr><th>代表取締役</th><td>山田 太郎</td></tr>
+                    <tr><th>所在地</th><td>〒150-0001 東京都渋谷区神宮前1-2-3 ビアビル4F</td></tr>
+                    <tr><th>事業内容</th><td>クラフトビールの輸入・定期配送サービスの企画運営</td></tr>
+                    <tr><th>酒類販売業免許</th><td>渋谷酒第0000号（通信販売酒類小売業免許）</td></tr>
+                </table>
+            `,
+        },
+        careers: {
+            label: 'CAREERS',
+            title: '採用情報',
+            html: `
+                <span class="info-modal__badge">模擬ページ</span>
+                <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集しています。フルリモート・フレックス勤務に対応しています。</p>
+                <div class="info-modal__card">
+                    <p class="info-modal__card-meta">正社員 / 東京・リモート可</p>
+                    <h3 class="info-modal__card-title">ビールキュレーター</h3>
+                    <p>国内外のブルワリー開拓、毎月のラインナップ選定、テイスティングノートの執筆を担当します。</p>
+                </div>
+                <div class="info-modal__card">
+                    <p class="info-modal__card-meta">正社員 / フルリモート</p>
+                    <h3 class="info-modal__card-title">フロントエンドエンジニア</h3>
+                    <p>定期便マイページや味覚診断UIの設計・開発を担当します。</p>
+                </div>
+                <div class="info-modal__card">
+                    <p class="info-modal__card-meta">正社員 / 東京・ハイブリッド</p>
+                    <h3 class="info-modal__card-title">カスタマーサクセス</h3>
+                    <p>会員様からのお問い合わせ対応や、配送体験の改善プロジェクトを推進します。</p>
+                </div>
+                <div style="margin-top: 16px;">
+                    <button type="button" class="info-modal__submit" id="mock-apply-btn">カジュアル面談を申し込む（模擬）</button>
+                    <div class="info-modal__feedback" id="mock-apply-feedback" hidden style="margin-top: 12px;"></div>
+                </div>
+            `,
+        },
+        contact: {
+            label: 'CONTACT',
+            title: 'お問い合わせ',
+            html: `
+                <span class="info-modal__badge">模擬フォーム</span>
+                <p class="info-modal__lead">配送やプランに関するご質問は、以下のフォームよりお気軽にお問い合わせください。</p>
+                <form class="info-modal__form" id="mock-contact-form">
+                    <div class="info-modal__field">
+                        <label for="contact-name">お名前</label>
+                        <input type="text" id="contact-name" required placeholder="例：山田 花子">
+                    </div>
+                    <div class="info-modal__field">
+                        <label for="contact-email">メールアドレス</label>
+                        <input type="email" id="contact-email" required placeholder="例：sample@example.com">
+                    </div>
+                    <div class="info-modal__field">
+                        <label for="contact-message">お問い合わせ内容</label>
+                        <textarea id="contact-message" rows="4" required placeholder="ご質問内容をご入力ください"></textarea>
+                    </div>
+                    <button type="submit" class="info-modal__submit">送信する（模擬）</button>
+                    <div class="info-modal__feedback" id="mock-contact-feedback" hidden></div>
+                </form>
+            `,
+        },
+        blog: {
+            label: 'BLOG',
+            title: 'ブログ',
+            html: `
+                <span class="info-modal__badge">模擬記事一覧</span>
+                <p class="info-modal__lead">ビアスタイル解説やブルワリー訪問記など、クラフトビールがもっと楽しくなる記事をお届けします。</p>
+                <article class="info-modal__card">
+                    <p class="info-modal__card-meta">2026.04.05 / FEATURE</p>
+                    <h3 class="info-modal__card-title">春のホップ祭り：Hazy IPAが愛される理由</h3>
+                    <p>柑橘やトロピカルフルーツのような香りと、まろやかな口当たりの秘密を解説します。</p>
+                </article>
+                <article class="info-modal__card">
+                    <p class="info-modal__card-meta">2026.03.22 / PAIRING</p>
+                    <h3 class="info-modal__card-title">週末に試したい、クラフトビールとチーズのペアリング</h3>
+                    <p>ヴァイツェン・アンバーエール・ペールエールそれぞれに合う定番チーズをご紹介。</p>
+                </article>
+                <article class="info-modal__card">
+                    <p class="info-modal__card-meta">2026.03.10 / GUIDE</p>
+                    <h3 class="info-modal__card-title">香りが劇的に変わる！ビアグラスの選び方入門</h3>
+                    <p>パイントグラスやチューリップグラスなど、スタイル別の最適なグラス選びをまとめました。</p>
+                </article>
+            `,
+        },
+        terms: {
+            label: 'LEGAL',
+            title: '利用規約',
+            html: `
+                <span class="info-modal__badge">模擬規約</span>
+                <div class="info-modal__section">
+                    <h3>第1条（適用）</h3>
+                    <p>本規約は、株式会社クラフトビアボックスが提供する定期便サービスの利用条件を定めるものです。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>第2条（年齢確認）</h3>
+                    <p>本サービスは酒類を取り扱うため、20歳未満の方はご利用いただけません。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>第3条（料金および支払い）</h3>
+                    <p>利用者は選択したプランの月額料金を、当社指定の決済手段にて支払うものとします。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>第4条（解約・変更）</h3>
+                    <p>プランの変更・解約は次回配送日の7日前までにマイページよりお手続きいただけます。</p>
+                </div>
+            `,
+        },
+        privacy: {
+            label: 'LEGAL',
+            title: 'プライバシーポリシー',
+            html: `
+                <span class="info-modal__badge">模擬ポリシー</span>
+                <div class="info-modal__section">
+                    <h3>1. 個人情報の収集</h3>
+                    <p>商品の配送および年齢確認のため、氏名・住所・生年月日・メールアドレス等を適正に取得します。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>2. 利用目的</h3>
+                    <p>取得した情報は、商品の発送、決済処理、お問い合わせ対応、サービス改善のみに利用します。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>3. 第三者提供</h3>
+                    <p>法令に基づく場合や配送業務の委託先を除き、ご本人の同意なく第三者へ提供いたしません。</p>
+                </div>
+            `,
+        },
+        tokushoho: {
+            label: 'LEGAL',
+            title: '特定商取引法に基づく表記',
+            html: `
+                <span class="info-modal__badge">模擬表記</span>
+                <table class="info-modal__table">
+                    <tr><th>販売業者</th><td>株式会社クラフトビアボックス</td></tr>
+                    <tr><th>運営統括責任者</th><td>山田 太郎</td></tr>
+                    <tr><th>所在地</th><td>〒150-0001 東京都渋谷区神宮前1-2-3 ビアビル4F</td></tr>
+                    <tr><th>連絡先</th><td>support@craftbeerbox.example.com（平日 10:00〜18:00）</td></tr>
+                    <tr><th>販売価格</th><td>各プランページに税込価格を表示（送料無料）</td></tr>
+                    <tr><th>支払方法</th><td>クレジットカード、デビットカード、PayPay</td></tr>
+                    <tr><th>引渡時期</th><td>毎月15日前後にヤマト運輸クール便にて発送</td></tr>
+                    <tr><th>返品・交換</th><td>破損・不良品は到着後7日以内にご連絡いただければ交換いたします。</td></tr>
+                </table>
+            `,
+        },
+        'cancel-policy': {
+            label: 'LEGAL',
+            title: '解約ポリシー',
+            html: `
+                <span class="info-modal__badge">模擬ポリシー</span>
+                <div class="info-modal__section">
+                    <h3>解約手続きと締切</h3>
+                    <p>マイページの「サブスクリプション管理」からいつでも解約できます。次回配送日の7日前までにお手続きください。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>違約金・最低利用期間</h3>
+                    <p>最低利用期間の縛りや解約違約金は一切かかりません。</p>
+                </div>
+                <div class="info-modal__section">
+                    <h3>解約後の配送と再開</h3>
+                    <p>お支払い済みの月の配送は通常通り届きます。アカウント情報は保持されるため、いつでも再開可能です。</p>
+                </div>
+            `,
+        },
+    };
+
+    let lastTrigger = null;
+
+    const closeModal = () => {
+        modal.hidden = true;
+        document.body.style.overflow = '';
+        if (lastTrigger) {
+            lastTrigger.focus();
+            lastTrigger = null;
+        }
+    };
+
+    const openModal = (key, triggerEl) => {
+        const page = MOCK_PAGES[key];
+        if (!page) return;
+
+        lastTrigger = triggerEl;
+        modalLabel.textContent = page.label;
+        modalTitle.textContent = page.title;
+        modalBody.innerHTML = page.html;
+        modal.hidden = false;
+        document.body.style.overflow = 'hidden';
+
+        const closeBtn = modal.querySelector('.info-modal__close');
+        if (closeBtn) closeBtn.focus();
+
+        // Bind mock contact form
+        const contactForm = document.getElementById('mock-contact-form');
+        if (contactForm) {
+            contactForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                const feedback = document.getElementById('mock-contact-feedback');
+                if (feedback) {
+                    feedback.textContent = 'お問い合わせを模擬送信しました。実際のご連絡は送信されていません。';
+                    feedback.hidden = false;
+                }
+                contactForm.reset();
+            });
+        }
+
+        // Bind mock careers button
+        const applyBtn = document.getElementById('mock-apply-btn');
+        if (applyBtn) {
+            applyBtn.addEventListener('click', () => {
+                const feedback = document.getElementById('mock-apply-feedback');
+                if (feedback) {
+                    feedback.textContent = 'カジュアル面談の模擬申し込みを受け付けました。';
+                    feedback.hidden = false;
+                }
+            });
+        }
+    };
+
+    triggers.forEach((trigger) => {
+        trigger.addEventListener('click', () => {
+            openModal(trigger.dataset.modal, trigger);
+        });
+    });
+
+    modal.querySelectorAll('[data-modal-close]').forEach((el) => {
+        el.addEventListener('click', closeModal);
+    });
+
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !modal.hidden) {
+            closeModal();
+        }
+    });
+}

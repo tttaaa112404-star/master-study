@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCHI JOURNAL — Tech, Architecture &amp; Future Spatial Media</title>
+    <meta name="description" content="月間100万PVの先進デザイン＆テクノロジーメディア ARCHI JOURNAL。建築・都市・インテリア・プロダクト・エッセイの最新トレンドを配信。">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=PT+Serif:ital,wght@0,400;0,700;1,400;1,700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ============================
+       HEADER (Masthead + Nav)
+  ============================= -->
+    <header class="header">
+        <div class="header__top-bar">
+            <div class="header__top-inner">
+                <span class="header__edition">VOL. 142 / ISSUE 2026.12</span>
+                <span class="header__tagline">DESIGN, ARCHITECTURE &amp; URBAN TECH — 1M+ MONTHLY READERS</span>
+                <span class="header__date">WED, DEC 02, 2026</span>
+            </div>
+        </div>
+
+        <div class="header__inner">
+            <a href="#top" class="header__logo" id="js-logo-home">
+                <span class="header__logo-mark" aria-hidden="true"></span>
+                <span class="header__logo-text">ARCHI</span>
+                <span class="header__logo-accent">JOURNAL</span>
+            </a>
+
+            <nav class="header__nav" id="js-nav" aria-label="メインナビゲーション">
+                <ul class="header__nav-list">
+                    <li class="header__nav-item">
+                        <a href="#cat-architecture" class="header__nav-link header__nav-link--active"
+                            data-category="architecture">Architecture</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#cat-interior" class="header__nav-link" data-category="interior">Interior</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#cat-urban" class="header__nav-link" data-category="urban">Urban</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#cat-object" class="header__nav-link" data-category="object">Object</a>
+                    </li>
+                    <li class="header__nav-item">
+                        <a href="#cat-essay" class="header__nav-link" data-category="essay">Essay</a>
+                    </li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <button class="header__search-btn" id="js-search-toggle" aria-label="検索を開く" aria-expanded="false"
+                    type="button">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                    </svg>
+                    <span class="header__search-label">SEARCH</span>
+                </button>
+                <button class="header__hamburger" id="js-hamburger" aria-label="メニューを開く" aria-expanded="false"
+                    type="button">
+                    <span class="header__hamburger-line"></span>
+                    <span class="header__hamburger-line"></span>
+                    <span class="header__hamburger-line"></span>
+                </button>
+            </div>
+        </div>
+
+        <!-- Search Overlay -->
+        <div class="header__search-overlay" id="js-search-overlay" aria-hidden="true">
+            <div class="header__search-container">
+                <input type="search" class="header__search-input" id="js-search-input"
+                    placeholder="キーワードで記事を検索（例：CLT、京都、都市、照明、AI）..." aria-label="記事を検索">
+                <button class="header__search-close" id="js-search-close" aria-label="検索を閉じる" type="button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="header__search-results" id="js-search-results" aria-live="polite"></div>
+        </div>
+    </header>
+
+    <!-- ============================
+       BREAKING / TICKER
+  ============================= -->
+    <div class="ticker" role="region" aria-label="最新ニュース">
+        <div class="ticker__label">
+            <span class="ticker__pulse" aria-hidden="true"></span>
+            <span>BREAKING</span>
+        </div>
+        <div class="ticker__track">
+            <div class="ticker__content">
+                <span class="ticker__item">Pritzker Architecture Prize 2026 announces laureate — Sustainable timber
+                    urbanism</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">瀬戸内国際建築トリエンナーレ2026、全14パビリオンの設計者と公開日程を発表</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">Nordic Design Pavilion unveils zero-carbon modular housing in
+                    Copenhagen</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">東京・湾岸エリア再開発プロジェクト「HARBOR LOOP」第1期棟が竣工</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">Pritzker Architecture Prize 2026 announces laureate — Sustainable timber
+                    urbanism</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">瀬戸内国際建築トリエンナーレ2026、全14パビリオンの設計者と公開日程を発表</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">Nordic Design Pavilion unveils zero-carbon modular housing in
+                    Copenhagen</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+                <span class="ticker__item">東京・湾岸エリア再開発プロジェクト「HARBOR LOOP」第1期棟が竣工</span>
+                <span class="ticker__separator" aria-hidden="true">/</span>
+            </div>
+        </div>
+    </div>
+
+    <main class="main" id="top">
+
+        <!-- ============================
+         FEATURED SECTION (The Verge / Wired Editorial Grid)
+    ============================= -->
+        <section class="featured" id="featured">
+            <div class="featured__inner">
+                <article class="featured__hero">
+                    <a href="#article-hero" class="featured__hero-link" data-article-modal="hero">
+                        <div class="featured__hero-image-wrap">
+                            <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85"
+                                alt="光が差し込むミニマルな現代建築空間" class="featured__hero-image" loading="eager">
+                            <span class="featured__hero-badge">COVER STORY</span>
+                        </div>
+                        <div class="featured__hero-body">
+                            <div class="featured__kicker">
+                                <span class="featured__tag">ARCHITECTURE</span>
+                                <span class="featured__read-time">9 MIN READ</span>
+                            </div>
+                            <h1 class="featured__hero-title">光と影を設計する — <span class="u-ib">現代日本建築が描く</span><span
+                                    class="u-ib">「余白」の美学</span></h1>
+                            <p class="featured__hero-excerpt">
+                                過度な装飾を削ぎ落とし、自然光の移ろいと素材の質感そのものを主役に据える次世代の建築家たち。軽井沢の森に佇む私設美術館から都市の狭小住宅まで、いま注目すべき6つの空間を<span
+                                    class="u-ib">取材します。</span>
+                            </p>
+                            <div class="featured__hero-meta">
+                                <span class="featured__hero-author">BY 佐伯 悠真</span>
+                                <span class="featured__meta-dot" aria-hidden="true">•</span>
+                                <time class="featured__hero-time" datetime="2026-12-01">DEC 01, 2026</time>
+                            </div>
+                        </div>
+                    </a>
+                </article>
+
+                <div class="featured__sub">
+                    <div class="featured__sub-header">
+                        <span class="featured__sub-heading">TOP STORIES</span>
+                        <span class="featured__sub-count">02 PICKS</span>
+                    </div>
+
+                    <article class="featured__sub-item">
+                        <a href="#article-sub1" class="featured__sub-link" data-article-modal="sub1">
+                            <div class="featured__sub-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80"
+                                    alt="木の温もりとミニマルな家具が調和する室内" class="featured__sub-image" loading="eager">
+                                <span class="featured__sub-tag">INTERIOR</span>
+                            </div>
+                            <div class="featured__sub-body">
+                                <h2 class="featured__sub-title">京都・町家リノベーション最前線 — <span class="u-ib">伝統木組みと</span><span
+                                        class="u-ib">現代家具の調和</span></h2>
+                                <p class="featured__sub-excerpt">
+                                    築120年の構造を活かしながら断熱性能と静謐な空間体験を両立した最新再生事例を<span class="u-ib">紹介します。</span>
+                                </p>
+                                <div class="featured__sub-meta">
+                                    <span class="featured__sub-author">森川 栞</span>
+                                    <time class="featured__sub-time" datetime="2026-11-29">NOV 29, 2026</time>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+
+                    <article class="featured__sub-item">
+                        <a href="#article-sub2" class="featured__sub-link" data-article-modal="sub2">
+                            <div class="featured__sub-image-wrap">
+                                <img src="https://images.unsplash.com/photo-1479839672679-a46483c0e7c8?auto=format&fit=crop&w=900&q=80"
+                                    alt="幾何学的な現代建築のファサードと都市空間" class="featured__sub-image" loading="eager">
+                                <span class="featured__sub-tag">URBAN</span>
+                            </div>
+                            <div class="featured__sub-body">
+                                <h2 class="featured__sub-title">歩く都市への回帰 — <span class="u-ib">欧州5都市が進める</span><span
+                                        class="u-ib">「15分圏内」の空間設計</span></h2>
+                                <p class="featured__sub-excerpt">
+                                    モビリティと公共広場を再編し、人間のスケールを取り戻す都市データ活用の最前線を<span class="u-ib">追います。</span>
+                                </p>
+                                <div class="featured__sub-meta">
+                                    <span class="featured__sub-author">藤井 健介</span>
+                                    <time class="featured__sub-time" datetime="2026-11-27">NOV 27, 2026</time>
+                                </div>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============================
+         CONTENT + SIDEBAR LAYOUT
+    ============================= -->
+        <div class="content-layout" id="articles">
+            <div class="content-layout__inner">
+                <div class="content-layout__main">
+
+                    <!-- TABS: 新着 / 人気 -->
+                    <div class="tabs-bar">
+                        <div class="tabs" role="tablist" aria-label="記事一覧の切り替え">
+                            <div class="tabs__header">
+                                <button class="tabs__btn tabs__btn--active" data-tab="latest" role="tab"
+                                    aria-selected="true" aria-controls="tab-latest" type="button">
+                                    <span class="tabs__btn-en">LATEST</span>
+                                    <span class="tabs__btn-ja">新着</span>
+                                </button>
+                                <button class="tabs__btn" data-tab="popular" role="tab" aria-selected="false"
+                                    aria-controls="tab-popular" type="button">
+                                    <span class="tabs__btn-en">POPULAR</span>
+                                    <span class="tabs__btn-ja">人気</span>
+                                </button>
+                            </div>
+                            <div class="tabs__indicator" aria-hidden="true"></div>
+                        </div>
+
+                        <div class="category-pills" aria-label="カテゴリ絞り込み">
+                            <button class="category-pill category-pill--active" data-filter="all"
+                                type="button">All</button>
+                            <button class="category-pill" data-filter="architecture" type="button">Architecture</button>
+                            <button class="category-pill" data-filter="interior" type="button">Interior</button>
+                            <button class="category-pill" data-filter="urban" type="button">Urban</button>
+                            <button class="category-pill" data-filter="object" type="button">Object</button>
+                            <button class="category-pill" data-filter="essay" type="button">Essay</button>
+                        </div>
+                    </div>
+
+                    <!-- TAB PANEL 1: 新着 (カテゴリ別グリッド) -->
+                    <div class="tab-panel" id="tab-latest" role="tabpanel">
+
+                        <!-- Category 1: Architecture & Interior -->
+                        <section class="category-section" id="cat-architecture"
+                            data-section-cats="architecture interior">
+                            <div class="category-section__header">
+                                <div class="category-section__title-wrap">
+                                    <span class="category-section__index">01</span>
+                                    <h2 class="category-section__title">Architecture &amp; Interior</h2>
+                                </div>
+                                <a href="#cat-architecture" class="category-section__more"
+                                    data-page-modal="category-architecture">すべて見る →</a>
+                            </div>
+
+                            <div class="category-section__grid">
+                                <article class="article-card" data-cat="architecture" id="cat-interior">
+                                    <a href="#article-clt" class="article-card__link" data-article-modal="clt">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=800&q=80"
+                                                alt="洗練された現代建築の幾何学的な構造" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">ARCHITECTURE</span>
+                                            <h3 class="article-card__title">国産CLT材が拓く中高層木造建築 — <span
+                                                    class="u-ib">都市の森をつくる</span><span class="u-ib">構造技術</span></h3>
+                                            <p class="article-card__excerpt">
+                                                環境負荷の低減と温かな空間体験を両立する直交集成板（CLT）。最新の耐火・構造設計の事例を<span
+                                                    class="u-ib">紹介します。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">黒田 航平</span>
+                                                <time class="article-card__time" datetime="2026-11-26">2026.11.26</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="interior">
+                                    <a href="#article-workspace" class="article-card__link"
+                                        data-article-modal="workspace">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80"
+                                                alt="柔らかな自然光が差し込むミニマルな室内空間" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">INTERIOR</span>
+                                            <h3 class="article-card__title">静寂を纏うワークスペース — <span
+                                                    class="u-ib">音響と照明から</span><span class="u-ib">考える書斎設計</span></h3>
+                                            <p class="article-card__excerpt">
+                                                吸音左官壁と間接照明を組み合わせ、集中と緩和を心地よく切り替える書斎空間のディテールを<span
+                                                    class="u-ib">紐解きます。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">西村 彩乃</span>
+                                                <time class="article-card__time" datetime="2026-11-24">2026.11.24</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="architecture">
+                                    <a href="#article-ai-bim" class="article-card__link" data-article-modal="ai-bim">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+                                                alt="デジタル設計と建築図面のワークフロー" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">ARCHITECTURE</span>
+                                            <h3 class="article-card__title">生成AIとBIMが変える設計現場 — <span
+                                                    class="u-ib">パラメトリック建築の</span><span class="u-ib">新時代</span></h3>
+                                            <p class="article-card__excerpt">
+                                                日照シミュレーションから構造最適化まで、アルゴリズムと建築家の創造性が交差する実務を<span
+                                                    class="u-ib">探ります。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">神谷 俊介</span>
+                                                <time class="article-card__time" datetime="2026-11-23">2026.11.23</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+                            </div>
+                        </section>
+
+                        <!-- Category 2: Urban & Smart City -->
+                        <section class="category-section" id="cat-urban" data-section-cats="urban">
+                            <div class="category-section__header">
+                                <div class="category-section__title-wrap">
+                                    <span class="category-section__index">02</span>
+                                    <h2 class="category-section__title">Urban &amp; Civic Tech</h2>
+                                </div>
+                                <a href="#cat-urban" class="category-section__more"
+                                    data-page-modal="category-urban">すべて見る →</a>
+                            </div>
+
+                            <div class="category-section__grid">
+                                <article class="article-card" data-cat="urban">
+                                    <a href="#article-factory" class="article-card__link" data-article-modal="factory">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=800&q=80"
+                                                alt="既存の躯体を活かした開放的な複合空間" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">URBAN</span>
+                                            <h3 class="article-card__title">築50年の印刷工場を文化拠点へ — <span
+                                                    class="u-ib">コンバージョン建築の</span><span class="u-ib">現在地</span></h3>
+                                            <p class="article-card__excerpt">
+                                                既存の鉄骨トラスや経年変化した躯体を活かし、地域の表現者が集う複合拠点へと再生した計画を<span
+                                                    class="u-ib">追います。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">立花 誠一</span>
+                                                <time class="article-card__time" datetime="2026-11-22">2026.11.22</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="urban">
+                                    <a href="#article-harbor" class="article-card__link" data-article-modal="harbor">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=800&q=80"
+                                                alt="湾岸エリアの次世代都市建築と広場" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">URBAN</span>
+                                            <h3 class="article-card__title">湾岸「HARBOR LOOP」解剖 — <span
+                                                    class="u-ib">自動運転と歩道が</span><span class="u-ib">共存する街区</span></h3>
+                                            <p class="article-card__excerpt">
+                                                エネルギーの地産地消と人中心の動線計画を統合した東京湾岸の新たなモデル地区を<span class="u-ib">検証します。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">藤井 健介</span>
+                                                <time class="article-card__time" datetime="2026-11-21">2026.11.21</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="urban">
+                                    <a href="#article-nordic" class="article-card__link" data-article-modal="nordic">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80"
+                                                alt="緑と調和する脱炭素モジュラー住宅群" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">URBAN</span>
+                                            <h3 class="article-card__title">コペンハーゲン発モジュラー住宅 — <span
+                                                    class="u-ib">脱炭素時代の</span><span class="u-ib">集合住宅モデル</span></h3>
+                                            <p class="article-card__excerpt">
+                                                解体と再利用を前提にした木質ユニット工法が、欧州の住宅供給と都市景観をどう変えるか<span
+                                                    class="u-ib">分析します。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">大沢 莉子</span>
+                                                <time class="article-card__time" datetime="2026-11-19">2026.11.19</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+                            </div>
+                        </section>
+
+                        <!-- Category 3: Object & Essay -->
+                        <section class="category-section" id="cat-object" data-section-cats="object essay">
+                            <div class="category-section__header">
+                                <div class="category-section__title-wrap">
+                                    <span class="category-section__index">03</span>
+                                    <h2 class="category-section__title">Object &amp; Essay</h2>
+                                </div>
+                                <a href="#cat-object" class="category-section__more"
+                                    data-page-modal="category-object">すべて見る →</a>
+                            </div>
+
+                            <div class="category-section__grid">
+                                <article class="article-card" data-cat="object">
+                                    <a href="#article-chair" class="article-card__link" data-article-modal="chair">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80"
+                                                alt="美しい曲線を描くモダンなラウンジチェア" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">OBJECT</span>
+                                            <h3 class="article-card__title">一脚の椅子から始まる空間設計 — <span
+                                                    class="u-ib">現代木工家具の</span><span class="u-ib">フォルムと構造</span></h3>
+                                            <p class="article-card__excerpt">
+                                                無垢材のしなりと緻密な仕口が生み出す座り心地。空間の佇まいを決定づける名作チェアの造形美に<span
+                                                    class="u-ib">迫ります。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">高橋 玲奈</span>
+                                                <time class="article-card__time" datetime="2026-11-20">2026.11.20</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="object">
+                                    <a href="#article-lighting" class="article-card__link"
+                                        data-article-modal="lighting">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=800&q=80"
+                                                alt="柔らかな陰影をつくるミニマルなペンダント照明" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">OBJECT</span>
+                                            <h3 class="article-card__title">陰影をデザインする建築照明 — <span
+                                                    class="u-ib">素材の表情を引き出す</span><span class="u-ib">光の設計</span></h3>
+                                            <p class="article-card__excerpt">
+                                                明るさを足すのではなく暗がりを整える照明計画。真鍮や和紙を用いた最新のプロダクトと実装例を<span
+                                                    class="u-ib">紹介します。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">小川 拓海</span>
+                                                <time class="article-card__time" datetime="2026-11-18">2026.11.18</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="essay" id="cat-essay">
+                                    <a href="#article-essay" class="article-card__link" data-article-modal="essay">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80"
+                                                alt="マットな質感の現代陶器と手仕事の器" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">ESSAY</span>
+                                            <h3 class="article-card__title">デジタル時代に触覚を取り戻す — <span
+                                                    class="u-ib">土と建築が結ぶ</span><span class="u-ib">身体性の記録</span></h3>
+                                            <p class="article-card__excerpt">
+                                                画面越しの体験が日常を覆う今、なぜ私たちは左官や陶器の手触りに惹かれるのか。気鋭の論考を<span
+                                                    class="u-ib">届けます。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">白石 琴音</span>
+                                                <time class="article-card__time" datetime="2026-11-15">2026.11.15</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+                            </div>
+                        </section>
+
+                    </div>
+
+                    <!-- TAB PANEL 2: 人気 -->
+                    <div class="tab-panel" id="tab-popular" role="tabpanel" style="display: none;">
+                        <section class="category-section">
+                            <div class="category-section__header">
+                                <div class="category-section__title-wrap">
+                                    <span class="category-section__index">HOT</span>
+                                    <h2 class="category-section__title">Most Popular Stories</h2>
+                                </div>
+                                <span class="category-section__subnote">月間アクセス上位記事</span>
+                            </div>
+
+                            <div class="category-section__grid">
+                                <article class="article-card" data-cat="object">
+                                    <a href="#article-chair" class="article-card__link" data-article-modal="chair">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?auto=format&fit=crop&w=800&q=80"
+                                                alt="美しい曲線を描くモダンなラウンジチェア" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">OBJECT / 48.2K VIEWS</span>
+                                            <h3 class="article-card__title">一脚の椅子から始まる空間設計 — <span
+                                                    class="u-ib">現代木工家具の</span><span class="u-ib">フォルムと構造</span></h3>
+                                            <p class="article-card__excerpt">
+                                                無垢材のしなりと緻密な仕口が生み出す座り心地。空間の佇まいを決定づける名作チェアの造形美に<span
+                                                    class="u-ib">迫ります。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">高橋 玲奈</span>
+                                                <time class="article-card__time" datetime="2026-11-20">2026.11.20</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="architecture">
+                                    <a href="#article-ai-bim" class="article-card__link" data-article-modal="ai-bim">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=800&q=80"
+                                                alt="デジタル設計と建築図面のワークフロー" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">ARCHITECTURE / 41.7K VIEWS</span>
+                                            <h3 class="article-card__title">生成AIとBIMが変える設計現場 — <span
+                                                    class="u-ib">パラメトリック建築の</span><span class="u-ib">新時代</span></h3>
+                                            <p class="article-card__excerpt">
+                                                日照シミュレーションから構造最適化まで、アルゴリズムと建築家の創造性が交差する実務を<span
+                                                    class="u-ib">探ります。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">神谷 俊介</span>
+                                                <time class="article-card__time" datetime="2026-11-23">2026.11.23</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+
+                                <article class="article-card" data-cat="essay">
+                                    <a href="#article-essay" class="article-card__link" data-article-modal="essay">
+                                        <div class="article-card__image-wrap">
+                                            <img src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=800&q=80"
+                                                alt="マットな質感の現代陶器と手仕事の器" class="article-card__image" loading="lazy">
+                                        </div>
+                                        <div class="article-card__body">
+                                            <span class="article-card__tag">ESSAY / 36.4K VIEWS</span>
+                                            <h3 class="article-card__title">デジタル時代に触覚を取り戻す — <span
+                                                    class="u-ib">土と建築が結ぶ</span><span class="u-ib">身体性の記録</span></h3>
+                                            <p class="article-card__excerpt">
+                                                画面越しの体験が日常を覆う今、なぜ私たちは左官や陶器の手触りに惹かれるのか。気鋭の論考を<span
+                                                    class="u-ib">届けます。</span>
+                                            </p>
+                                            <div class="article-card__meta">
+                                                <span class="article-card__author">白石 琴音</span>
+                                                <time class="article-card__time" datetime="2026-11-15">2026.11.15</time>
+                                            </div>
+                                        </div>
+                                    </a>
+                                </article>
+                            </div>
+                        </section>
+                    </div>
+
+                </div>
+
+                <!-- ============================
+             SIDEBAR (Ranking TOP 5 + Newsletter)
+        ============================= -->
+                <aside class="content-layout__sidebar" id="ranking" aria-label="サイドバー">
+                    <section class="ranking-sidebar">
+                        <div class="ranking-sidebar__header">
+                            <h2 class="ranking-sidebar__title">MOST READ</h2>
+                            <span class="ranking-sidebar__subtitle">TOP 5 / WEEKLY</span>
+                        </div>
+
+                        <ol class="ranking-sidebar__list">
+                            <li class="ranking-sidebar__item">
+                                <a href="#rank-1" class="ranking-sidebar__link" data-article-modal="rank1">
+                                    <span class="ranking-sidebar__num ranking-sidebar__num--top">01</span>
+                                    <img src="https://images.unsplash.com/photo-1600566753376-12c8ab7fb75b?auto=format&fit=crop&w=320&q=80"
+                                        alt="ミニマルなコンクリート住宅の空間" class="ranking-sidebar__thumb" loading="lazy">
+                                    <div class="ranking-sidebar__body">
+                                        <h3 class="ranking-sidebar__item-title">安藤忠雄から次世代へ — <span
+                                                class="u-ib">コンクリート建築の</span><span class="u-ib">系譜と現在</span></h3>
+                                        <span class="ranking-sidebar__tag">ARCHITECTURE</span>
+                                    </div>
+                                </a>
+                            </li>
+
+                            <li class="ranking-sidebar__item">
+                                <a href="#rank-2" class="ranking-sidebar__link" data-article-modal="rank2">
+                                    <span class="ranking-sidebar__num">02</span>
+                                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=320&q=80"
+                                        alt="自然光が満ちるモダン住宅の吹き抜け" class="ranking-sidebar__thumb" loading="lazy">
+                                    <div class="ranking-sidebar__body">
+                                        <h3 class="ranking-sidebar__item-title">狭小地を豊かに変える<span
+                                                class="u-ib">光井戸と吹き抜けの</span><span class="u-ib">設計手法</span></h3>
+                                        <span class="ranking-sidebar__tag">INTERIOR</span>
+                                    </div>
+                                </a>
+                            </li>
+
+                            <li class="ranking-sidebar__item">
+                                <a href="#rank-3" class="ranking-sidebar__link" data-article-modal="rank3">
+                                    <span class="ranking-sidebar__num">03</span>
+                                    <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=320&q=80"
+                                        alt="北欧モダニズムの集合住宅ファサード" class="ranking-sidebar__thumb" loading="lazy">
+                                    <div class="ranking-sidebar__body">
+                                        <h3 class="ranking-sidebar__item-title">北欧モダニズム再考 — <span
+                                                class="u-ib">暮らしに根ざす</span><span class="u-ib">木の建築と家具</span></h3>
+                                        <span class="ranking-sidebar__tag">ESSAY</span>
+                                    </div>
+                                </a>
+                            </li>
+
+                            <li class="ranking-sidebar__item">
+                                <a href="#rank-4" class="ranking-sidebar__link" data-article-modal="rank4">
+                                    <span class="ranking-sidebar__num">04</span>
+                                    <img src="https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=320&q=80"
+                                        alt="建築図面とスケールモデルのある空間" class="ranking-sidebar__thumb" loading="lazy">
+                                    <div class="ranking-sidebar__body">
+                                        <h3 class="ranking-sidebar__item-title">美術館の余白を歩く — <span
+                                                class="u-ib">展示と建築が響く</span><span class="u-ib">空間体験</span></h3>
+                                        <span class="ranking-sidebar__tag">ARCHITECTURE</span>
+                                    </div>
+                                </a>
+                            </li>
+
+                            <li class="ranking-sidebar__item">
+                                <a href="#rank-5" class="ranking-sidebar__link" data-article-modal="rank5">
+                                    <span class="ranking-sidebar__num">05</span>
+                                    <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=320&q=80"
+                                        alt="自然素材を活かしたモダンインテリア" class="ranking-sidebar__thumb" loading="lazy">
+                                    <div class="ranking-sidebar__body">
+                                        <h3 class="ranking-sidebar__item-title">サステナブル素材の最前線 — <span
+                                                class="u-ib">再生木材と土壁の</span><span class="u-ib">新たな表現</span></h3>
+                                        <span class="ranking-sidebar__tag">OBJECT</span>
+                                    </div>
+                                </a>
+                            </li>
+                        </ol>
+                    </section>
+
+                    <section class="newsletter-box" id="newsletter">
+                        <span class="newsletter-box__label">WEEKLY DISPATCH</span>
+                        <h2 class="newsletter-box__title">建築と都市テックの視点を、<span class="u-ib">毎週金曜に</span><span
+                                class="u-ib">お届けします。</span></h2>
+                        <p class="newsletter-box__text">
+                            編集部が厳選した最新プロジェクトや建築家インタビュー、国内外の展覧会情報をメールで<span class="u-ib">配信します。</span>
+                        </p>
+                        <form class="newsletter-box__form" id="js-newsletter-form">
+                            <input type="email" class="newsletter-box__input" id="js-newsletter-email"
+                                placeholder="name@example.com" aria-label="メールアドレス" required>
+                            <button type="submit" class="newsletter-box__btn">SUBSCRIBE / 購読する</button>
+                            <p class="newsletter-box__status" id="js-newsletter-status" aria-live="polite"></p>
+                        </form>
+                    </section>
+                </aside>
+            </div>
+        </div>
+
+    </main>
+
+    <!-- ============================
+       FOOTER
+  ============================= -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <div class="footer__brand">
+                <a href="#top" class="footer__logo">
+                    <span class="footer__logo-text">ARCHI</span>
+                    <span class="footer__logo-accent">JOURNAL</span>
+                </a>
+                <p class="footer__desc">
+                    現代建築、空間デザイン、都市計画、クラフトとテクノロジーの現在地を記録し、次の時代の豊かな風景を探求する<span class="u-ib">デジタルメディア。</span>
+                </p>
+                <div class="footer__stats">
+                    <span>MONTHLY PV: 1,000,000+</span>
+                    <span>TOKYO / ZURICH / COPENHAGEN</span>
+                </div>
+            </div>
+
+            <div class="footer__links">
+                <div class="footer__col">
+                    <h3 class="footer__col-title">CATEGORIES</h3>
+                    <ul class="footer__list">
+                        <li><a href="#cat-architecture" class="footer__link"
+                                data-category="architecture">Architecture</a></li>
+                        <li><a href="#cat-interior" class="footer__link" data-category="interior">Interior</a></li>
+                        <li><a href="#cat-urban" class="footer__link" data-category="urban">Urban</a></li>
+                        <li><a href="#cat-object" class="footer__link" data-category="object">Object</a></li>
+                        <li><a href="#cat-essay" class="footer__link" data-category="essay">Essay</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer__col">
+                    <h3 class="footer__col-title">ABOUT</h3>
+                    <ul class="footer__list">
+                        <li><a href="#about" class="footer__link" data-page-modal="about">編集部について</a></li>
+                        <li><a href="#contribute" class="footer__link" data-page-modal="contribute">寄稿・取材依頼</a></li>
+                        <li><a href="#privacy" class="footer__link" data-page-modal="privacy">プライバシーポリシー</a></li>
+                        <li><a href="#contact" class="footer__link" data-page-modal="contact">お問い合わせ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <p class="footer__copy">&copy; 2026 ARCHI JOURNAL Media Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- ============================
+       VIRTUAL PAGE / ARTICLE MODAL
+  ============================= -->
+    <div class="page-modal" id="js-page-modal" role="dialog" aria-modal="true" aria-labelledby="js-modal-title"
+        aria-hidden="true">
+        <div class="page-modal__backdrop" id="js-modal-backdrop"></div>
+        <div class="page-modal__dialog">
+            <div class="page-modal__header">
+                <span class="page-modal__kicker" id="js-modal-kicker">ARCHIVE</span>
+                <button class="page-modal__close" id="js-modal-close" aria-label="閉じる" type="button">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"
+                        stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="page-modal__body">
+                <h2 class="page-modal__title" id="js-modal-title"></h2>
+                <div class="page-modal__meta" id="js-modal-meta"></div>
+                <div class="page-modal__content" id="js-modal-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

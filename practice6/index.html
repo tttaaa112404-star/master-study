@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NULL//03 — Experimental Design Collective [TOKYO / YR.03]</title>
+    <meta name="description" content="設立3年目の実験的デザイン事務所 NULL//03。90年代テックノアールと解体タイポグラフィで、安全な常識を壊すブランド・空間・デジタル体験を設計する。">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Space+Mono:ital,wght@0,400;0,700;1,400&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- SVG Noise Texture Filter -->
+    <svg class="svg-filters" aria-hidden="true">
+        <defs>
+            <filter id="noiseFilter">
+                <feTurbulence type="fractalNoise" baseFrequency="0.82" numOctaves="3" stitchTiles="stitch" />
+                <feColorMatrix type="saturate" values="0" />
+            </filter>
+        </defs>
+    </svg>
+    <div class="noise-overlay" aria-hidden="true"></div>
+    <div class="scanlines" aria-hidden="true"></div>
+
+    <!-- ============ HEADER ============ -->
+    <header class="header">
+        <div class="header__left">
+            <a href="#top" class="header__logo" data-text="NULL//03">NULL//03</a>
+            <span class="header__telemetry">35.6595°N 139.7004°E — YR.03</span>
+        </div>
+        <nav class="header__nav" aria-label="メインナビゲーション">
+            <a href="#works" class="header__link">[01] ARCHIVE</a>
+            <a href="#profile" class="header__link">[02] PROFILE</a>
+            <a href="#manifesto" class="header__link">[03] MANIFESTO</a>
+            <a href="#contact" class="header__link header__link--signal">[04] TRANSMIT</a>
+        </nav>
+    </header>
+
+    <main id="top">
+        <!-- ============ HERO (ASYMMETRIC / DAVID CARSON × 90s TECH-NOIR) ============ -->
+        <section class="hero">
+            <div class="hero__vertical-tag" aria-hidden="true">
+                設立三年目・非定型意匠実験室 // 2024–2027
+            </div>
+
+            <div class="hero__grid">
+                <div class="hero__meta-bar">
+                    <span class="badge badge--acid">SYS.STATUS: ACTIVE</span>
+                    <span class="badge">WORKS INDEX: 12+ SELECTED</span>
+                    <span class="badge">ANTI-TEMPLATE PROTOCOL</span>
+                </div>
+
+                <div class="hero__title-wrap">
+                    <h1 class="hero__title">
+                        <span class="hero__outline glitch" data-text="NULL//03">NULL//03</span>
+                        <span class="hero__solid">BROKEN</span>
+                        <span class="hero__mixed">
+                            <span class="hero__outline-sm">SYSTEMS</span>
+                            <span class="hero__accent-word">LOUD</span>
+                        </span>
+                        <span class="hero__solid hero__solid--offset">SIGNALS.</span>
+                    </h1>
+                </div>
+
+                <div class="hero__statement">
+                    <p class="hero__lead">
+                        <span class="chunk">安全なグリッドと、</span><span class="chunk">優等生なデザインを終わらせる。</span><br>
+                        <span class="chunk">設立3年目のデザイン事務所</span><span class="chunk">「NULL//03」が送り出す、</span><br>
+                        <span class="chunk">ノイズと衝動の</span><span class="chunk">12の実装アーカイブ。</span>
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#works" class="btn-raw">
+                            <span>ENTER ARCHIVE [12]</span>
+                            <span class="btn-raw__arrow">↘</span>
+                        </a>
+                        <div class="hero__clock" id="live-clock" aria-label="東京現在時刻">TKO --:--:--</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero__marquee" aria-hidden="true">
+                <div class="hero__marquee-track">
+                    <span>NO SAFE CHOICES /// ANTI-MINIMAL /// 90S TECH-NOIR /// DECONSTRUCTED TYPOGRAPHY /// TOKYO DESIGN COLLECTIVE ///</span>
+                    <span>NO SAFE CHOICES /// ANTI-MINIMAL /// 90S TECH-NOIR /// DECONSTRUCTED TYPOGRAPHY /// TOKYO DESIGN COLLECTIVE ///</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ WORKS ARCHIVE (12-COLUMN ASYMMETRIC GRID) ============ -->
+        <section id="works" class="works">
+            <div class="works__header">
+                <div class="works__heading-block">
+                    <span class="section-code">// 01. SELECTED_ARCHIVE [2024—2027]</span>
+                    <h2 class="works__title">
+                        <span class="works__title-outline">12</span> WORKS<span class="works__slash">/</span>CHAOS
+                    </h2>
+                </div>
+
+                <div class="works__filters" role="group" aria-label="作品カテゴリー絞り込み">
+                    <button type="button" class="filter-btn is-active" data-filter="all">ALL [12]</button>
+                    <button type="button" class="filter-btn" data-filter="branding">BRANDING</button>
+                    <button type="button" class="filter-btn" data-filter="digital">DIGITAL</button>
+                    <button type="button" class="filter-btn" data-filter="spatial">SPATIAL</button>
+                    <button type="button" class="filter-btn" data-filter="print">TYPE/PRINT</button>
+                </div>
+            </div>
+
+            <div class="works__grid" id="works-grid">
+                <!-- 01: span 8 -->
+                <article
+                    class="work-card work-card--span-8 work-card--tall"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品01 KINETIC NOISE 97 の詳細を開く"
+                    data-id="01"
+                    data-title="KINETIC NOISE '97"
+                    data-client="SHIBUYA SOUND LAB"
+                    data-year="2027"
+                    data-category="digital"
+                    data-category-label="DIGITAL / WEBGL"
+                    data-role="Art Direction, Typography, Creative Dev"
+                    data-image="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+                    data-summary="渋谷の地下音響ラボのための実験的Webアーカイブ。周波数解析とグリッチシェーダーで音圧を可視化。"
+                    data-detail="従来の音楽イベントサイトが持つ整然とした情報設計をあえて解体。ブラウザのマイク入力やスクロール速度に連動してタイポグラフィが歪み、90年代のブラウン管モニターを思わせる走査線とノイズが画面を侵食する体験を設計した。公開48時間で海外デザインメディア6誌に取り上げられた代表作。"
+                    data-metrics="AWWWARDS SOTD / 420K VIEWS IN 72H"
+                    data-tags="WebGL,Glitch Shader,Variable Font,Sound Reactive"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1000&q=80" alt="KINETIC NOISE '97" loading="lazy">
+                        <span class="work-card__index">01</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">DIGITAL / WEBGL</span>
+                            <span class="work-card__year">2027</span>
+                        </div>
+                        <h3 class="work-card__title">KINETIC NOISE '97</h3>
+                        <p class="work-card__client">SHIBUYA SOUND LAB</p>
+                    </div>
+                </article>
+
+                <!-- 02: span 4 -->
+                <article
+                    class="work-card work-card--span-4 work-card--offset-down"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品02 RAW TERMINAL MAGAZINE の詳細を開く"
+                    data-id="02"
+                    data-title="RAW TERMINAL ISSUE 04"
+                    data-client="PRESS UNDERGROUND"
+                    data-year="2026"
+                    data-category="print"
+                    data-category-label="TYPE / PRINT"
+                    data-role="Editorial Design, Custom Display Type"
+                    data-image="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="カルチャー誌『RAW TERMINAL』第4号の全頁アートディレクション。読ませる前に、視線を奪う解体組版。"
+                    data-detail="デヴィッド・カーソン期のグランジ・エディトリアルを現代のインディペンデント印刷技術で再解釈。特色蛍光インクとマット黒紙の重なり、ページごとに変わる不規則なマージン、意図的に裁ち落とされた見出し文字で、紙媒体にしか出せない物質的な衝動を追求した。"
+                    data-metrics="SOLD OUT 3,000 COPIES / TDC SELECTED"
+                    data-tags="Editorial,Riso Print,Deconstructed Grid,Custom Type"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1550684848-fac1c5b4e853?auto=format&fit=crop&w=900&q=80" alt="RAW TERMINAL ISSUE 04" loading="lazy">
+                        <span class="work-card__index">02</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">TYPE / PRINT</span>
+                            <span class="work-card__year">2026</span>
+                        </div>
+                        <h3 class="work-card__title">RAW TERMINAL ISSUE 04</h3>
+                        <p class="work-card__client">PRESS UNDERGROUND</p>
+                    </div>
+                </article>
+
+                <!-- 03: span 4 -->
+                <article
+                    class="work-card work-card--span-4"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品03 CYBERNETIC CONCRETE の詳細を開く"
+                    data-id="03"
+                    data-title="CYBERNETIC CONCRETE"
+                    data-client="MUSEUM OF FUTURE FORM"
+                    data-year="2026"
+                    data-category="spatial"
+                    data-category-label="SPATIAL / EXHIBITION"
+                    data-role="Spatial Graphics, Motion Signage"
+                    data-image="https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="巨大コンクリート空間での企画展サイン計画と映像演出。建築の冷たさに極彩色のデジタルノイズを刻む。"
+                    data-detail="高さ9mの打ち放し壁面にプロジェクションとレーザー投影を組み合わせた空間グラフィック。来場者の動線に応じて壁面のタイポグラフィがリアルタイムに分裂・再構成され、展示室そのものが巨大なインターフェースとして機能する仕掛けを構築した。"
+                    data-metrics="68,000 VISITORS / JAGDA NOMINEE"
+                    data-tags="Spatial Design,Projection Mapping,Signage,Motion"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1511447333015-45b65e60f6d5?auto=format&fit=crop&w=900&q=80" alt="CYBERNETIC CONCRETE" loading="lazy">
+                        <span class="work-card__index">03</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">SPATIAL / EXHIBITION</span>
+                            <span class="work-card__year">2026</span>
+                        </div>
+                        <h3 class="work-card__title">CYBERNETIC CONCRETE</h3>
+                        <p class="work-card__client">MUSEUM OF FUTURE FORM</p>
+                    </div>
+                </article>
+
+                <!-- 04: span 8 -->
+                <article
+                    class="work-card work-card--span-8"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品04 VORTEX AUDIO SYSTEMS の詳細を開く"
+                    data-id="04"
+                    data-title="VORTEX AUDIO SYSTEMS"
+                    data-client="VORTEX ACOUSTICS JP"
+                    data-year="2026"
+                    data-category="branding"
+                    data-category-label="BRANDING / VI"
+                    data-role="Brand Identity, Packaging, Web"
+                    data-image="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1200&q=80"
+                    data-summary="新鋭モジュラーシンセメーカーの総合リブランディング。金属筐体と回路図から抽出した硬質なビジュアル言語。"
+                    data-detail="高級オーディオ業界の「無難な黒とシルバー」から決別するため、90年代の軍用計測器とサイバーパンク映画のUIを参照したVIを構築。ロゴタイプは極端なカーニングと切り欠きを持ち、パッケージ・マニュアル・ECサイトまで一貫した異物感を貫いた。"
+                    data-metrics="+240% DIRECT SALES / REBRAND 2026"
+                    data-tags="Visual Identity,Hardware Packaging,Design System"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1558591710-4b4a1ae0f04d?auto=format&fit=crop&w=1000&q=80" alt="VORTEX AUDIO SYSTEMS" loading="lazy">
+                        <span class="work-card__index">04</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">BRANDING / VI</span>
+                            <span class="work-card__year">2026</span>
+                        </div>
+                        <h3 class="work-card__title">VORTEX AUDIO SYSTEMS</h3>
+                        <p class="work-card__client">VORTEX ACOUSTICS JP</p>
+                    </div>
+                </article>
+
+                <!-- 05: span 5 -->
+                <article
+                    class="work-card work-card--span-5"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品05 PHANTOM PROTOCOL OS の詳細を開く"
+                    data-id="05"
+                    data-title="PHANTOM PROTOCOL OS"
+                    data-client="KAIROS SECURITY"
+                    data-year="2026"
+                    data-category="digital"
+                    data-category-label="DIGITAL / UI"
+                    data-role="UI Architecture, Motion Design"
+                    data-image="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="サイバーセキュリティ企業のためのリアルタイム脅威可視化ダッシュボードとプロモーションサイト。"
+                    data-detail="無機質になりがちなBtoBセキュリティツールの世界観を、コマンドラインの緊張感と映画的なテックノアール演出で刷新。膨大なログデータを高密度かつ直感的に読み解けるダークUIと、導入企業の記憶に焼き付くティザーサイトを同時開発した。"
+                    data-metrics="ENTERPRISE LEADS ×3.4"
+                    data-tags="Interface Design,Data Viz,Terminal Aesthetic"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80" alt="PHANTOM PROTOCOL OS" loading="lazy">
+                        <span class="work-card__index">05</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">DIGITAL / UI</span>
+                            <span class="work-card__year">2026</span>
+                        </div>
+                        <h3 class="work-card__title">PHANTOM PROTOCOL OS</h3>
+                        <p class="work-card__client">KAIROS SECURITY</p>
+                    </div>
+                </article>
+
+                <!-- 06: span 7 -->
+                <article
+                    class="work-card work-card--span-7 work-card--offset-up"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品06 NEON BRUTALISM TOKYO の詳細を開く"
+                    data-id="06"
+                    data-title="NEON BRUTALISM TOKYO"
+                    data-client="URBAN ARCHIVE PROJECT"
+                    data-year="2025"
+                    data-category="spatial"
+                    data-category-label="SPATIAL / FILM"
+                    data-role="Direction, Key Visual, Stage Design"
+                    data-image="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1200&q=80"
+                    data-summary="深夜の東京建築群とネオン光を題材にしたオーディオビジュアル・インスタレーションの総合演出。"
+                    data-detail="新宿・秋葉原の雑居ビル群が放つ不規則な光とノイズをサンプリングし、3面LEDステージと立体音響へ変換。告知ポスターでは文字を意図的に重ね合わせ、都市の情報過多そのものをグラフィックとして定着させた。"
+                    data-metrics="TOKYO DESIGN WEEK FEATURE"
+                    data-tags="Stage Visual,Photography,Typography,Sound"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1542051841857-5f90071e7989?auto=format&fit=crop&w=1000&q=80" alt="NEON BRUTALISM TOKYO" loading="lazy">
+                        <span class="work-card__index">06</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">SPATIAL / FILM</span>
+                            <span class="work-card__year">2025</span>
+                        </div>
+                        <h3 class="work-card__title">NEON BRUTALISM TOKYO</h3>
+                        <p class="work-card__client">URBAN ARCHIVE PROJECT</p>
+                    </div>
+                </article>
+
+                <!-- 07: span 4 -->
+                <article
+                    class="work-card work-card--span-4"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品07 SUBZERO APPAREL AW25 の詳細を開く"
+                    data-id="07"
+                    data-title="SUBZERO APPAREL AW25"
+                    data-client="SUBZERO STUDIO"
+                    data-year="2025"
+                    data-category="branding"
+                    data-category-label="BRANDING / CAMPAIGN"
+                    data-role="Campaign Direction, Lookbook, EC"
+                    data-image="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="テックウェアブランドAW25シーズンのキャンペーン設計。歪んだCRT撮影と荒いモノクロ粒子のルックブック。"
+                    data-detail="クリーンな白背景のルックブックを完全に拒否し、監視カメラの画角とアナログブラウン管への再撮（リシューティング）で全カットを制作。オンラインストアにもグリッチ遷移と無骨な仕様書レイアウトを導入し、コア層の熱狂的な支持を獲得した。"
+                    data-metrics="DROP SOLD OUT IN 14 MIN"
+                    data-tags="Fashion Campaign,CRT Photography,E-Commerce"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=900&q=80" alt="SUBZERO APPAREL AW25" loading="lazy">
+                        <span class="work-card__index">07</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">BRANDING / CAMPAIGN</span>
+                            <span class="work-card__year">2025</span>
+                        </div>
+                        <h3 class="work-card__title">SUBZERO APPAREL AW25</h3>
+                        <p class="work-card__client">SUBZERO STUDIO</p>
+                    </div>
+                </article>
+
+                <!-- 08: span 4 -->
+                <article
+                    class="work-card work-card--span-4 work-card--offset-down"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品08 MONOLITH TYPE SPECIMEN の詳細を開く"
+                    data-id="08"
+                    data-title="MONOLITH TYPE SPECIMEN"
+                    data-client="KATAKANA FOUNDRY"
+                    data-year="2025"
+                    data-category="print"
+                    data-category-label="TYPE / PRINT"
+                    data-role="Type Specimen, Poster Series"
+                    data-image="https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="実験的ディスプレイ書体『MONOLITH』の書体見本帳とB1ポスター連作。文字の可読性の限界を探る。"
+                    data-detail="極太の幾何学ストロークと鋭利なインクトラップを備えた新書体の魅力を伝えるため、文字そのものを建築的な塊としてレイアウト。紙面いっぱいに拡大されたグリフと極小のキャプションが極端なスケール対比を生む。"
+                    data-metrics="TYPE DIRECTORS CLUB SHORTLIST"
+                    data-tags="Type Specimen,Poster Design,Silkscreen"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=900&q=80" alt="MONOLITH TYPE SPECIMEN" loading="lazy">
+                        <span class="work-card__index">08</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">TYPE / PRINT</span>
+                            <span class="work-card__year">2025</span>
+                        </div>
+                        <h3 class="work-card__title">MONOLITH TYPE SPECIMEN</h3>
+                        <p class="work-card__client">KATAKANA FOUNDRY</p>
+                    </div>
+                </article>
+
+                <!-- 09: span 4 -->
+                <article
+                    class="work-card work-card--span-4"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品09 ZERO LATENCY CLUB の詳細を開く"
+                    data-id="09"
+                    data-title="ZERO LATENCY CLUB"
+                    data-client="CLUB PHASE / OSAKA"
+                    data-year="2025"
+                    data-category="branding"
+                    data-category-label="BRANDING / MOTION"
+                    data-role="Identity, VJ Package, Flyers"
+                    data-image="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="大阪のアンダーグラウンド・ナイトクラブのリニューアルVIとVJモーショングラフィックス一式。"
+                    data-detail="重低音とストロボが支配するフロアで一瞬で視認できる強いコントラストを設計。ロゴがBPMに同期して分裂するジェネレーティブVJシステムを構築し、フライヤーからリストバンド、SNSティザーまで統一した狂気を落とし込んだ。"
+                    data-metrics="OPENING NIGHT 1,400+ ATTENDEES"
+                    data-tags="Club Identity,Generative VJ,Motion System"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80" alt="ZERO LATENCY CLUB" loading="lazy">
+                        <span class="work-card__index">09</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">BRANDING / MOTION</span>
+                            <span class="work-card__year">2025</span>
+                        </div>
+                        <h3 class="work-card__title">ZERO LATENCY CLUB</h3>
+                        <p class="work-card__client">CLUB PHASE / OSAKA</p>
+                    </div>
+                </article>
+
+                <!-- 10: span 8 -->
+                <article
+                    class="work-card work-card--span-8"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品10 SYNTHETIC MEMORY ARCHIVE の詳細を開く"
+                    data-id="10"
+                    data-title="SYNTHETIC MEMORY ARCHIVE"
+                    data-client="NEW MEDIA LAB KYOTO"
+                    data-year="2025"
+                    data-category="digital"
+                    data-category-label="DIGITAL / ARCHIVE"
+                    data-role="UX Architecture, Frontend, Audio"
+                    data-image="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1200&q=80"
+                    data-summary="京都のメディアアート研究機関による30年分の実験映像デジタルアーカイブ。"
+                    data-detail="年代順の退屈なデータベースではなく、VHSテープの早送りやトラッキングノイズを模した探索UIを実装。ユーザーは記憶の断片をザッピングするように500本以上の映像作品へアクセスできる。"
+                    data-metrics="FWA OF THE DAY / 500+ ARCHIVED FILMS"
+                    data-tags="Digital Archive,Interactive UI,VHS Aesthetic"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1000&q=80" alt="SYNTHETIC MEMORY ARCHIVE" loading="lazy">
+                        <span class="work-card__index">10</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">DIGITAL / ARCHIVE</span>
+                            <span class="work-card__year">2025</span>
+                        </div>
+                        <h3 class="work-card__title">SYNTHETIC MEMORY ARCHIVE</h3>
+                        <p class="work-card__client">NEW MEDIA LAB KYOTO</p>
+                    </div>
+                </article>
+
+                <!-- 11: span 4 -->
+                <article
+                    class="work-card work-card--span-4"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品11 STATIC FREQUENCY VINYL の詳細を開く"
+                    data-id="11"
+                    data-title="STATIC FREQUENCY 12&quot;"
+                    data-client="ORBITAL RECORDS"
+                    data-year="2024"
+                    data-category="print"
+                    data-category-label="TYPE / PACKAGING"
+                    data-role="Sleeve Design, Art Direction"
+                    data-image="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=1000&q=80"
+                    data-summary="ベルリン＆東京拠点のエレクトロニカレーベル限定12インチレコードのジャケット＆帯デザイン。"
+                    data-detail="銀箔押しと透明PVCアウタースリーブを重ねることで、取り出す角度によって文字が二重にズレて見える光学的グリッチを物理印刷で再現。設立1年目に手がけ、事務所の名を音楽シーンに広めた原点となるプロジェクト。"
+                    data-metrics="LIMITED 500 PRESS / INSTANT SELLOUT"
+                    data-tags="Vinyl Packaging,Foil Stamping,PVC Sleeve"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1614850523459-c2f4c699c52e?auto=format&fit=crop&w=900&q=80" alt="STATIC FREQUENCY 12 inch" loading="lazy">
+                        <span class="work-card__index">11</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">TYPE / PACKAGING</span>
+                            <span class="work-card__year">2024</span>
+                        </div>
+                        <h3 class="work-card__title">STATIC FREQUENCY 12"</h3>
+                        <p class="work-card__client">ORBITAL RECORDS</p>
+                    </div>
+                </article>
+
+                <!-- 12: span 7 -->
+                <article
+                    class="work-card work-card--span-7"
+                    tabindex="0"
+                    role="button"
+                    aria-label="作品12 GHOST IN THE PAVILION の詳細を開く"
+                    data-id="12"
+                    data-title="GHOST IN THE PAVILION"
+                    data-client="YOKOHAMA TRIENNALE FRINGE"
+                    data-year="2024"
+                    data-category="spatial"
+                    data-category-label="SPATIAL / INSTALLATION"
+                    data-role="Exhibition Identity, Spatial Lighting"
+                    data-image="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1200&q=80"
+                    data-summary="廃倉庫を再生したフリンジ展示パビリオンの空間ディレクションとアナログCRTタワー。"
+                    data-detail="42台の廃棄ブラウン管テレビを積み上げた彫刻的メディアウォールを中心に、錆びた鉄骨と青白い走査線が交差する空間を設計。会期中のSNS投稿数は1.2万件を超え、独立初年度のブレイクスルーとなった。"
+                    data-metrics="12K+ SOCIAL MENTIONS / FRINGE AWARD"
+                    data-tags="CRT Sculpture,Spatial Lighting,Exhibition"
+                >
+                    <div class="work-card__media">
+                        <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1000&q=80" alt="GHOST IN THE PAVILION" loading="lazy">
+                        <span class="work-card__index">12</span>
+                        <span class="work-card__scan"></span>
+                    </div>
+                    <div class="work-card__meta">
+                        <div class="work-card__top">
+                            <span class="work-card__cat">SPATIAL / INSTALLATION</span>
+                            <span class="work-card__year">2024</span>
+                        </div>
+                        <h3 class="work-card__title">GHOST IN THE PAVILION</h3>
+                        <p class="work-card__client">YOKOHAMA TRIENNALE FRINGE</p>
+                    </div>
+                </article>
+
+                <!-- Manifesto / Studio Callout Card in Grid (span 5) -->
+                <aside class="work-callout work-card--span-5" id="manifesto">
+                    <span class="section-code">// 02. MANIFESTO_FILE</span>
+                    <h3 class="work-callout__title">
+                        DON'T MISTAKE<br>
+                        <span class="work-callout__outline">LEGIBILITY</span><br>
+                        FOR COMMUNICATION.
+                    </h3>
+                    <p class="work-callout__body">
+                        <span class="chunk">誰にでも好かれる「整った正解」は、</span><span class="chunk">誰の記憶にも残らない。</span>
+                        <span class="chunk">私たちは設立3年目の今、</span><span class="chunk">12の実験的実績を武器に、</span>
+                        <span class="chunk">違和感と美学が共存する</span><span class="chunk">異端のデザインを貫く。</span>
+                    </p>
+                    <div class="work-callout__stats">
+                        <div>
+                            <strong>03</strong>
+                            <span>YEARS</span>
+                        </div>
+                        <div>
+                            <strong>12+</strong>
+                            <span>PROJECTS</span>
+                        </div>
+                        <div>
+                            <strong>00</strong>
+                            <span>TEMPLATES</span>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ============ PROFILE (FICTIONAL FOUNDER & STUDIO DOSSIER) ============ -->
+        <section id="profile" class="profile">
+            <div class="profile__header">
+                <div>
+                    <span class="section-code">// 02. PROFILE_DOSSIER [FICTIONAL]</span>
+                    <h2 class="profile__title">
+                        WHO <span class="profile__title-outline">BREAKS</span><br>
+                        THE GRID<span class="profile__q">?</span>
+                    </h2>
+                </div>
+                <div class="profile__stamp" aria-hidden="true">
+                    <span>UNIT: NULL//03</span>
+                    <span>CLEARANCE: LV.03</span>
+                    <span>TOKYO // EST.2024</span>
+                </div>
+            </div>
+
+            <div class="profile__grid">
+                <!-- Portrait Column (span 5) -->
+                <div class="profile__visual">
+                    <div class="profile__photo">
+                        <img
+                            src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=900&q=80"
+                            alt="黒澤 零 — NULL//03 Founder & Art Director"
+                            loading="lazy"
+                        >
+                        <span class="profile__photo-tag">DIR // 00</span>
+                        <span class="profile__photo-coords">35.6595°N / 139.7004°E</span>
+                    </div>
+                    <div class="profile__caption">
+                        <strong>黒澤 零 / REI KUROSAWA</strong>
+                        <span>FOUNDER · ART DIRECTOR · TYPOGRAPHER</span>
+                    </div>
+                </div>
+
+                <!-- Dossier Column (span 7) -->
+                <div class="profile__dossier">
+                    <div class="profile__bio-block">
+                        <p class="profile__lead">
+                            <span class="chunk">「読みやすさ」より先に、</span><span class="chunk">視神経を殴る違和感を設計する。</span>
+                        </p>
+                        <p class="profile__text">
+                            <span class="chunk">1993年東京生まれ。</span><span class="chunk">美大を中退後、</span><span class="chunk">ベルリンの実験的シルクスクリーン工房と</span><span class="chunk">渋谷のインディペンデント・デジタルスタジオで</span><span class="chunk">アートディレクターを歴任。</span><span class="chunk">2024年に「NULL//03」を立ち上げる。</span>
+                        </p>
+                        <p class="profile__text">
+                            <span class="chunk">90年代のテックノアール映画と</span><span class="chunk">デヴィッド・カーソンの解体組版に影響を受け、</span><span class="chunk">テンプレート化されたWebや</span><span class="chunk">無難なミニマリズムを徹底的に拒否。</span><span class="chunk">設立3年目の現在、</span><span class="chunk">音楽・ファッション・現代美術の領域で</span><span class="chunk">12件以上の異端プロジェクトを送り出している。</span>
+                        </p>
+                    </div>
+
+                    <dl class="profile__specs">
+                        <div class="profile__spec-row">
+                            <dt>STUDIO_ID</dt>
+                            <dd>NULL//03 DESIGN COLLECTIVE [YR.03]</dd>
+                        </div>
+                        <div class="profile__spec-row">
+                            <dt>LOCATION</dt>
+                            <dd>東京都渋谷区神南 0-0-0 地下2階 STUDIO 02B（架空）</dd>
+                        </div>
+                        <div class="profile__spec-row">
+                            <dt>DISCIPLINE</dt>
+                            <dd>BRANDING / DECONSTRUCTED TYPE / WEBGL / CRT SPATIAL</dd>
+                        </div>
+                        <div class="profile__spec-row">
+                            <dt>RECOGNITION</dt>
+                            <dd>AWWWARDS SOTD '27 / FWA OF THE DAY '25 / TOKYO TDC SELECTED '26</dd>
+                        </div>
+                    </dl>
+
+                    <div class="profile__members">
+                        <span class="profile__sublabel">// CORE_OPERATIVES [03]</span>
+                        <div class="profile__member-grid">
+                            <div class="member-card">
+                                <span class="member-card__id">OP-01</span>
+                                <strong class="member-card__name">黒澤 零</strong>
+                                <span class="member-card__role">Founder / Art Direction</span>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-card__id">OP-02</span>
+                                <strong class="member-card__name">神崎 凛</strong>
+                                <span class="member-card__role">Creative Dev / GLSL Shader</span>
+                            </div>
+                            <div class="member-card">
+                                <span class="member-card__id">OP-03</span>
+                                <strong class="member-card__name">橘 蓮</strong>
+                                <span class="member-card__role">Type Design / Riso Print</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="profile__actions">
+                        <button type="button" class="btn-raw btn-raw--acid" id="presskit-btn">
+                            <span>DOWNLOAD PRESS KIT [PDF]</span>
+                            <span class="btn-raw__arrow">↓</span>
+                        </button>
+                        <a href="#contact" class="btn-raw">
+                            <span>BOOK STUDIO BRIEF</span>
+                            <span class="btn-raw__arrow">→</span>
+                        </a>
+                    </div>
+                    <div class="profile__log" id="presskit-log" aria-live="polite"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ============ CONTACT / TRANSMIT ============ -->
+        <section id="contact" class="contact">
+            <div class="contact__grid">
+                <div class="contact__left">
+                    <span class="section-code">// 03. OPEN_TRANSMISSION</span>
+                    <h2 class="contact__title">
+                        BREAK THE<br>
+                        <span class="contact__outline">SAFE</span> BRIEF.
+                    </h2>
+                </div>
+                <div class="contact__right">
+                    <p class="contact__text">
+                        <span class="chunk">無難なリニューアルや</span><span class="chunk">テンプレート制作はお断りしています。</span><br>
+                        <span class="chunk">業界の空気を書き換える</span><span class="chunk">本気のプロジェクトだけ、</span><span class="chunk">ご連絡ください。</span>
+                    </p>
+                    <button type="button" class="contact__email" id="copy-email-btn" data-copy="signal@null03.tokyo">
+                        SIGNAL@NULL03.TOKYO
+                        <span class="contact__email-hint">[CLICK TO COPY]</span>
+                    </button>
+
+                    <form class="transmit-form" id="transmit-form" novalidate>
+                        <div class="transmit-form__row">
+                            <label class="transmit-form__field">
+                                <span class="transmit-form__label">SENDER_NAME *</span>
+                                <input type="text" name="name" class="transmit-form__input" placeholder="山田 太郎 / STUDIO X" required>
+                            </label>
+                            <label class="transmit-form__field">
+                                <span class="transmit-form__label">RETURN_ADDRESS *</span>
+                                <input type="email" name="email" class="transmit-form__input" placeholder="you@domain.jp" required>
+                            </label>
+                        </div>
+                        <label class="transmit-form__field">
+                            <span class="transmit-form__label">MISSION_BRIEF *</span>
+                            <textarea name="brief" rows="3" class="transmit-form__input transmit-form__textarea" placeholder="案件概要・公開希望時期・壊したい常識を記入..." required></textarea>
+                        </label>
+                        <div class="transmit-form__actions">
+                            <button type="submit" class="btn-raw btn-raw--acid">
+                                <span>TRANSMIT SIGNAL</span>
+                                <span class="btn-raw__arrow">→</span>
+                            </button>
+                            <span class="transmit-form__status" id="transmit-status" role="status" aria-live="polite"></span>
+                        </div>
+                    </form>
+
+                    <div class="contact__meta">
+                        <span>SHIBUYA-KU, TOKYO / JPN</span>
+                        <span>EST. 2024 — YEAR 03</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ============ FOOTER ============ -->
+    <footer class="footer">
+        <div class="footer__inner">
+            <span class="footer__brand">NULL//03 STUDIO</span>
+            <div class="footer__links">
+                <button
+                    type="button"
+                    class="footer__link-btn"
+                    data-channel="x"
+                    data-channel-name="X / TWITTER"
+                    data-channel-handle="@null03_tokyo"
+                    data-channel-url="https://x.com/null03_tokyo"
+                    data-channel-stats="FOLLOWERS: 18.4K // POSTS: 642"
+                    data-channel-bio="実験的デザイン事務所 NULL//03 公式フィード。制作の裏側・グリッチ実験・採用速報を不定期投下。"
+                    data-channel-feed="01|新作WebGLアーカイブ『KINETIC NOISE '97』公開。48時間で420K再生突破。||02|『RAW TERMINAL ISSUE 04』増刷分も完売。次号は蛍光ピンク×銀インクで進行中。||03|テンプレート制作はやりません。面白い案件のみDM/メール開放中。"
+                >X / TWITTER ↗</button>
+                <button
+                    type="button"
+                    class="footer__link-btn"
+                    data-channel="instagram"
+                    data-channel-name="INSTAGRAM"
+                    data-channel-handle="@null03.studio"
+                    data-channel-url="https://instagram.com/null03.studio"
+                    data-channel-stats="FOLLOWERS: 24.9K // ARCHIVES: 186"
+                    data-channel-bio="ポスター印刷サンプル、CRTリシューティング記録、展示空間の設営プロセスをビジュアルアーカイブ。"
+                    data-channel-feed="01|[REEL] 42台のブラウン管タワー設営タイムラプス @ 横浜廃倉庫||02|[PHOTO] MONOLITH書体見本帳 B1シルクスクリーン刷り上がりテスト||03|[STORY] 渋谷スタジオ深夜03:14 — 新規VIモックアップ出力中"
+                >INSTAGRAM ↗</button>
+                <button
+                    type="button"
+                    class="footer__link-btn"
+                    data-channel="arena"
+                    data-channel-name="ARE.NA"
+                    data-channel-handle="null-03-research"
+                    data-channel-url="https://are.na/null-03-research"
+                    data-channel-stats="CHANNELS: 28 // BLOCKS: 1,420"
+                    data-channel-bio="90年代レイヴフライヤー、Ray Gun組版研究、ブラウン管ノイズ、ブルータリズム建築のリサーチボード。"
+                    data-channel-feed="01|CHANNEL: 90s_TECH_NOIR_UI [184 blocks] — 映画UI・軍用計測器資料||02|CHANNEL: DECONSTRUCTED_TYPE [219 blocks] — 可読性を壊す組版実験||03|CHANNEL: TOKYO_NEON_CONCRETE [96 blocks] — 深夜の雑居ビル採集"
+                >ARE.NA ↗</button>
+            </div>
+            <span class="footer__copy">&copy; 2027 NULL//03 — ALL SIGNALS RESERVED</span>
+        </div>
+    </footer>
+
+    <!-- ============ WORK DETAIL MODAL ============ -->
+    <div
+        class="modal"
+        id="work-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-labelledby="modal-title"
+    >
+        <div class="modal__overlay" data-close-modal></div>
+        <div class="modal__container" role="document">
+            <div class="modal__bar">
+                <div class="modal__bar-left">
+                    <span class="modal__id" id="modal-id">FILE // 01</span>
+                    <span class="modal__cat" id="modal-category">DIGITAL / WEBGL</span>
+                </div>
+                <button type="button" class="modal__close" id="modal-close" aria-label="モーダルを閉じる">
+                    CLOSE [ESC] ×
+                </button>
+            </div>
+
+            <div class="modal__body">
+                <div class="modal__visual">
+                    <img src="" alt="" id="modal-image">
+                    <div class="modal__metrics" id="modal-metrics"></div>
+                </div>
+
+                <div class="modal__content">
+                    <div class="modal__header">
+                        <h2 class="modal__title" id="modal-title"></h2>
+                        <div class="modal__specs">
+                            <div class="modal__spec">
+                                <span class="modal__spec-label">CLIENT</span>
+                                <span class="modal__spec-val" id="modal-client"></span>
+                            </div>
+                            <div class="modal__spec">
+                                <span class="modal__spec-label">YEAR</span>
+                                <span class="modal__spec-val" id="modal-year"></span>
+                            </div>
+                            <div class="modal__spec">
+                                <span class="modal__spec-label">ROLE</span>
+                                <span class="modal__spec-val" id="modal-role"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <p class="modal__summary" id="modal-summary"></p>
+                    <p class="modal__detail" id="modal-detail"></p>
+
+                    <div class="modal__tags" id="modal-tags"></div>
+
+                    <div class="modal__access">
+                        <button type="button" class="btn-raw btn-raw--acid" id="modal-launch-btn">
+                            <span>ACCESS PROJECT NODE</span>
+                            <span class="btn-raw__arrow">↗</span>
+                        </button>
+                        <button type="button" class="modal__copy-url" id="modal-copy-btn">
+                            COPY URL
+                        </button>
+                    </div>
+                    <div class="modal__terminal" id="modal-terminal" aria-live="polite"></div>
+                </div>
+            </div>
+
+            <div class="modal__footer">
+                <button type="button" class="modal__nav-btn" id="modal-prev">← PREV_FILE</button>
+                <span class="modal__counter" id="modal-counter">01 / 12</span>
+                <button type="button" class="modal__nav-btn" id="modal-next">NEXT_FILE →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============ FICTIONAL CHANNEL MODAL (X / IG / ARE.NA) ============ -->
+    <div
+        class="modal"
+        id="channel-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-hidden="true"
+        aria-labelledby="channel-modal-title"
+    >
+        <div class="modal__overlay" data-close-channel></div>
+        <div class="modal__container modal__container--compact" role="document">
+            <div class="modal__bar">
+                <div class="modal__bar-left">
+                    <span class="modal__id">EXT_NODE // SIGNAL</span>
+                    <span class="modal__cat" id="channel-modal-stats"></span>
+                </div>
+                <button type="button" class="modal__close" id="channel-modal-close" aria-label="チャンネルモーダルを閉じる">
+                    CLOSE [ESC] ×
+                </button>
+            </div>
+            <div class="channel-modal__body">
+                <div class="channel-modal__head">
+                    <h2 class="channel-modal__title" id="channel-modal-title"></h2>
+                    <span class="channel-modal__handle" id="channel-modal-handle"></span>
+                </div>
+                <p class="channel-modal__bio" id="channel-modal-bio"></p>
+                <div class="channel-modal__feed" id="channel-modal-feed"></div>
+                <div class="channel-modal__actions">
+                    <span class="channel-modal__url" id="channel-modal-url"></span>
+                    <button type="button" class="btn-raw btn-raw--acid" id="channel-copy-btn">
+                        <span>COPY CHANNEL URL</span>
+                        <span class="btn-raw__arrow">↗</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- System Toast Notification -->
+    <div class="sys-toast" id="sys-toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
