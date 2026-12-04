@@ -68,8 +68,8 @@ function initPlanSelect() {
 
         if (selectedCard) {
             const name = selectedCard.dataset.planName || '';
-            const summary = selectedCard.dataset.planSummary || '';
-            statusText.textContent = `選択中のプラン：${name}（${summary}）`;
+            const summary = (selectedCard.dataset.planSummary || '').replace('（税込）', '');
+            statusText.textContent = `選択中：${name}（${summary}）`;
             statusBox.classList.add('is-selected');
             clearBtn.hidden = false;
         } else {

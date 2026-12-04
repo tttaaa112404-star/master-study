@@ -133,8 +133,7 @@ button {
     left: 0;
     width: 100%;
     z-index: 1000;
-    background-color: rgba(245, 230, 211, 0.95);
-    backdrop-filter: blur(8px);
+    background-color: rgba(245, 230, 211, 0.98);
     border-bottom: var(--border-retro);
 }
 
@@ -1592,16 +1591,19 @@ button {
         right: -100%;
         width: 280px;
         height: 100vh;
+        height: 100dvh;
         background-color: var(--color-ecru);
         border-left: var(--border-retro);
         flex-direction: column;
         justify-content: center;
-        transition: right 0.4s ease;
+        transition: right 0.4s ease, visibility 0.4s ease;
+        visibility: hidden;
         z-index: 1050;
     }
 
     .header__nav.is-open {
         right: 0;
+        visibility: visible;
     }
 
     .header__nav-list {
@@ -1749,11 +1751,11 @@ button {
    ============================================ */
 @media (max-width: 480px) {
     :root {
-        --section-padding: 56px 0;
+        --section-padding: 52px 0;
     }
 
     .container {
-        width: 92%;
+        width: 94%;
     }
 
     section[id] {
@@ -1770,7 +1772,7 @@ button {
 
     .section-subtitle {
         font-size: 0.875rem;
-        margin-bottom: 32px;
+        margin-bottom: 28px;
     }
 
     /* Header */
@@ -1788,8 +1790,8 @@ button {
     }
 
     .hero__inner {
-        padding: 24px 0 44px;
-        gap: 28px;
+        padding: 20px 0 40px;
+        gap: 24px;
     }
 
     .hero__content {
@@ -1797,20 +1799,21 @@ button {
     }
 
     .hero__tagline {
-        font-size: 0.75rem;
-        letter-spacing: 0.12em;
-        margin-bottom: 14px;
+        font-size: clamp(0.6875rem, 3vw, 0.75rem);
+        letter-spacing: 0.1em;
+        white-space: nowrap;
+        margin-bottom: 12px;
     }
 
     .hero__title {
-        font-size: clamp(1.45rem, 6.2vw, 1.75rem);
+        font-size: clamp(1.4rem, 6.2vw, 1.75rem);
         margin-bottom: 16px;
     }
 
     .hero__description {
         font-size: 0.875rem;
         line-height: 1.8;
-        margin-bottom: 28px;
+        margin-bottom: 24px;
     }
 
     .hero__cta {
@@ -1824,8 +1827,12 @@ button {
         gap: 12px;
     }
 
+    .hero__visual {
+        padding-right: 4px;
+    }
+
     .hero__image {
-        width: calc(100% - 4px);
+        width: 100%;
         max-width: 100%;
         aspect-ratio: 4 / 3;
         max-height: 260px;
@@ -1833,17 +1840,32 @@ button {
     }
 
     /* Steps */
+    .how-it-works__steps {
+        margin-top: 32px;
+    }
+
+    .step {
+        padding: 0 8px;
+    }
+
     .step__number {
-        font-size: 2.5rem;
+        font-size: 2.25rem;
+        margin-bottom: 12px;
     }
 
     .step__icon {
         width: 64px;
         height: 64px;
+        margin-bottom: 14px;
+    }
+
+    .step__connector {
+        min-height: 28px;
     }
 
     /* Plans */
     .plans__grid {
+        max-width: 100%;
         gap: 24px;
         margin-top: 24px;
     }
@@ -1854,6 +1876,11 @@ button {
 
     .plan-card.is-selected {
         box-shadow: 0 0 0 3px var(--color-hop-green), 4px 4px 0 var(--color-bright-yellow);
+    }
+
+    .plan-card__badge {
+        font-size: 0.75rem;
+        padding: 5px 16px;
     }
 
     .plan-card__price {
@@ -1871,28 +1898,42 @@ button {
     }
 
     .plans__status {
-        margin-top: 28px;
-        padding: 14px 16px;
+        margin-top: 24px;
+        padding: 14px 12px;
         gap: 10px;
     }
 
     .plans__status-text {
-        font-size: 0.875rem;
+        font-size: 0.84375rem;
     }
 
     /* Beers */
     .beers__grid {
         grid-template-columns: 1fr;
-        max-width: 360px;
-        margin-left: auto;
-        margin-right: auto;
+        max-width: 100%;
+        gap: 16px;
     }
 
     .beer-card__image-wrapper {
         aspect-ratio: 4 / 3;
     }
 
+    .beer-card__details {
+        padding: 16px 14px;
+    }
+
     /* Trust */
+    .trust__grid {
+        max-width: 100%;
+        gap: 14px;
+        margin-top: 32px;
+        margin-bottom: 36px;
+    }
+
+    .trust__stat {
+        padding: 20px 12px;
+    }
+
     .trust__number {
         font-size: 2.5rem;
     }
@@ -1923,8 +1964,8 @@ button {
 
     /* Cancel Policy */
     .cancel-policy__intro {
-        font-size: 0.9375rem;
-        margin-bottom: 32px;
+        font-size: 0.875rem;
+        margin-bottom: 28px;
     }
 
     .cancel-policy__step {
@@ -1969,7 +2010,7 @@ button {
 
     /* CTA Banner */
     .cta-banner {
-        padding: 56px 0;
+        padding: 52px 0;
     }
 
     .cta-banner__title {
@@ -1988,12 +2029,16 @@ button {
 
     /* Footer */
     .footer__top {
-        padding-bottom: 32px;
+        padding-bottom: 28px;
     }
 
     .footer__links {
         grid-template-columns: 1fr;
-        gap: 24px;
+        gap: 20px;
+    }
+
+    .footer__list {
+        gap: 8px;
     }
 
     .footer__bottom {
