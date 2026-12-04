@@ -40,7 +40,11 @@
 html {
     scroll-behavior: smooth;
     font-size: 16px;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
     overflow-x: clip;
+    overscroll-behavior-x: none;
 }
 
 body {
@@ -49,11 +53,27 @@ body {
     line-height: 1.8;
     line-break: strict;
     overflow-wrap: break-word;
+    width: 100%;
+    max-width: 100%;
+    overflow-x: hidden;
     overflow-x: clip;
+    overscroll-behavior-x: none;
     color: var(--color-dark-brown);
     background-color: var(--color-ecru);
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+}
+
+header {
+    width: 100%;
+    max-width: 100%;
+}
+
+section,
+footer {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
 }
 
 .br-sp {
@@ -1013,7 +1033,7 @@ button {
     text-wrap: pretty;
 }
 
-.faq__answer p + p {
+.faq__answer p+p {
     margin-top: 6px;
 }
 
@@ -1094,7 +1114,7 @@ button {
     text-wrap: pretty;
 }
 
-.cancel-policy__step-text + .cancel-policy__step-text {
+.cancel-policy__step-text+.cancel-policy__step-text {
     margin-top: 4px;
 }
 
@@ -1113,7 +1133,7 @@ button {
     text-wrap: pretty;
 }
 
-.cancel-policy__note p + p {
+.cancel-policy__note p+p {
     margin-top: 4px;
 }
 
@@ -1375,9 +1395,9 @@ button {
     color: var(--color-gray);
 }
 
-.info-modal__lead p + p,
-.info-modal__section p + p,
-.info-modal__card p + p {
+.info-modal__lead p+p,
+.info-modal__section p+p,
+.info-modal__card p+p {
     margin-top: 6px;
 }
 
@@ -1588,22 +1608,25 @@ button {
     .header__nav {
         position: fixed;
         top: 0;
-        right: -100%;
-        width: 280px;
+        right: 0;
+        width: min(280px, 82vw);
         height: 100vh;
         height: 100dvh;
         background-color: var(--color-ecru);
         border-left: var(--border-retro);
         flex-direction: column;
         justify-content: center;
-        transition: right 0.4s ease, visibility 0.4s ease;
+        transform: translateX(100%);
+        transition: transform 0.35s ease, visibility 0.35s ease;
         visibility: hidden;
+        pointer-events: none;
         z-index: 1050;
     }
 
     .header__nav.is-open {
-        right: 0;
+        transform: translateX(0);
         visibility: visible;
+        pointer-events: auto;
     }
 
     .header__nav-list {
@@ -1799,9 +1822,9 @@ button {
     }
 
     .hero__tagline {
-        font-size: clamp(0.6875rem, 3vw, 0.75rem);
-        letter-spacing: 0.1em;
-        white-space: nowrap;
+        font-size: clamp(0.625rem, 2.8vw, 0.75rem);
+        letter-spacing: 0.08em;
+        max-width: 100%;
         margin-bottom: 12px;
     }
 
@@ -1825,6 +1848,13 @@ button {
     .hero__actions {
         flex-direction: column;
         gap: 12px;
+    }
+
+    .plans__grid>*,
+    .beers__grid>*,
+    .trust__grid>*,
+    .footer__links>* {
+        min-width: 0;
     }
 
     .hero__visual {
@@ -1958,7 +1988,7 @@ button {
         letter-spacing: -0.01em;
     }
 
-    .faq__answer p + p {
+    .faq__answer p+p {
         margin-top: 8px;
     }
 
@@ -1993,7 +2023,7 @@ button {
         letter-spacing: -0.01em;
     }
 
-    .cancel-policy__step-text + .cancel-policy__step-text {
+    .cancel-policy__step-text+.cancel-policy__step-text {
         margin-top: 6px;
     }
 
@@ -2004,7 +2034,7 @@ button {
         letter-spacing: -0.01em;
     }
 
-    .cancel-policy__note p + p {
+    .cancel-policy__note p+p {
         margin-top: 6px;
     }
 
@@ -2089,6 +2119,7 @@ button {
         width: 100%;
         padding: 10px 12px;
         font-size: 0.84375rem;
+        overflow-wrap: anywhere;
     }
 
     .info-modal__submit {
