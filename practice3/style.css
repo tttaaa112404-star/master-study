@@ -1376,6 +1376,12 @@ button {
     color: var(--color-gray);
 }
 
+.info-modal__lead p + p,
+.info-modal__section p + p,
+.info-modal__card p + p {
+    margin-top: 6px;
+}
+
 .info-modal__badge {
     display: inline-block;
     font-size: 0.75rem;
@@ -2001,7 +2007,7 @@ button {
 
     /* Info Modal */
     .info-modal {
-        padding: 12px;
+        padding: 10px;
     }
 
     .info-modal__dialog {
@@ -2009,20 +2015,39 @@ button {
     }
 
     .info-modal__header {
-        padding: 18px 20px 14px;
+        padding: 16px 16px 12px;
     }
 
     .info-modal__title {
-        font-size: 1.25rem;
+        font-size: 1.1875rem;
     }
 
     .info-modal__body {
-        padding: 20px;
+        padding: 16px 14px;
+        font-size: 0.84375rem;
+        line-height: 1.75;
+        letter-spacing: -0.01em;
+    }
+
+    .info-modal__card {
+        padding: 12px;
+    }
+
+    .info-modal__card-title,
+    .info-modal__section h3 {
+        font-size: 0.9375rem;
     }
 
     .info-modal__table th,
     .info-modal__table td {
         display: block;
         width: 100%;
+        padding: 10px 12px;
+        font-size: 0.84375rem;
+    }
+
+    .info-modal__submit {
+        width: 100%;
+        text-align: center;
     }
 }

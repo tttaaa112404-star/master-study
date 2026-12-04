@@ -251,14 +251,17 @@ function initInfoModal() {
             title: '会社概要',
             html: `
                 <span class="info-modal__badge">模擬ページ</span>
-                <p class="info-modal__lead">世界の個性豊かなクラフトビールを、もっと身近に楽しむための定期便サービスを運営しています。</p>
+                <div class="info-modal__lead">
+                    <p>各地の個性豊かなクラフトビールをお届けします。</p>
+                    <p>もっと身近に楽しむための定期便サービスです。</p>
+                </div>
                 <table class="info-modal__table">
                     <tr><th>会社名</th><td>株式会社クラフトビアボックス（架空）</td></tr>
                     <tr><th>設立</th><td>2022年4月</td></tr>
                     <tr><th>代表取締役</th><td>星野 健太</td></tr>
-                    <tr><th>所在地</th><td>〒100-0000 蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
-                    <tr><th>事業内容</th><td>クラフトビールの選定・定期配送サービスの企画運営</td></tr>
-                    <tr><th>酒類販売業免許</th><td>星見酒第0000号（架空の通信販売酒類小売業免許）</td></tr>
+                    <tr><th>所在地</th><td>〒100-0000<br>蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
+                    <tr><th>事業内容</th><td>クラフトビールの選定と定期配送の運営</td></tr>
+                    <tr><th>酒類販売免許</th><td>星見酒第0000号（架空の小売業免許）</td></tr>
                 </table>
             `,
         },
@@ -267,21 +270,27 @@ function initInfoModal() {
             title: '採用情報',
             html: `
                 <span class="info-modal__badge">模擬ページ</span>
-                <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集しています。フルリモート・フレックス勤務に対応しています。</p>
+                <div class="info-modal__lead">
+                    <p>クラフトビールの魅力を届ける仲間を募集中。</p>
+                    <p>フルリモート・フレックス勤務に対応しています。</p>
+                </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / 星見本社・リモート可</p>
                     <h3 class="info-modal__card-title">ビールテイスター</h3>
-                    <p>各地の醸造所開拓、毎月のラインナップ選定、テイスティングノートの執筆を担当します。</p>
+                    <p>各地の醸造所開拓や毎月の選定を担当します。</p>
+                    <p>テイスティングノートの執筆も行います。</p>
                 </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / フルリモート</p>
                     <h3 class="info-modal__card-title">フロントエンドエンジニア</h3>
-                    <p>定期便マイページや味覚診断UIの設計・開発を担当します。</p>
+                    <p>定期便マイページの設計・開発を担当します。</p>
+                    <p>味覚診断UIの改善にも携わります。</p>
                 </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / 星見本社・ハイブリッド</p>
                     <h3 class="info-modal__card-title">カスタマーサクセス</h3>
-                    <p>会員様からのお問い合わせ対応や、配送体験の改善プロジェクトを推進します。</p>
+                    <p>会員様からのお問い合わせ対応を担当します。</p>
+                    <p>配送体験の改善プロジェクトも推進します。</p>
                 </div>
                 <div style="margin-top: 16px;">
                     <button type="button" class="info-modal__submit" id="mock-apply-btn">カジュアル面談を申し込む（模擬）</button>
@@ -294,11 +303,14 @@ function initInfoModal() {
             title: 'お問い合わせ',
             html: `
                 <span class="info-modal__badge">模擬フォーム</span>
-                <p class="info-modal__lead">配送やプランに関するご質問は、以下のフォームよりお気軽にお問い合わせください。</p>
+                <div class="info-modal__lead">
+                    <p>配送やプランに関するご質問はこちらから。</p>
+                    <p>以下のフォームよりお気軽にお寄せください。</p>
+                </div>
                 <form class="info-modal__form" id="mock-contact-form">
                     <div class="info-modal__field">
                         <label for="contact-name">お名前</label>
-                        <input type="text" id="contact-name" required placeholder="例：山田 花子">
+                        <input type="text" id="contact-name" required placeholder="例：星野 花子">
                     </div>
                     <div class="info-modal__field">
                         <label for="contact-email">メールアドレス</label>
@@ -318,21 +330,27 @@ function initInfoModal() {
             title: 'ブログ',
             html: `
                 <span class="info-modal__badge">模擬記事一覧</span>
-                <p class="info-modal__lead">ビアスタイル解説やブルワリー訪問記など、クラフトビールがもっと楽しくなる記事をお届けします。</p>
+                <div class="info-modal__lead">
+                    <p>ビアスタイル解説や醸造所訪問記を掲載中。</p>
+                    <p>ビールがもっと楽しくなる記事をお届けします。</p>
+                </div>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.04.05 / FEATURE</p>
-                    <h3 class="info-modal__card-title">春のホップ祭り：Hazy IPAが愛される理由</h3>
-                    <p>柑橘やトロピカルフルーツのような香りと、まろやかな口当たりの秘密を解説します。</p>
+                    <h3 class="info-modal__card-title">Hazy IPAが愛される理由</h3>
+                    <p>柑橘やトロピカルな香りが広がる人気スタイル。</p>
+                    <p>まろやかな口当たりの秘密を解説します。</p>
                 </article>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.03.22 / PAIRING</p>
-                    <h3 class="info-modal__card-title">週末に試したい、クラフトビールとチーズのペアリング</h3>
-                    <p>ヴァイツェン・アンバーエール・ペールエールそれぞれに合う定番チーズをご紹介。</p>
+                    <h3 class="info-modal__card-title">ビールとチーズのペアリング</h3>
+                    <p>週末に試したい定番の組み合わせを厳選。</p>
+                    <p>スタイル別に相性の良いチーズをご紹介。</p>
                 </article>
                 <article class="info-modal__card">
                     <p class="info-modal__card-meta">2026.03.10 / GUIDE</p>
-                    <h3 class="info-modal__card-title">香りが劇的に変わる！ビアグラスの選び方入門</h3>
-                    <p>パイントグラスやチューリップグラスなど、スタイル別の最適なグラス選びをまとめました。</p>
+                    <h3 class="info-modal__card-title">ビアグラスの選び方入門</h3>
+                    <p>グラスを変えるだけで香りの印象が一変します。</p>
+                    <p>パイントやチューリップ型など基本を解説。</p>
                 </article>
             `,
         },
@@ -343,19 +361,21 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬規約</span>
                 <div class="info-modal__section">
                     <h3>第1条（適用）</h3>
-                    <p>本規約は、株式会社クラフトビアボックスが提供する定期便サービスの利用条件を定めるものです。</p>
+                    <p>本規約は当定期便サービスの利用条件を定めます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第2条（年齢確認）</h3>
-                    <p>本サービスは酒類を取り扱うため、20歳未満の方はご利用いただけません。</p>
+                    <p>酒類を取り扱うため、20歳未満は利用できません。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第3条（料金および支払い）</h3>
-                    <p>利用者は選択したプランの月額料金を、当社指定の決済手段にて支払うものとします。</p>
+                    <p>選択したプランの月額料金をお支払いいただきます。</p>
+                    <p>決済は当社指定の支払い方法にて行います。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第4条（解約・変更）</h3>
-                    <p>プランの変更・解約は次回配送日の7日前までにマイページよりお手続きいただけます。</p>
+                    <p>プラン変更や解約はマイページから手続きできます。</p>
+                    <p>次回配送の7日前までにお手続きください。</p>
                 </div>
             `,
         },
@@ -366,15 +386,18 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬ポリシー</span>
                 <div class="info-modal__section">
                     <h3>1. 個人情報の収集</h3>
-                    <p>商品の配送および年齢確認のため、氏名・住所・生年月日・メールアドレス等を適正に取得します。</p>
+                    <p>商品配送および年齢確認のため情報を取得します。</p>
+                    <p>氏名・住所・生年月日・メール等を適正に管理します。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>2. 利用目的</h3>
-                    <p>取得した情報は、商品の発送、決済処理、お問い合わせ対応、サービス改善のみに利用します。</p>
+                    <p>商品発送・決済処理・サポート対応に利用します。</p>
+                    <p>サービス品質の改善目的以外には使用しません。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>3. 第三者提供</h3>
-                    <p>法令に基づく場合や配送業務の委託先を除き、ご本人の同意なく第三者へ提供いたしません。</p>
+                    <p>法令や配送委託を除き第三者へ提供しません。</p>
+                    <p>ご本人の同意なく外部共有することはありません。</p>
                 </div>
             `,
         },
@@ -385,13 +408,13 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬表記</span>
                 <table class="info-modal__table">
                     <tr><th>販売業者</th><td>株式会社クラフトビアボックス（架空）</td></tr>
-                    <tr><th>運営統括責任者</th><td>星野 健太</td></tr>
-                    <tr><th>所在地</th><td>〒100-0000 蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
-                    <tr><th>連絡先</th><td>support@craftbeerbox.example.com（平日 10:00〜18:00）</td></tr>
-                    <tr><th>販売価格</th><td>各プランページに税込価格を表示（送料無料）</td></tr>
-                    <tr><th>支払方法</th><td>各種クレジットカード、デビットカード、オンライン決済</td></tr>
-                    <tr><th>引渡時期</th><td>毎月15日前後に専用クール便にて発送</td></tr>
-                    <tr><th>返品・交換</th><td>破損・不良品は到着後7日以内にご連絡いただければ交換いたします。</td></tr>
+                    <tr><th>運営責任者</th><td>星野 健太</td></tr>
+                    <tr><th>所在地</th><td>〒100-0000<br>蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
+                    <tr><th>連絡先</th><td>support@craftbeerbox.example.com<br>（平日 10:00〜18:00）</td></tr>
+                    <tr><th>販売価格</th><td>各プランに税込価格を表示（送料無料）</td></tr>
+                    <tr><th>支払方法</th><td>各種カード決済・オンライン決済</td></tr>
+                    <tr><th>引渡時期</th><td>毎月15日前後に専用クール便で発送</td></tr>
+                    <tr><th>返品・交換</th><td>破損・不良品は到着後7日以内に交換対応</td></tr>
                 </table>
             `,
         },
@@ -402,15 +425,18 @@ function initInfoModal() {
                 <span class="info-modal__badge">模擬ポリシー</span>
                 <div class="info-modal__section">
                     <h3>解約手続きと締切</h3>
-                    <p>マイページの「定期便管理」からいつでも解約できます。次回配送の7日前までにお手続きください。</p>
+                    <p>マイページの「定期便管理」からいつでも解約OK。</p>
+                    <p>次回配送の7日前までにお手続きください。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>違約金・最低利用期間</h3>
-                    <p>最低利用期間の縛りや解約違約金は一切かかりません。</p>
+                    <p>最低利用期間の縛りはありません。</p>
+                    <p>解約時の違約金も一切かかりません。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>解約後の配送と再開</h3>
-                    <p>お支払い済みの月の配送は通常通り届きます。アカウント情報は保持されるため、いつでも再開可能です。</p>
+                    <p>お支払い済み分の配送は通常通り届きます。</p>
+                    <p>アカウントは保持され、いつでも再開可能です。</p>
                 </div>
             `,
         },
