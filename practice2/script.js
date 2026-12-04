@@ -92,7 +92,7 @@
 
   if (copyBtn && copyStatus) {
     copyBtn.addEventListener('click', async () => {
-      const addressText = '〒158-0099 東京都世田谷区緑ヶ丘2-14-8 こもれびテラス1F';
+      const addressText = '〒000-0000 あおば県こもれび市緑ヶ丘1-2-3 こもれびテラス1F';
       try {
         await navigator.clipboard.writeText(addressText);
         copyStatus.textContent = '住所をコピーしました';
