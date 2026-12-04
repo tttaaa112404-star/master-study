@@ -256,7 +256,7 @@ function initInfoModal() {
                     <tr><th>会社名</th><td>株式会社クラフトビアボックス（架空）</td></tr>
                     <tr><th>設立</th><td>2022年4月</td></tr>
                     <tr><th>代表取締役</th><td>星野 健太</td></tr>
-                    <tr><th>所在地</th><td>〒100-0000<br>蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
+                    <tr><th>所在地</th><td>〒100-0000 蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
                     <tr><th>事業内容</th><td>クラフトビールの選定および定期配送サービスの運営</td></tr>
                     <tr><th>酒類販売免許</th><td>星見酒第0000号（架空の通信販売酒類小売業免許）</td></tr>
                 </table>
@@ -267,7 +267,7 @@ function initInfoModal() {
             title: '採用情報',
             html: `
                 <span class="info-modal__badge">模擬ページ</span>
-                <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集しています。フルリモートやフレックス勤務にも柔軟に対応しています。</p>
+                <p class="info-modal__lead">クラフトビールの魅力を全国へ届ける仲間を募集しており、フルリモートやフレックス勤務にも柔軟に対応しています。</p>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / 星見本社・リモート可</p>
                     <h3 class="info-modal__card-title">ビールテイスター</h3>
@@ -276,16 +276,16 @@ function initInfoModal() {
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / フルリモート</p>
                     <h3 class="info-modal__card-title">フロントエンドエンジニア</h3>
-                    <p>定期便マイページや味覚診断UIの設計・開発を中心に、使い心地の改善に取り組みます。</p>
+                    <p>定期便マイページや味覚診断UIの設計・開発を中心に、日々の使い心地を高める改善に取り組みます。</p>
                 </div>
                 <div class="info-modal__card">
                     <p class="info-modal__card-meta">正社員 / 星見本社・ハイブリッド</p>
                     <h3 class="info-modal__card-title">カスタマーサクセス</h3>
-                    <p>会員様からのお問い合わせ対応や、日々の配送体験をより良くする改善プロジェクトを推進します。</p>
+                    <p>会員様からのお問い合わせ対応や、毎月の配送体験をより良くする改善プロジェクトを推進します。</p>
                 </div>
-                <div style="margin-top: 16px;">
+                <div class="info-modal__actions">
                     <button type="button" class="info-modal__submit" id="mock-apply-btn">カジュアル面談を申し込む（模擬）</button>
-                    <div class="info-modal__feedback" id="mock-apply-feedback" hidden style="margin-top: 12px;"></div>
+                    <div class="info-modal__feedback" id="mock-apply-feedback" hidden></div>
                 </div>
             `,
         },
@@ -341,13 +341,14 @@ function initInfoModal() {
             title: '利用規約',
             html: `
                 <span class="info-modal__badge">模擬規約</span>
+                <p class="info-modal__lead">当定期便サービスを安心してご利用いただくための基本的なルールをまとめています。</p>
                 <div class="info-modal__section">
                     <h3>第1条（適用）</h3>
                     <p>本規約は、株式会社クラフトビアボックス（架空）が提供する定期便サービスの利用条件を定めるものです。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第2条（年齢確認）</h3>
-                    <p>本サービスは酒類を取り扱うため、20歳未満の方はご利用いただけません。</p>
+                    <p>本サービスは酒類を取り扱うため、20歳未満の方のお申し込みおよびご利用はお断りしております。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>第3条（料金および支払い）</h3>
@@ -355,7 +356,7 @@ function initInfoModal() {
                 </div>
                 <div class="info-modal__section">
                     <h3>第4条（解約・変更）</h3>
-                    <p>プランの変更および解約は、次回配送の7日前までにマイページよりお手続きいただけます。</p>
+                    <p>プランの変更および解約は、次回配送の7日前までにマイページよりいつでもお手続きいただけます。</p>
                 </div>
             `,
         },
@@ -364,6 +365,7 @@ function initInfoModal() {
             title: 'プライバシーポリシー',
             html: `
                 <span class="info-modal__badge">模擬ポリシー</span>
+                <p class="info-modal__lead">お客様からお預かりする個人情報の取り扱い方針と管理体制についてご案内します。</p>
                 <div class="info-modal__section">
                     <h3>1. 個人情報の収集</h3>
                     <p>商品の配送や年齢確認のため、氏名・住所・生年月日・メール等を適正に取得します。</p>
@@ -383,11 +385,12 @@ function initInfoModal() {
             title: '特定商取引法に基づく表記',
             html: `
                 <span class="info-modal__badge">模擬表記</span>
+                <p class="info-modal__lead">特定商取引法に基づき、販売業者や配送・返品に関する基本情報を記載しています。</p>
                 <table class="info-modal__table">
                     <tr><th>販売業者</th><td>株式会社クラフトビアボックス（架空）</td></tr>
                     <tr><th>運営責任者</th><td>星野 健太</td></tr>
-                    <tr><th>所在地</th><td>〒100-0000<br>蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
-                    <tr><th>連絡先</th><td>support@craftbeerbox.example.com<br>（平日 10:00〜18:00）</td></tr>
+                    <tr><th>所在地</th><td>〒100-0000 蒼空県星見市ホップ町1-2-3 ビアビル4F</td></tr>
+                    <tr><th>連絡先</th><td>support@craftbeerbox.example.com（平日 10:00〜18:00）</td></tr>
                     <tr><th>販売価格</th><td>各プランに税込価格を表示（送料無料）</td></tr>
                     <tr><th>支払方法</th><td>各種クレジットカード・デビットカード・オンライン決済</td></tr>
                     <tr><th>引渡時期</th><td>毎月15日前後に専用クール便にて発送</td></tr>
@@ -400,17 +403,18 @@ function initInfoModal() {
             title: '解約ポリシー',
             html: `
                 <span class="info-modal__badge">模擬ポリシー</span>
+                <p class="info-modal__lead">定期便の解約手続きや締切日、再開時の取り扱いについてご案内します。</p>
                 <div class="info-modal__section">
                     <h3>解約手続きと締切</h3>
-                    <p>マイページの「定期便管理」からいつでも解約できます。次回配送の7日前までにお手続きください。</p>
+                    <p>マイページの「定期便管理」からいつでも手続きでき、次回配送の7日前までであれば当月分から停止できます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>違約金・最低利用期間</h3>
-                    <p>最低利用期間の縛りや、解約に伴う違約金などは一切かかりません。</p>
+                    <p>最低利用期間の縛りや解約に伴う違約金などは一切かからないため、安心してお試しいただけます。</p>
                 </div>
                 <div class="info-modal__section">
                     <h3>解約後の配送と再開</h3>
-                    <p>お支払い済み分の配送は通常通り届きます。アカウント情報は保持されるため、いつでも再開いただけます。</p>
+                    <p>お支払い済み分の配送は通常通り届き、アカウント情報も保持されるためいつでも気軽に再開いただけます。</p>
                 </div>
             `,
         },
