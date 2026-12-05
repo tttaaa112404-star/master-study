@@ -989,11 +989,11 @@ textarea {
 }
 
 .testimonial__quote {
-    font-size: 15px;
+    font-size: 14.5px;
+    letter-spacing: 0.02em;
     line-height: 2;
     color: var(--color-text-muted);
     margin-bottom: 20px;
-    text-wrap: pretty;
 }
 
 .testimonial__plan {
@@ -1373,9 +1373,19 @@ textarea {
 .legal-modal__body {
     padding: 26px 28px 32px;
     overflow-y: auto;
-    font-size: 14px;
+    font-size: 13.5px;
+    letter-spacing: 0.02em;
     line-height: 1.9;
     color: var(--color-text-muted);
+}
+
+.legal-modal__text {
+    text-align: justify;
+    text-justify: inter-ideograph;
+}
+
+.legal-modal__contact {
+    text-align: left;
 }
 
 .legal-modal__notice {
