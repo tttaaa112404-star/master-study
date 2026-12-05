@@ -62,6 +62,8 @@ html {
     scroll-behavior: smooth;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+    max-width: 100%;
 }
 
 body {
@@ -70,7 +72,9 @@ body {
     line-height: 1.72;
     color: var(--color-ink);
     background-color: var(--color-bg);
-    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
+    width: 100%;
 }
 
 body.no-scroll {
@@ -531,13 +535,26 @@ p {
 
 .featured__inner {
     display: grid;
-    grid-template-columns: 1.85fr 1fr;
+    grid-template-columns: minmax(0, 1.85fr) minmax(0, 1fr);
     gap: var(--spacing-xl);
     max-width: var(--max-width);
     margin: 0 auto;
     padding: 0 var(--spacing-lg) var(--spacing-xl);
     border-bottom: 2px solid var(--color-border-strong);
     align-items: start;
+}
+
+.featured__hero,
+.featured__sub,
+.content-layout__main,
+.content-layout__sidebar,
+.article-card,
+.ranking-sidebar,
+.newsletter-box,
+.footer__brand,
+.footer__links {
+    min-width: 0;
+    max-width: 100%;
 }
 
 /* Hero Article */
@@ -1602,7 +1619,7 @@ p {
 ============================ */
 @media (max-width: 1100px) {
     .featured__inner {
-        grid-template-columns: 1.45fr 1fr;
+        grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
         gap: var(--spacing-lg);
     }
 
@@ -1611,14 +1628,14 @@ p {
     }
 
     .content-layout__inner {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: var(--spacing-xl);
     }
 
     /* ランキング配置変更：タブレットではメイン記事下に2カラム並列配置 */
     .content-layout__sidebar {
         display: grid;
-        grid-template-columns: 1.35fr 1fr;
+        grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
         gap: var(--spacing-lg);
         align-items: start;
         padding-top: var(--spacing-lg);
@@ -1652,7 +1669,8 @@ p {
         background-color: var(--color-surface);
         padding: var(--spacing-xl) var(--spacing-lg);
         transform: translateX(100%);
-        transition: transform var(--transition-base);
+        visibility: hidden;
+        transition: transform var(--transition-base), visibility var(--transition-base);
         z-index: 99;
         border-top: 1px solid var(--color-border);
         overflow-y: auto;
@@ -1660,6 +1678,7 @@ p {
 
     .header__nav--open {
         transform: translateX(0);
+        visibility: visible;
     }
 
     .header__nav-list {
@@ -1678,6 +1697,8 @@ p {
         gap: 12px;
         border-bottom: none;
         margin-bottom: var(--spacing-md);
+        width: 100%;
+        max-width: 100%;
     }
 
     .tabs {
@@ -1686,10 +1707,12 @@ p {
 
     .category-pills {
         padding-bottom: 4px;
+        width: 100%;
+        max-width: 100%;
     }
 
     .featured__inner {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .featured__sub {
@@ -1705,11 +1728,11 @@ p {
     }
 
     .content-layout__sidebar {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .footer__inner {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: var(--spacing-xl);
     }
 }
@@ -1787,7 +1810,7 @@ p {
     }
 
     .featured__sub-title {
-        font-size: 15px;
+        font-size: clamp(13px, 3.8vw, 15px);
         line-height: 1.42;
         letter-spacing: -0.02em;
     }
@@ -1830,7 +1853,7 @@ p {
     .category-section__grid,
     .search-result-list,
     .modal-info-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 16px;
     }
 
@@ -1839,7 +1862,7 @@ p {
     }
 
     .article-card__title {
-        font-size: 14.5px;
+        font-size: clamp(13.5px, 3.9vw, 15px);
         line-height: 1.44;
         letter-spacing: -0.02em;
         margin-bottom: 6px;
@@ -1878,7 +1901,7 @@ p {
     }
 
     .ranking-sidebar__item-title {
-        font-size: 13px;
+        font-size: clamp(12px, 3.4vw, 13.5px);
         line-height: 1.42;
         letter-spacing: -0.02em;
         margin-bottom: 2px;
@@ -1889,7 +1912,7 @@ p {
     }
 
     .newsletter-box__title {
-        font-size: 15.5px;
+        font-size: clamp(14px, 4vw, 16px);
         line-height: 1.42;
         letter-spacing: -0.02em;
     }
