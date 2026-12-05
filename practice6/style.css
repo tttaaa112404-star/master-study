@@ -92,6 +92,14 @@ button {
     display: inline;
 }
 
+.br-sp {
+    display: none;
+}
+
+.br-pc {
+    display: inline;
+}
+
 /* Keep text-align: justify on PC & SP without wide gaps around Latin/symbols */
 .hero__lead,
 .work-callout__body,
@@ -1959,12 +1967,20 @@ aside[id] {
         font-size: clamp(28px, 8vw, 42px);
     }
 
+    .br-sp {
+        display: inline;
+    }
+
+    .br-pc {
+        display: none;
+    }
+
     .hero__statement {
         padding: 18px 14px;
     }
 
     .hero__lead {
-        font-size: clamp(10px, 2.95vw, 13px);
+        font-size: clamp(10.5px, 3.15vw, 13.5px);
         line-height: 1.9;
         letter-spacing: -0.02em;
         text-align: left;
