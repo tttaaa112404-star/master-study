@@ -39,9 +39,11 @@
 html {
     scroll-behavior: smooth;
     background-color: var(--bg-deep);
+    width: 100%;
+    max-width: 100%;
     overflow-x: hidden;
     overflow-x: clip;
-    max-width: 100%;
+    overscroll-behavior-x: none;
 }
 
 body {
@@ -54,15 +56,20 @@ body {
         radial-gradient(circle at 82% 14%, rgba(0, 240, 255, 0.11), transparent 36%),
         radial-gradient(circle at 12% 62%, rgba(255, 30, 66, 0.08), transparent 40%),
         linear-gradient(180deg, #050814 0%, #070C1E 55%, #040711 100%);
+    width: 100%;
+    max-width: 100%;
     overflow-x: hidden;
     overflow-x: clip;
-    max-width: 100%;
+    overscroll-behavior-x: none;
+    touch-action: pan-y;
     -webkit-font-smoothing: antialiased;
 }
 
 main {
-    overflow-x: clip;
+    width: 100%;
     max-width: 100%;
+    overflow-x: hidden;
+    overflow-x: clip;
 }
 
 body.is-modal-open {
@@ -117,6 +124,20 @@ button {
     line-break: strict;
     font-feature-settings: "palt" 1;
     text-spacing-trim: trim-start;
+    text-wrap: pretty;
+}
+
+@media (min-width: 641px) {
+    .profile__lead {
+        text-wrap: balance;
+    }
+
+    .work-callout__body .chunk:last-child,
+    .profile__text .chunk:last-child,
+    .contact__text .chunk:last-child,
+    .hero__lead .chunk:last-child {
+        display: inline-block;
+    }
 }
 
 section[id],
@@ -160,23 +181,15 @@ aside[id] {
 
 @keyframes noiseShift {
     0% {
-        transform: translate(0, 0);
-    }
-
-    25% {
-        transform: translate(-1.5%, 1%);
+        opacity: 0.085;
     }
 
     50% {
-        transform: translate(1%, -1.5%);
-    }
-
-    75% {
-        transform: translate(-1%, -1%);
+        opacity: 0.11;
     }
 
     100% {
-        transform: translate(1.5%, 1.5%);
+        opacity: 0.09;
     }
 }
 
@@ -267,6 +280,8 @@ aside[id] {
     top: 0;
     left: 0;
     width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
     z-index: 500;
     display: flex;
     justify-content: space-between;
@@ -408,6 +423,7 @@ aside[id] {
     position: relative;
     z-index: 2;
     max-width: 100%;
+    overflow-x: clip;
 }
 
 .hero__title {
@@ -535,11 +551,15 @@ aside[id] {
 
 /* Marquee */
 .hero__marquee {
+    width: calc(100% + var(--pad-x) * 2);
+    max-width: 100vw;
+    min-width: 0;
     margin: 0 calc(var(--pad-x) * -1);
     border-top: 1px solid var(--line);
     background: var(--bg-panel);
     padding: 12px 0;
     overflow: hidden;
+    overflow-x: clip;
     white-space: nowrap;
 }
 
@@ -568,9 +588,11 @@ aside[id] {
 
 /* ---------- Works Section (12-Column Asymmetric Grid) ---------- */
 .works {
+    width: 100%;
     max-width: var(--max-w);
     margin: 0 auto;
     padding: 96px var(--pad-x) 128px;
+    overflow-x: clip;
 }
 
 .section-code {
@@ -957,8 +979,10 @@ aside[id] {
 .profile {
     border-top: 1px solid var(--line);
     padding: 112px var(--pad-x);
+    width: 100%;
     max-width: var(--max-w);
     margin: 0 auto;
+    overflow-x: clip;
 }
 
 .profile__header {
@@ -1215,6 +1239,7 @@ aside[id] {
     line-height: 1.7;
     color: var(--acid);
     white-space: pre-line;
+    overflow-wrap: anywhere;
 }
 
 .profile__log.is-visible {
@@ -1226,6 +1251,8 @@ aside[id] {
     border-top: 1px solid var(--line);
     background: var(--bg-panel);
     padding: 96px var(--pad-x);
+    width: 100%;
+    overflow-x: clip;
 }
 
 .contact__grid {
@@ -1389,6 +1416,8 @@ aside[id] {
     border-top: 1px solid var(--line);
     padding: 24px var(--pad-x);
     background: var(--bg-deep);
+    width: 100%;
+    overflow-x: clip;
 }
 
 .footer__inner {
@@ -1439,6 +1468,7 @@ aside[id] {
     align-items: center;
     justify-content: center;
     padding: 24px;
+    overflow: hidden;
     opacity: 0;
     visibility: hidden;
     pointer-events: none;
@@ -1532,6 +1562,11 @@ aside[id] {
     gap: 32px;
     padding: 28px 26px;
     overflow-y: auto;
+    overflow-x: hidden;
+}
+
+.modal__body > * {
+    min-width: 0;
 }
 
 .modal__visual {
@@ -1668,6 +1703,7 @@ aside[id] {
     line-height: 1.7;
     color: var(--cyan);
     white-space: pre-line;
+    overflow-wrap: anywhere;
 }
 
 .modal__terminal.is-visible {
