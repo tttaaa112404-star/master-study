@@ -283,6 +283,7 @@ aside[id] {
     position: fixed;
     top: 0;
     left: 0;
+    right: 0;
     width: 100%;
     max-width: 100%;
     overflow-x: clip;
@@ -2010,20 +2011,21 @@ aside[id] {
     }
 
     .hero__outline {
-        font-size: clamp(34px, 10vw, 52px);
-        -webkit-text-stroke: 1.5px var(--ink);
+        font-size: clamp(28px, 8.2vw, 44px);
+        -webkit-text-stroke: 1.4px var(--ink);
     }
 
     .hero__solid {
-        font-size: clamp(32px, 9.2vw, 48px);
+        font-size: clamp(26px, 7.6vw, 40px);
     }
 
     .hero__outline-sm {
-        font-size: clamp(24px, 6.8vw, 34px);
+        font-size: clamp(20px, 5.6vw, 30px);
     }
 
     .hero__accent-word {
-        font-size: clamp(28px, 8vw, 42px);
+        font-size: clamp(24px, 6.8vw, 36px);
+        padding: 0 10px;
     }
 
     .br-sp {
@@ -2054,7 +2056,7 @@ aside[id] {
     }
 
     .works__title {
-        font-size: clamp(22px, 6.8vw, 32px);
+        font-size: clamp(20px, 5.6vw, 30px);
     }
 
     /* 2 columns -> 1 column */
@@ -2069,6 +2071,24 @@ aside[id] {
         overflow: hidden;
     }
 
+    .work-card__media,
+    .profile__photo {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
+    .work-card__media img,
+    .profile__photo img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    .work-card__title {
+        font-size: clamp(16px, 4.6vw, 22px);
+    }
+
     .work-card:hover,
     .work-card:focus-visible {
         transform: none;
@@ -2078,11 +2098,11 @@ aside[id] {
     .work-callout {
         grid-column: span 1;
         width: 100%;
-        padding: 26px 18px;
+        padding: 24px 16px;
     }
 
     .work-callout__title {
-        font-size: clamp(17px, 5vw, 24px);
+        font-size: clamp(15px, 4.2vw, 22px);
     }
 
     .profile {
@@ -2090,7 +2110,7 @@ aside[id] {
     }
 
     .profile__title {
-        font-size: clamp(26px, 7.6vw, 38px);
+        font-size: clamp(22px, 6.4vw, 34px);
     }
 
     .profile__stamp {
@@ -2112,11 +2132,11 @@ aside[id] {
     }
 
     .contact__title {
-        font-size: clamp(28px, 8.2vw, 42px);
+        font-size: clamp(22px, 6.6vw, 36px);
     }
 
     .contact__email {
-        font-size: clamp(18px, 5.4vw, 24px);
+        font-size: clamp(15px, 4.4vw, 22px);
         max-width: 100%;
     }
 
