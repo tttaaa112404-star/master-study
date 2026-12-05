@@ -89,7 +89,26 @@ button {
 }
 
 .chunk {
-    display: inline-block;
+    display: inline;
+}
+
+/* Keep text-align: justify on PC & SP without wide gaps around Latin/symbols */
+.hero__lead,
+.work-callout__body,
+.profile__lead,
+.profile__text,
+.contact__text,
+.modal__summary,
+.modal__detail,
+.channel-modal__bio {
+    text-align: justify;
+    text-justify: inter-ideograph;
+    text-justify: inter-character;
+    word-break: normal;
+    overflow-wrap: anywhere;
+    line-break: strict;
+    font-feature-settings: "palt" 1;
+    text-spacing-trim: trim-start;
 }
 
 section[id],
@@ -454,7 +473,7 @@ aside[id] {
     line-height: 1.95;
     color: var(--ink);
     margin-bottom: 24px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .hero__actions {
@@ -900,7 +919,7 @@ aside[id] {
     line-height: 1.95;
     color: var(--ink-muted);
     margin-bottom: 28px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .work-callout__stats {
@@ -1075,7 +1094,7 @@ aside[id] {
     margin-bottom: 18px;
     padding-left: 16px;
     border-left: 4px solid var(--crimson);
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .profile__text {
@@ -1083,7 +1102,7 @@ aside[id] {
     line-height: 1.95;
     color: var(--ink-muted);
     margin-bottom: 14px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .profile__text:last-child {
@@ -1238,7 +1257,7 @@ aside[id] {
     line-height: 1.95;
     color: var(--ink-muted);
     margin-bottom: 28px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .contact__email {
@@ -1575,7 +1594,7 @@ aside[id] {
     line-height: 1.8;
     color: var(--ink);
     margin-bottom: 14px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .modal__detail {
@@ -1583,7 +1602,7 @@ aside[id] {
     line-height: 1.9;
     color: var(--ink-muted);
     margin-bottom: 22px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .modal__tags {
@@ -1684,7 +1703,7 @@ aside[id] {
     line-height: 1.85;
     color: var(--ink-muted);
     margin-bottom: 22px;
-    word-break: auto-phrase;
+    word-break: normal;
 }
 
 .channel-modal__feed {
@@ -1890,29 +1909,6 @@ aside[id] {
         animation: none;
     }
 
-    /* SP: Keep text-align: justify while preventing wide gaps around Latin/symbols */
-    .chunk {
-        display: inline;
-    }
-
-    .hero__lead,
-    .work-callout__body,
-    .profile__lead,
-    .profile__text,
-    .contact__text,
-    .modal__summary,
-    .modal__detail,
-    .channel-modal__bio {
-        text-align: justify;
-        text-justify: inter-ideograph;
-        text-justify: inter-character;
-        word-break: normal;
-        overflow-wrap: anywhere;
-        line-break: strict;
-        font-feature-settings: "palt" 1;
-        text-spacing-trim: trim-start;
-    }
-
     .header {
         padding: 12px var(--pad-x);
         flex-wrap: wrap;
@@ -1964,7 +1960,14 @@ aside[id] {
     }
 
     .hero__statement {
-        padding: 20px 18px;
+        padding: 18px 14px;
+    }
+
+    .hero__lead {
+        font-size: clamp(10px, 2.95vw, 13px);
+        line-height: 1.9;
+        letter-spacing: -0.02em;
+        text-align: left;
     }
 
     .works {
