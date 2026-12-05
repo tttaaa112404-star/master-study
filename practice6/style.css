@@ -428,24 +428,23 @@ aside[id] {
 }
 
 .hero__title-wrap {
-    grid-column: 1 / 10;
+    grid-column: 1 / -1;
     position: relative;
     z-index: 2;
     max-width: 100%;
-    overflow: hidden;
 }
 
 .hero__title {
     font-family: var(--font-display);
     font-weight: 800;
-    line-height: 0.88;
+    line-height: 0.9;
     letter-spacing: -0.04em;
     text-transform: uppercase;
 }
 
 .hero__outline {
     display: block;
-    font-size: clamp(48px, 9.5vw, 152px);
+    font-size: clamp(46px, 8.2vw, 138px);
     color: transparent;
     -webkit-text-stroke: 2px var(--ink);
     margin-bottom: 6px;
@@ -453,9 +452,9 @@ aside[id] {
 
 .hero__solid {
     display: block;
-    font-size: clamp(44px, 8.6vw, 136px);
+    font-size: clamp(42px, 7.6vw, 124px);
     color: var(--ink);
-    transform: translateX(clamp(0px, 3vw, 48px));
+    transform: translateX(clamp(0px, 2.5vw, 40px));
 }
 
 .hero__mixed {
@@ -467,13 +466,13 @@ aside[id] {
 }
 
 .hero__outline-sm {
-    font-size: clamp(32px, 5.4vw, 82px);
+    font-size: clamp(30px, 5vw, 76px);
     color: transparent;
     -webkit-text-stroke: 1.5px var(--cyan);
 }
 
 .hero__accent-word {
-    font-size: clamp(40px, 7.2vw, 108px);
+    font-size: clamp(38px, 6.6vw, 98px);
     color: var(--bg-deep);
     background: var(--acid);
     padding: 0 14px;
@@ -483,7 +482,7 @@ aside[id] {
 }
 
 .hero__solid--offset {
-    transform: translateX(clamp(0px, 7vw, 112px));
+    transform: translateX(clamp(0px, 5vw, 84px));
     color: var(--ink);
     text-shadow: -4px 0 rgba(0, 240, 255, 0.35), 4px 0 rgba(255, 30, 66, 0.35);
 }
@@ -782,22 +781,23 @@ aside[id] {
     overflow: hidden;
     background: #03050C;
     border-bottom: 1px solid var(--line);
+    aspect-ratio: 16 / 10;
+}
+
+.work-card--span-4 .work-card__media {
+    aspect-ratio: 4 / 3;
+}
+
+.work-card--tall .work-card__media {
+    aspect-ratio: 16 / 9;
 }
 
 .work-card__media img {
     width: 100%;
-    aspect-ratio: 16 / 10;
+    height: 100%;
     object-fit: cover;
     filter: grayscale(65%) contrast(1.22) brightness(0.84) hue-rotate(185deg);
     transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), filter 0.35s ease;
-}
-
-.work-card--span-4 .work-card__media img {
-    aspect-ratio: 4 / 3;
-}
-
-.work-card--tall .work-card__media img {
-    aspect-ratio: 16 / 9;
 }
 
 .work-card:hover .work-card__media img,
@@ -1056,11 +1056,12 @@ aside[id] {
     border: 1px solid var(--line-strong);
     background: var(--bg-panel);
     margin-bottom: 16px;
+    aspect-ratio: 4 / 5;
 }
 
 .profile__photo img {
     width: 100%;
-    aspect-ratio: 4 / 5;
+    height: 100%;
     object-fit: cover;
     object-position: center 18%;
     filter: grayscale(80%) contrast(1.25) brightness(0.84) hue-rotate(190deg);
@@ -1522,7 +1523,8 @@ aside[id] {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 16px;
+    flex-wrap: wrap;
+    gap: 10px 16px;
     padding: 14px 22px;
     background: var(--bg-deep);
     border-bottom: 1px solid var(--line);
@@ -1535,8 +1537,9 @@ aside[id] {
 .modal__bar-left {
     display: flex;
     align-items: center;
-    gap: 16px;
+    gap: 10px 16px;
     flex-wrap: wrap;
+    min-width: 0;
 }
 
 .modal__id {
@@ -1573,20 +1576,27 @@ aside[id] {
     padding: 28px 26px;
     overflow-y: auto;
     overflow-x: hidden;
+    overscroll-behavior: contain;
+    touch-action: pan-y;
+    width: 100%;
 }
 
 .modal__body>* {
     min-width: 0;
+    max-width: 100%;
 }
 
 .modal__visual {
     display: flex;
     flex-direction: column;
     gap: 14px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .modal__visual img {
     width: 100%;
+    max-width: 100%;
     aspect-ratio: 4 / 3;
     object-fit: cover;
     border: 1px solid var(--line-strong);
@@ -1601,6 +1611,7 @@ aside[id] {
     background: var(--acid);
     padding: 8px 14px;
     text-transform: uppercase;
+    overflow-wrap: anywhere;
 }
 
 .modal__title {
@@ -1610,6 +1621,7 @@ aside[id] {
     line-height: 1.05;
     letter-spacing: -0.02em;
     margin-bottom: 18px;
+    overflow-wrap: anywhere;
 }
 
 .modal__specs {
@@ -1925,9 +1937,9 @@ aside[id] {
         margin-top: 0;
     }
 
-    .work-card__media img,
-    .work-card--span-4 .work-card__media img,
-    .work-card--tall .work-card__media img {
+    .work-card__media,
+    .work-card--span-4 .work-card__media,
+    .work-card--tall .work-card__media {
         aspect-ratio: 4 / 3;
     }
 
@@ -1942,7 +1954,7 @@ aside[id] {
         width: 100%;
     }
 
-    .profile__photo img {
+    .profile__photo {
         aspect-ratio: 16 / 10;
     }
 
@@ -2008,6 +2020,10 @@ aside[id] {
     .btn-raw:hover {
         transform: none;
         box-shadow: none;
+    }
+
+    .hero__title-wrap {
+        overflow: hidden;
     }
 
     .hero__outline {
@@ -2081,8 +2097,16 @@ aside[id] {
     .work-card__media img,
     .profile__photo img {
         width: 100%;
+        height: 100%;
         max-width: 100%;
-        height: auto;
+        object-fit: cover;
+    }
+
+    .work-card:hover .work-card__media img,
+    .work-card:focus-visible .work-card__media img,
+    .profile__photo:hover img {
+        transform: none;
+        animation: none;
     }
 
     .work-card__title {
@@ -2166,6 +2190,8 @@ aside[id] {
     }
 
     .modal__container {
+        width: 100%;
+        max-width: 100%;
         max-height: 94vh;
         border-left: none;
         border-right: none;
@@ -2174,21 +2200,43 @@ aside[id] {
     }
 
     .modal__bar {
-        padding: 12px 16px;
+        padding: 12px 14px;
         font-size: 11px;
+        letter-spacing: 0.06em;
+    }
+
+    .modal__close {
+        font-size: 11px;
+        padding: 5px 10px;
+        flex-shrink: 0;
     }
 
     .modal__body {
-        padding: 18px 16px 24px;
+        padding: 16px 14px 24px;
+        gap: 18px;
+    }
+
+    .modal__title {
+        font-size: clamp(19px, 5.4vw, 24px);
     }
 
     .modal__specs {
         grid-template-columns: minmax(0, 1fr);
     }
 
+    .modal__spec-val {
+        overflow-wrap: anywhere;
+    }
+
     .modal__footer {
-        padding: 12px 16px;
+        padding: 12px 14px;
         font-size: 11px;
+        gap: 8px;
+    }
+
+    .modal__nav-btn {
+        padding: 5px 6px;
+        letter-spacing: 0.04em;
     }
 }
 
