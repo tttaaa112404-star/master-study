@@ -39,6 +39,9 @@
 html {
     scroll-behavior: smooth;
     background-color: var(--bg-deep);
+    overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
 }
 
 body {
@@ -52,7 +55,14 @@ body {
         radial-gradient(circle at 12% 62%, rgba(255, 30, 66, 0.08), transparent 40%),
         linear-gradient(180deg, #050814 0%, #070C1E 55%, #040711 100%);
     overflow-x: hidden;
+    overflow-x: clip;
+    max-width: 100%;
     -webkit-font-smoothing: antialiased;
+}
+
+main {
+    overflow-x: clip;
+    max-width: 100%;
 }
 
 body.is-modal-open {
@@ -97,9 +107,9 @@ aside[id] {
 
 .noise-overlay {
     position: fixed;
-    inset: -20%;
-    width: 140%;
-    height: 140%;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     pointer-events: none;
     z-index: 900;
     opacity: 0.095;
@@ -357,10 +367,20 @@ aside[id] {
     font-weight: 700;
 }
 
+.hero__grid > *,
+.works__grid > *,
+.profile__grid > *,
+.contact__grid > *,
+.profile__spec-row > *,
+.transmit-form__row > * {
+    min-width: 0;
+}
+
 .hero__title-wrap {
     grid-column: 1 / 10;
     position: relative;
     z-index: 2;
+    max-width: 100%;
 }
 
 .hero__title {
@@ -1085,6 +1105,7 @@ aside[id] {
     font-size: 12px;
     color: var(--ink);
     line-height: 1.65;
+    overflow-wrap: anywhere;
 }
 
 .profile__sublabel {
@@ -1758,6 +1779,11 @@ aside[id] {
         display: none;
     }
 
+    .hero__grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
     .hero__title-wrap {
         grid-column: 1 / -1;
     }
@@ -1778,7 +1804,7 @@ aside[id] {
 
     /* 12 columns -> 2 columns */
     .works__grid {
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 24px;
     }
 
@@ -1805,6 +1831,11 @@ aside[id] {
         aspect-ratio: 4 / 3;
     }
 
+    .profile__grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
     .profile__visual,
     .profile__dossier {
         grid-column: 1 / -1;
@@ -1812,6 +1843,11 @@ aside[id] {
 
     .profile__photo img {
         aspect-ratio: 16 / 10;
+    }
+
+    .contact__grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
     }
 
     .contact__left,
@@ -1826,24 +1862,40 @@ aside[id] {
 }
 
 @media (max-width: 640px) {
+    :root {
+        --pad-x: 16px;
+    }
+
+    .noise-overlay {
+        animation: none;
+    }
+
     .header {
-        padding: 14px 16px;
+        padding: 12px var(--pad-x);
+        flex-wrap: wrap;
+        gap: 8px 12px;
+    }
+
+    .header__logo {
+        font-size: 17px;
     }
 
     .header__nav {
-        gap: 12px;
+        gap: 6px 10px;
+        flex-wrap: wrap;
     }
 
     .header__link {
-        font-size: 11px;
+        font-size: 10px;
+        letter-spacing: 0.04em;
     }
 
     .header__link--signal {
-        padding: 5px 10px;
+        padding: 4px 8px;
     }
 
     .hero {
-        padding-top: 96px;
+        padding-top: 108px;
         min-height: auto;
     }
 
@@ -1852,7 +1904,20 @@ aside[id] {
     }
 
     .hero__outline {
+        font-size: clamp(38px, 11vw, 56px);
         -webkit-text-stroke: 1.5px var(--ink);
+    }
+
+    .hero__solid {
+        font-size: clamp(36px, 10vw, 52px);
+    }
+
+    .hero__outline-sm {
+        font-size: clamp(26px, 7.5vw, 36px);
+    }
+
+    .hero__accent-word {
+        font-size: clamp(32px, 9vw, 46px);
     }
 
     .hero__statement {
@@ -1860,7 +1925,7 @@ aside[id] {
     }
 
     .works {
-        padding: 64px 16px 88px;
+        padding: 64px var(--pad-x) 88px;
     }
 
     .works__header {
@@ -1869,17 +1934,27 @@ aside[id] {
 
     /* 2 columns -> 1 column */
     .works__grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 22px;
+    }
+
+    .work-card:hover,
+    .work-card:focus-visible {
+        transform: none;
+        box-shadow: 0 0 0 1px var(--acid);
     }
 
     .work-callout {
         grid-column: span 1;
-        padding: 28px 22px;
+        padding: 28px 20px;
+    }
+
+    .work-callout__title {
+        font-size: clamp(22px, 6.2vw, 34px);
     }
 
     .profile {
-        padding: 68px 16px;
+        padding: 68px var(--pad-x);
     }
 
     .profile__stamp {
@@ -1896,7 +1971,15 @@ aside[id] {
     }
 
     .contact {
-        padding: 68px 16px;
+        padding: 68px var(--pad-x);
+    }
+
+    .contact__title {
+        font-size: clamp(34px, 9.5vw, 48px);
+    }
+
+    .contact__email:hover {
+        transform: none;
     }
 
     .transmit-form {
