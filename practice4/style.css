@@ -602,10 +602,10 @@ p {
 
 .featured__hero-title {
     font-family: var(--font-serif);
-    font-size: clamp(24px, 2.7vw, 34px);
+    font-size: clamp(22px, 2.3vw, 31px);
     font-weight: 700;
-    line-height: 1.35;
-    letter-spacing: -0.015em;
+    line-height: 1.38;
+    letter-spacing: -0.02em;
     margin-bottom: var(--spacing-sm);
     color: var(--color-ink);
     transition: opacity var(--transition-fast);
@@ -616,7 +616,7 @@ p {
 }
 
 .featured__hero-excerpt {
-    font-size: 15px;
+    font-size: 14.5px;
     line-height: 1.78;
     color: var(--color-ink-muted);
     margin-bottom: var(--spacing-sm);
@@ -711,11 +711,16 @@ p {
 
 .featured__sub-title {
     font-family: var(--font-serif);
-    font-size: 17px;
+    font-size: 15.5px;
     font-weight: 700;
-    line-height: 1.45;
+    line-height: 1.44;
+    letter-spacing: -0.015em;
     margin-bottom: 6px;
     color: var(--color-ink);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-feature-settings: normal;
     transition: opacity var(--transition-fast);
 }
 
@@ -725,9 +730,14 @@ p {
 
 .featured__sub-excerpt {
     font-size: 13px;
-    line-height: 1.65;
+    line-height: 1.68;
     color: var(--color-ink-muted);
     margin-bottom: 8px;
+    word-break: normal;
+    text-wrap: normal;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    font-feature-settings: normal;
 }
 
 .featured__sub-meta {
@@ -822,10 +832,18 @@ p {
     padding-bottom: 10px;
     overflow-x: auto;
     max-width: 100%;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+}
+
+.category-pills::-webkit-scrollbar {
+    display: none;
 }
 
 .category-pill {
     flex-shrink: 0;
+    min-width: 78px;
+    text-align: center;
     padding: 4px 11px;
     border: 1px solid var(--color-border);
     border-radius: var(--radius-sm);
@@ -965,7 +983,7 @@ p {
     display: flex;
     flex-direction: column;
     flex: 1;
-    padding: 14px 16px 16px;
+    padding: 14px 14px 16px;
 }
 
 .article-card__tag {
@@ -980,19 +998,28 @@ p {
 
 .article-card__title {
     font-family: var(--font-serif);
-    font-size: 16px;
+    font-size: 14.5px;
     font-weight: 700;
-    line-height: 1.46;
+    line-height: 1.4;
+    letter-spacing: -0.015em;
     color: var(--color-ink);
     margin-bottom: 8px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .article-card__excerpt {
     font-size: 13px;
-    line-height: 1.68;
+    line-height: 1.72;
     color: var(--color-ink-muted);
     margin-bottom: var(--spacing-sm);
     flex: 1;
+    word-break: normal;
+    text-wrap: normal;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    font-feature-settings: normal;
 }
 
 .article-card__meta {
@@ -1025,7 +1052,7 @@ p {
     background-color: var(--color-surface);
     border: 1px solid var(--color-border-strong);
     border-radius: var(--radius-sm);
-    padding: var(--spacing-md);
+    padding: 18px 16px;
 }
 
 .ranking-sidebar__header {
@@ -1071,20 +1098,20 @@ p {
 
 .ranking-sidebar__link {
     display: flex;
-    align-items: flex-start;
-    gap: 10px;
+    align-items: center;
+    gap: 8px;
 }
 
 .ranking-sidebar__num {
     flex-shrink: 0;
     font-family: var(--font-serif);
-    font-size: 20px;
+    font-size: 18px;
     font-weight: 700;
     font-style: italic;
     line-height: 1;
     color: var(--color-ink);
-    width: 24px;
-    padding-top: 2px;
+    width: 22px;
+    padding-top: 0;
 }
 
 .ranking-sidebar__num--top {
@@ -1093,8 +1120,8 @@ p {
 
 .ranking-sidebar__thumb {
     flex-shrink: 0;
-    width: 80px;
-    height: 60px;
+    width: 72px;
+    height: 54px;
     object-fit: cover;
     border-radius: var(--radius-sm);
     background-color: var(--color-surface-alt);
@@ -1112,11 +1139,16 @@ p {
 
 .ranking-sidebar__item-title {
     font-family: var(--font-serif);
-    font-size: 13.5px;
+    font-size: 13px;
     font-weight: 700;
-    line-height: 1.44;
+    line-height: 1.4;
+    letter-spacing: -0.02em;
     color: var(--color-ink);
-    margin-bottom: 4px;
+    margin-bottom: 3px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-feature-settings: normal;
     transition: opacity var(--transition-fast);
 }
 
@@ -1154,18 +1186,28 @@ p {
 
 .newsletter-box__title {
     font-family: var(--font-serif);
-    font-size: 18px;
+    font-size: 16px;
     font-weight: 700;
     line-height: 1.45;
+    letter-spacing: -0.015em;
     color: #ffffff;
     margin-bottom: var(--spacing-xs);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    font-feature-settings: normal;
 }
 
 .newsletter-box__text {
-    font-size: 13px;
-    line-height: 1.68;
+    font-size: 12.5px;
+    line-height: 1.7;
     color: #b8b8b0;
     margin-bottom: var(--spacing-md);
+    word-break: normal;
+    text-wrap: normal;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    font-feature-settings: normal;
 }
 
 .newsletter-box__form {
@@ -1264,8 +1306,13 @@ p {
     font-size: 13.5px;
     line-height: 1.72;
     color: var(--color-ink-muted);
-    max-width: 460px;
+    max-width: 340px;
     margin-bottom: var(--spacing-md);
+    word-break: normal;
+    text-wrap: normal;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    font-feature-settings: normal;
 }
 
 .footer__stats {
@@ -1448,6 +1495,11 @@ p {
 
 .page-modal__content p {
     margin-bottom: 14px;
+    word-break: normal;
+    text-wrap: normal;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    font-feature-settings: normal;
 }
 
 .page-modal__content ul {
@@ -1457,6 +1509,11 @@ p {
 
 .page-modal__content li {
     margin-bottom: 6px;
+    word-break: normal;
+    text-wrap: normal;
+    text-align: justify;
+    text-justify: inter-ideograph;
+    font-feature-settings: normal;
 }
 
 .modal-info-grid {
@@ -1588,7 +1645,7 @@ p {
 
     .header__nav {
         position: fixed;
-        top: var(--header-height);
+        top: calc(var(--header-height) + 2px);
         left: 0;
         right: 0;
         bottom: 0;
@@ -1598,6 +1655,7 @@ p {
         transition: transform var(--transition-base);
         z-index: 99;
         border-top: 1px solid var(--color-border);
+        overflow-y: auto;
     }
 
     .header__nav--open {
@@ -1612,6 +1670,22 @@ p {
 
     .header__nav-link {
         font-size: 18px;
+    }
+
+    .tabs-bar {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 12px;
+        border-bottom: none;
+        margin-bottom: var(--spacing-md);
+    }
+
+    .tabs {
+        border-bottom: 1px solid var(--color-border);
+    }
+
+    .category-pills {
+        padding-bottom: 4px;
     }
 
     .featured__inner {
@@ -1642,7 +1716,11 @@ p {
 
 @media (max-width: 600px) {
     :root {
-        --header-height: 60px;
+        --header-height: 58px;
+    }
+
+    .main {
+        padding: var(--spacing-md) 0 var(--spacing-xl);
     }
 
     .header__inner,
@@ -1651,8 +1729,12 @@ p {
     .footer__inner,
     .header__search-container,
     .header__search-results {
-        padding-left: var(--spacing-md);
-        padding-right: var(--spacing-md);
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .header__inner {
+        gap: 12px;
     }
 
     .header__logo-text {
@@ -1679,17 +1761,182 @@ p {
         animation-duration: 32s;
     }
 
+    /* Featured モバイル最適化 */
+    .featured {
+        margin-bottom: var(--spacing-lg);
+    }
+
+    .featured__inner {
+        padding-bottom: var(--spacing-lg);
+        gap: var(--spacing-md);
+    }
+
+    .featured__hero-image-wrap {
+        margin-bottom: 14px;
+    }
+
+    .featured__hero-title {
+        font-size: 19px;
+        line-height: 1.42;
+        letter-spacing: -0.02em;
+    }
+
+    .featured__hero-excerpt {
+        font-size: 13.5px;
+        line-height: 1.72;
+    }
+
+    .featured__sub-title {
+        font-size: 15px;
+        line-height: 1.42;
+        letter-spacing: -0.02em;
+    }
+
+    .featured__sub-excerpt {
+        font-size: 12.5px;
+        line-height: 1.65;
+    }
+
+    /* カテゴリセクション & カード モバイル最適化 */
+    .category-section {
+        margin-bottom: var(--spacing-lg);
+        padding-bottom: var(--spacing-lg);
+        scroll-margin-top: 84px;
+    }
+
+    .category-section__header {
+        align-items: center;
+        gap: 8px;
+        margin-bottom: 14px;
+    }
+
+    .category-section__title-wrap {
+        min-width: 0;
+        gap: 7px;
+    }
+
+    .category-section__title {
+        font-size: 18px;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .category-section__more {
+        font-size: 11.5px;
+        white-space: nowrap;
+    }
+
     .category-section__grid,
     .search-result-list,
     .modal-info-grid {
         grid-template-columns: 1fr;
+        gap: 16px;
     }
 
-    .category-section__title {
-        font-size: 20px;
+    .article-card__body {
+        padding: 12px 14px 14px;
+    }
+
+    .article-card__title {
+        font-size: 14.5px;
+        line-height: 1.44;
+        letter-spacing: -0.02em;
+        margin-bottom: 6px;
+    }
+
+    .article-card__excerpt {
+        font-size: 12.5px;
+        line-height: 1.68;
+        margin-bottom: 10px;
+    }
+
+    /* ランキング & メルマガ モバイル最適化 */
+    .content-layout__sidebar {
+        padding-top: var(--spacing-md);
+        gap: var(--spacing-md);
+    }
+
+    .ranking-sidebar {
+        padding: 16px 14px;
+    }
+
+    .ranking-sidebar__link {
+        gap: 8px;
+        align-items: center;
+    }
+
+    .ranking-sidebar__num {
+        width: 20px;
+        font-size: 16px;
+        padding-top: 0;
+    }
+
+    .ranking-sidebar__thumb {
+        width: 64px;
+        height: 48px;
+    }
+
+    .ranking-sidebar__item-title {
+        font-size: 13px;
+        line-height: 1.42;
+        letter-spacing: -0.02em;
+        margin-bottom: 2px;
+    }
+
+    .newsletter-box {
+        padding: 22px 16px;
+    }
+
+    .newsletter-box__title {
+        font-size: 15.5px;
+        line-height: 1.42;
+        letter-spacing: -0.02em;
+    }
+
+    .newsletter-box__text {
+        font-size: 12.5px;
+        line-height: 1.68;
+    }
+
+    /* フッター & モーダル モバイル最適化 */
+    .footer {
+        padding-top: var(--spacing-lg);
+    }
+
+    .footer__inner {
+        padding-bottom: var(--spacing-lg);
+        gap: var(--spacing-lg);
+    }
+
+    .footer__desc {
+        font-size: 12.5px;
+        line-height: 1.7;
+    }
+
+    .footer__stats {
+        font-size: 10.5px;
+        gap: 6px 12px;
+    }
+
+    .footer__link {
+        font-size: 13px;
+        white-space: nowrap;
+    }
+
+    .page-modal {
+        padding: 12px;
+    }
+
+    .page-modal__header {
+        padding: 12px 16px;
     }
 
     .page-modal__body {
-        padding: var(--spacing-md);
+        padding: 16px;
+    }
+
+    .page-modal__title {
+        font-size: 19px;
     }
 }
