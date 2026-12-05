@@ -1488,7 +1488,7 @@ textarea {
 
     body {
         font-size: 14px;
-        letter-spacing: 0.02em;
+        letter-spacing: 0.03em;
     }
 
     .pc-only {
@@ -1589,7 +1589,7 @@ textarea {
     .consultation__lead {
         font-size: 13.5px;
         line-height: 1.85;
-        letter-spacing: 0.02em;
+        letter-spacing: 0.03em;
         margin-top: 14px;
     }
 
@@ -1623,7 +1623,7 @@ textarea {
 
     .concept__heading {
         font-size: clamp(20px, 5.6vw, 24px);
-        letter-spacing: 0.06em;
+        letter-spacing: 0.08em;
         line-height: 1.6;
         margin-bottom: 22px;
     }
@@ -1631,10 +1631,9 @@ textarea {
     .concept__description {
         font-size: 13.5px;
         line-height: 1.95;
-        letter-spacing: 0.02em;
+        letter-spacing: 0.03em;
         margin-bottom: 16px;
-        text-align: justify;
-        text-justify: inter-ideograph;
+        text-align: left;
     }
 
     .plans__grid,
@@ -1718,10 +1717,9 @@ textarea {
     .fair-card__description {
         font-size: 13px;
         line-height: 1.85;
-        letter-spacing: 0.02em;
+        letter-spacing: 0.03em;
         margin-bottom: 18px;
-        text-align: justify;
-        text-justify: inter-ideograph;
+        text-align: left;
     }
 
     .fair-card__tags {
@@ -1768,11 +1766,10 @@ textarea {
 
     .testimonial__quote {
         font-size: 13.5px;
-        letter-spacing: 0.02em;
+        letter-spacing: 0.03em;
         line-height: 1.95;
         margin-bottom: 16px;
-        text-align: justify;
-        text-justify: inter-ideograph;
+        text-align: left;
     }
 
     .consultation__header {
@@ -1877,8 +1874,12 @@ textarea {
     .legal-modal__body {
         padding: 18px 18px 24px;
         font-size: 13px;
-        letter-spacing: 0.01em;
+        letter-spacing: 0.03em;
         line-height: 1.85;
+    }
+
+    .legal-modal__text {
+        text-align: left;
     }
 
     .legal-modal__notice {

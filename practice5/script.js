@@ -2,7 +2,29 @@
    Villa Séréna — Script
    ============================================================ */
 
+if ("scrollRestoration" in history) {
+    history.scrollRestoration = "manual";
+}
+
+const resetScrollToTop = () => {
+    if (window.location.hash) {
+        try {
+            history.replaceState(null, "", window.location.pathname + window.location.search);
+        } catch (_) {
+            // Ignore SecurityError on file:// protocol
+        }
+    }
+    window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
+};
+
+window.addEventListener("pageshow", () => {
+    resetScrollToTop();
+});
+
 document.addEventListener("DOMContentLoaded", () => {
+    resetScrollToTop();
     /* --------------------------------------------------------
        Scroll-triggered Fade-in (IntersectionObserver)
        -------------------------------------------------------- */
@@ -51,6 +73,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const hero = document.getElementById("hero");
     if (hero) {
         window.addEventListener("load", () => {
+            resetScrollToTop();
+            updateHeaderState();
             hero.classList.add("is-loaded");
         });
     }
