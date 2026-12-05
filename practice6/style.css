@@ -1870,6 +1870,29 @@ aside[id] {
         animation: none;
     }
 
+    /* SP: Keep text-align: justify while preventing wide gaps around Latin/symbols */
+    .chunk {
+        display: inline;
+    }
+
+    .hero__lead,
+    .work-callout__body,
+    .profile__lead,
+    .profile__text,
+    .contact__text,
+    .modal__summary,
+    .modal__detail,
+    .channel-modal__bio {
+        text-align: justify;
+        text-justify: inter-ideograph;
+        text-justify: inter-character;
+        word-break: normal;
+        overflow-wrap: anywhere;
+        line-break: strict;
+        font-feature-settings: "palt" 1;
+        text-spacing-trim: trim-start;
+    }
+
     .header {
         padding: 12px var(--pad-x);
         flex-wrap: wrap;
