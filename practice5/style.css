@@ -49,8 +49,10 @@
 html {
     scroll-behavior: smooth;
     font-size: 16px;
-    overflow-x: clip;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
     width: 100%;
+    max-width: 100%;
 }
 
 body {
@@ -61,7 +63,9 @@ body {
     letter-spacing: 0.04em;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    overflow-x: clip;
+    overflow-x: hidden;
+    overscroll-behavior-x: none;
+    touch-action: pan-y;
     width: 100%;
     max-width: 100%;
     line-break: strict;
@@ -1564,9 +1568,14 @@ textarea {
     .hero {
         height: 86vh;
         min-height: 540px;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
     }
 
     .hero__content {
+        width: 100%;
+        max-width: 100%;
         padding: 0 20px;
     }
 
@@ -1598,7 +1607,20 @@ textarea {
         padding: 72px 0;
         width: 100%;
         max-width: 100%;
-        overflow-x: clip;
+        overflow-x: hidden;
+    }
+
+    .header__inner,
+    .concept__inner,
+    .plans__inner,
+    .gallery__inner,
+    .fair__inner,
+    .testimonials__inner,
+    .consultation__inner,
+    .access__inner,
+    .footer__inner {
+        width: 100%;
+        max-width: 100%;
     }
 
     .plans__heading,
@@ -1742,9 +1764,15 @@ textarea {
 
     .gallery__grid {
         margin-top: 36px;
-        grid-template-columns: repeat(2, 1fr);
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         grid-auto-rows: 170px;
         gap: 12px;
+        width: 100%;
+    }
+
+    .gallery__item {
+        min-width: 0;
+        max-width: 100%;
     }
 
     .gallery__item--wide {
@@ -1861,17 +1889,27 @@ textarea {
 
     .consultation__form {
         padding: 28px 18px;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
     }
 
     .consultation__form-group {
         margin-bottom: 20px;
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
     }
 
     .consultation__input,
     .consultation__select,
     .consultation__textarea {
+        display: block;
+        width: 100%;
         max-width: 100%;
         min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
         font-size: 14px;
         padding: 12px 14px;
     }
@@ -1907,7 +1945,7 @@ textarea {
         padding: 52px 0 32px;
         width: 100%;
         max-width: 100%;
-        overflow-x: clip;
+        overflow-x: hidden;
     }
 
     .footer__inner {
