@@ -1771,8 +1771,14 @@ textarea {
         line-break: normal;
     }
 
+    .fair-card__description br {
+        display: none;
+    }
+
     .fair-card__description-sub {
-        text-align: left;
+        text-align: justify;
+        text-justify: inter-ideograph;
+        text-align-last: left;
     }
 
     .fair-card__tags {
