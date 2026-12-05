@@ -1840,7 +1840,7 @@ textarea {
         line-break: normal;
     }
 
-    .fair-card__description br {
+    .fair-card__description br:not(.sp-only) {
         display: none;
     }
 
