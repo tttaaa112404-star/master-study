@@ -5,6 +5,36 @@
 (function () {
     "use strict";
 
+    /* ---------- Always Start at Top (Hero Header) on Load / Reload ---------- */
+    if ("scrollRestoration" in history) {
+        history.scrollRestoration = "manual";
+    }
+
+    if (window.location.hash) {
+        history.replaceState(null, "", window.location.pathname + window.location.search);
+    }
+
+    function scrollToTopInstant() {
+        window.scrollTo({ top: 0, left: 0, behavior: "instant" });
+        document.documentElement.scrollTop = 0;
+        document.body.scrollTop = 0;
+    }
+
+    scrollToTopInstant();
+
+    window.addEventListener("load", function () {
+        scrollToTopInstant();
+        requestAnimationFrame(scrollToTopInstant);
+    });
+
+    window.addEventListener("pageshow", function () {
+        scrollToTopInstant();
+    });
+
+    window.addEventListener("beforeunload", function () {
+        window.scrollTo(0, 0);
+    });
+
     var allCards = Array.prototype.slice.call(document.querySelectorAll(".work-card"));
     var filterButtons = Array.prototype.slice.call(document.querySelectorAll(".filter-btn"));
     var worksGrid = document.getElementById("works-grid");
