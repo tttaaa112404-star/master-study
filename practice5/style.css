@@ -1591,6 +1591,23 @@ textarea {
         line-height: 1.85;
         letter-spacing: 0.03em;
         margin-top: 14px;
+        text-align: justify;
+        text-justify: inter-ideograph;
+    }
+
+    .plans__lead br,
+    .fair__lead br,
+    .consultation__lead br {
+        display: none;
+    }
+
+    .plans__lead .ib,
+    .fair__lead .ib,
+    .consultation__lead .ib,
+    .concept__description .ib,
+    .fair-card__description .ib,
+    .testimonial__quote .ib {
+        display: inline;
     }
 
     .concept__inner {
@@ -1633,7 +1650,8 @@ textarea {
         line-height: 1.95;
         letter-spacing: 0.03em;
         margin-bottom: 16px;
-        text-align: left;
+        text-align: justify;
+        text-justify: inter-ideograph;
     }
 
     .plans__grid,
@@ -1719,7 +1737,8 @@ textarea {
         line-height: 1.85;
         letter-spacing: 0.03em;
         margin-bottom: 18px;
-        text-align: left;
+        text-align: justify;
+        text-justify: inter-ideograph;
     }
 
     .fair-card__tags {
@@ -1769,7 +1788,8 @@ textarea {
         letter-spacing: 0.03em;
         line-height: 1.95;
         margin-bottom: 16px;
-        text-align: left;
+        text-align: justify;
+        text-justify: inter-ideograph;
     }
 
     .consultation__header {
@@ -1879,7 +1899,8 @@ textarea {
     }
 
     .legal-modal__text {
-        text-align: left;
+        text-align: justify;
+        text-justify: inter-ideograph;
     }
 
     .legal-modal__notice {
