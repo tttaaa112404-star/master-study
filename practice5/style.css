@@ -49,6 +49,8 @@
 html {
     scroll-behavior: smooth;
     font-size: 16px;
+    overflow-x: clip;
+    width: 100%;
 }
 
 body {
@@ -59,7 +61,9 @@ body {
     letter-spacing: 0.04em;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
-    overflow-x: hidden;
+    overflow-x: clip;
+    width: 100%;
+    max-width: 100%;
     line-break: strict;
     overflow-wrap: break-word;
 }
@@ -1580,9 +1584,8 @@ textarea {
     }
 
     .hero__description {
-        font-size: clamp(13.5px, 3.8vw, 16px);
-        letter-spacing: 0.04em;
-        white-space: nowrap;
+        font-size: clamp(12.5px, 3.6vw, 15.5px);
+        letter-spacing: 0.03em;
     }
 
     .concept,
@@ -1593,6 +1596,9 @@ textarea {
     .consultation,
     .access {
         padding: 72px 0;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
     }
 
     .plans__heading,
@@ -1635,8 +1641,20 @@ textarea {
     }
 
     .concept__inner {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 32px;
+    }
+
+    .concept__image-wrapper,
+    .concept__text,
+    .plan-card,
+    .fair-card,
+    .testimonial__image-wrapper,
+    .testimonial__body,
+    .access__info,
+    .access__map {
+        min-width: 0;
+        max-width: 100%;
     }
 
     .concept__image-wrapper {
@@ -1683,8 +1701,10 @@ textarea {
 
     .plans__grid,
     .fair__grid {
+        grid-template-columns: minmax(0, 1fr);
         margin-top: 38px;
         gap: 24px;
+        width: 100%;
     }
 
     .plan-card {
@@ -1798,7 +1818,7 @@ textarea {
 
     .testimonial,
     .testimonial--reverse {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
 
@@ -1857,12 +1877,13 @@ textarea {
     }
 
     .access__content {
+        grid-template-columns: minmax(0, 1fr);
         margin-top: 36px;
         gap: 28px;
     }
 
     .access__detail-item {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 4px;
         padding: 14px 0;
     }
@@ -1884,10 +1905,13 @@ textarea {
 
     .footer {
         padding: 52px 0 32px;
+        width: 100%;
+        max-width: 100%;
+        overflow-x: clip;
     }
 
     .footer__inner {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 28px;
     }
 
