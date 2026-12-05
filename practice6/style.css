@@ -418,8 +418,12 @@ aside[id] {
 .profile__grid>*,
 .contact__grid>*,
 .profile__spec-row>*,
-.transmit-form__row>* {
+.transmit-form__row>*,
+.work-callout__stats>*,
+.works__header>*,
+.profile__header>* {
     min-width: 0;
+    max-width: 100%;
 }
 
 .hero__title-wrap {
@@ -959,7 +963,7 @@ aside[id] {
 
 .work-callout__stats {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 12px;
     padding-top: 20px;
     border-top: 1px solid var(--line);
@@ -1869,16 +1873,18 @@ aside[id] {
     }
 
     .hero__grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 20px;
     }
 
     .hero__title-wrap {
         grid-column: 1 / -1;
+        width: 100%;
     }
 
     .hero__statement {
         grid-column: 1 / -1;
+        width: 100%;
         margin-top: 16px;
     }
 
@@ -1925,13 +1931,14 @@ aside[id] {
     }
 
     .profile__grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 32px;
     }
 
     .profile__visual,
     .profile__dossier {
         grid-column: 1 / -1;
+        width: 100%;
     }
 
     .profile__photo img {
@@ -1939,17 +1946,18 @@ aside[id] {
     }
 
     .contact__grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 28px;
     }
 
     .contact__left,
     .contact__right {
         grid-column: 1 / -1;
+        width: 100%;
     }
 
     .modal__body {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 22px;
     }
 }
@@ -2055,6 +2063,12 @@ aside[id] {
         gap: 22px;
     }
 
+    .work-card {
+        width: 100%;
+        max-width: 100%;
+        overflow: hidden;
+    }
+
     .work-card:hover,
     .work-card:focus-visible {
         transform: none;
@@ -2063,6 +2077,7 @@ aside[id] {
 
     .work-callout {
         grid-column: span 1;
+        width: 100%;
         padding: 26px 18px;
     }
 
@@ -2080,15 +2095,16 @@ aside[id] {
 
     .profile__stamp {
         align-items: flex-start;
+        max-width: 100%;
     }
 
     .profile__spec-row {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
         gap: 4px;
     }
 
     .profile__member-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .contact {
@@ -2099,16 +2115,23 @@ aside[id] {
         font-size: clamp(28px, 8.2vw, 42px);
     }
 
+    .contact__email {
+        font-size: clamp(18px, 5.4vw, 24px);
+        max-width: 100%;
+    }
+
     .contact__email:hover {
         transform: none;
     }
 
     .transmit-form {
         padding: 16px;
+        width: 100%;
+        max-width: 100%;
     }
 
     .transmit-form__row {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .sys-toast {
@@ -2140,7 +2163,7 @@ aside[id] {
     }
 
     .modal__specs {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
     }
 
     .modal__footer {
