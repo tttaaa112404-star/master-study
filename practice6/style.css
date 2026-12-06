@@ -108,7 +108,7 @@ button {
     display: inline;
 }
 
-/* Keep text-align: justify on PC & SP without wide gaps around Latin/symbols */
+/* Unified letter-spacing & clean text-align: justify on PC & SP */
 .hero__lead,
 .work-callout__body,
 .profile__lead,
@@ -119,25 +119,17 @@ button {
 .channel-modal__bio {
     text-align: justify;
     text-justify: inter-ideograph;
-    text-justify: inter-character;
+    letter-spacing: 0.02em;
+    font-feature-settings: normal;
     word-break: normal;
     overflow-wrap: anywhere;
     line-break: strict;
-    font-feature-settings: "palt" 1;
-    text-spacing-trim: trim-start;
     text-wrap: pretty;
 }
 
 @media (min-width: 641px) {
     .profile__lead {
         text-wrap: balance;
-    }
-
-    .work-callout__body .chunk:last-child,
-    .profile__text .chunk:last-child,
-    .contact__text .chunk:last-child,
-    .hero__lead .chunk:last-child {
-        display: inline-block;
     }
 }
 
