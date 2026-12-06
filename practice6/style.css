@@ -2069,26 +2069,31 @@ aside[id] {
     .channel-modal__bio {
         font-size: 13.5px;
         line-height: 1.9;
-        letter-spacing: 0.03em;
+        letter-spacing: 0;
         font-kerning: none;
         font-feature-settings: normal;
         font-variant-ligatures: none;
         text-align: justify;
-        text-justify: inter-ideograph;
+        text-justify: inter-character;
         word-break: break-all;
-        line-break: strict;
+        overflow-wrap: anywhere;
+        line-break: loose;
+        text-wrap: wrap;
+        hyphens: auto;
     }
 
     .profile__lead {
         font-size: 17px;
         line-height: 1.65;
-        letter-spacing: 0.03em;
+        letter-spacing: 0;
         font-kerning: none;
         font-feature-settings: normal;
         text-align: justify;
-        text-justify: inter-ideograph;
+        text-justify: inter-character;
         word-break: break-all;
-        line-break: strict;
+        overflow-wrap: anywhere;
+        line-break: loose;
+        text-wrap: wrap;
     }
 
     .works {
