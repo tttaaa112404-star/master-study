@@ -43,6 +43,8 @@ html {
     max-width: 100%;
     overflow-x: hidden;
     overscroll-behavior-x: none;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
 }
 
 body {
@@ -119,8 +121,10 @@ button {
 .channel-modal__bio {
     text-align: justify;
     text-justify: inter-ideograph;
-    letter-spacing: 0.02em;
+    letter-spacing: 0.03em;
+    font-kerning: none;
     font-feature-settings: normal;
+    font-variant-ligatures: none;
     word-break: normal;
     overflow-wrap: anywhere;
     line-break: strict;
@@ -2049,22 +2053,40 @@ aside[id] {
     }
 
     .hero__lead {
-        font-size: clamp(10.2px, 3.05vw, 13px);
+        font-size: clamp(9.8px, 2.85vw, 12.5px);
         line-height: 1.9;
-        letter-spacing: 0em;
-        text-align: justify;
+        letter-spacing: 0.01em;
+        font-kerning: none;
+        font-feature-settings: normal;
+        text-align: left;
     }
 
     .work-callout__body,
-    .profile__lead,
     .profile__text,
     .contact__text,
     .modal__summary,
     .modal__detail,
     .channel-modal__bio {
+        font-size: 13.5px;
+        line-height: 1.9;
+        letter-spacing: 0.03em;
+        font-kerning: none;
+        font-feature-settings: normal;
+        font-variant-ligatures: none;
         text-align: justify;
         text-justify: inter-ideograph;
-        letter-spacing: 0.02em;
+        word-break: break-all;
+        line-break: strict;
+    }
+
+    .profile__lead {
+        font-size: 17px;
+        line-height: 1.65;
+        letter-spacing: 0.03em;
+        font-kerning: none;
+        font-feature-settings: normal;
+        text-align: justify;
+        text-justify: inter-ideograph;
         word-break: break-all;
         line-break: strict;
     }
