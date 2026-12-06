@@ -2049,10 +2049,24 @@ aside[id] {
     }
 
     .hero__lead {
-        font-size: clamp(10.5px, 3.15vw, 13.5px);
+        font-size: clamp(10.2px, 3.05vw, 13px);
         line-height: 1.9;
-        letter-spacing: -0.02em;
-        text-align: left;
+        letter-spacing: 0em;
+        text-align: justify;
+    }
+
+    .work-callout__body,
+    .profile__lead,
+    .profile__text,
+    .contact__text,
+    .modal__summary,
+    .modal__detail,
+    .channel-modal__bio {
+        text-align: justify;
+        text-justify: inter-ideograph;
+        letter-spacing: 0.02em;
+        word-break: break-all;
+        line-break: strict;
     }
 
     .works {
